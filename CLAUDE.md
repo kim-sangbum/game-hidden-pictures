@@ -1,0 +1,62 @@
+# 숨은그림찾기 (틀린그림찾기) 게임
+
+어린이용 브라우저 틀린그림찾기 게임. 좌/우 두 그림을 비교해 다른 곳을 터치해 찾는다.
+안티그래비티(Gemini)로 시작한 프로젝트를 Claude Code로 이어서 작업 중이다.
+
+## 작업 규칙
+- 답변·주석·커밋 메시지는 **한국어**로 쓴다. 사용자는 코딩 전문가가 아니므로 쉬운 말로 설명한다.
+- 기능 단위로 작게 고치고, 끝나면 `npm run build`로 타입 오류가 없는지 확인한다.
+- 새 npm 라이브러리는 추가하기 전에 사용자에게 먼저 묻는다.
+- 화면에 보이는 변경은 가능하면 실제 브라우저로 띄워 확인한다.
+- 의미 있는 작업이 끝날 때마다 커밋을 제안한다. (안티그래비티와 번갈아 쓰므로 커밋으로 변경을 남긴다.)
+
+## 명령어
+- `npm install` — 의존성 설치
+- `npm run dev` — 개발 서버 (http://localhost:3000, 브라우저 자동 열림)
+- `npm run build` — 타입 검사(`tsc`) + 빌드 → `dist/`
+- `npm run preview` — 빌드 결과 미리보기
+- 테스트·린트 도구는 아직 없다.
+
+## 기술 구성
+React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이터는 모두 브라우저 `localStorage`.
+그 외 라이브러리: `canvas-confetti`(축하 효과), `lucide-react`(아이콘). 폰트는 Google Fonts의 Jua·Gaegu.
+
+## 파일 구조
+- `src/App.tsx` — 게임 전체 상태(스테이지·라운드·하트·타이머·코인·모달)를 관리하는 중심 파일
+- `src/types.ts` — 공용 타입 (`PuzzleData`, `Difference`, `UserAccount`, `ShopItem` 등)
+- `src/components/`
+  - `GameBoard.tsx` — 좌/우 그림판, 클릭 판정
+  - `HeaderHUD.tsx` — 상단 정보(하트·타이머·코인·테마 전환)
+  - `Modals.tsx` — 로그인/가입, 라운드·스테이지 클리어, 마트(상점), 정답 보기 하단 바
+  - `StageSelectModal.tsx` — "동화책 목차" 스테이지 선택 화면
+  - `CursorPointer.tsx` — 커스텀 커서 + 상점 아이템 목록 `SHOP_ITEMS`
+  - `FriendsWidget.tsx` — 친구 상태·URL 공유
+  - `CharacterRenderer.tsx` — 캐릭터 스티커 그리기
+- `src/utils/`
+  - `puzzleGenerator.ts` — 퍼즐 생성. 일러스트 퍼즐 정의(`AI_ILLUSTRATION_PUZZLES`)와 스티커 무작위 퍼즐
+  - `stagesData.ts` — 테마별 50개 라운드 목록(제목·설명·대표 이미지). 목차 화면에서만 사용
+  - `characterCatalog.ts`, `stickers.tsx` — 스티커 퍼즐용 캐릭터 목록·SVG
+  - `auth.ts` — localStorage 기반 계정(닉네임 + 4자리 PIN)
+  - `sound.ts` — 효과음
+- `public/assets/` — 그림 파일(jpg). `*_original.jpg` / `*_diff.jpg`가 한 쌍의 퍼즐
+
+## 게임 규칙 (App.tsx 상수)
+- 테마: `teenieping`, `heroes`(한국 위인), `cute_animals`
+- 10 스테이지 × 5 라운드. 라운드 5개를 깨면 스테이지 클리어
+- 하트 5개. 잘못 누르면 1개 감소 → 0이 되거나 시간이 다 되면 정답 보기 후 1-1부터 다시 시작
+- 제한 시간: `max(60, 180 - (스테이지-1)*10)`초
+- 스테이지 클리어 보상: `50 + 남은 하트 × 3` 코인 → 마트에서 커서 아이템 구매
+
+## 퍼즐 데이터의 현재 상태 (중요)
+- 정답 좌표까지 있는 일러스트 퍼즐은 `puzzleGenerator.ts`의 **4개뿐**이다
+  (`teenieping_1_1`, `teenieping_1_2`, `heroes_1_1`, `heroes_1_2`).
+  다른 라운드는 이 4개를 홀수/짝수 라운드로 번갈아 재사용한다.
+- `stagesData.ts`의 50개 라운드 그림(`theme1_xx`, `theme2_xx`)은 대부분 원본 그림만 있고
+  틀린 그림(diff)과 정답 좌표가 없어서 실제 게임에는 아직 연결되지 않았다.
+- `cute_animals` 테마는 일러스트 없이 스티커 무작위 퍼즐을 쓴다.
+- 정답 좌표는 그림 크기에 대한 **퍼센트(0~100)** 값이고, `radius`도 퍼센트다.
+
+## 주의할 점
+- 계정 PIN이 localStorage에 평문으로 저장된다. 가족용 로컬 게임이라 현재는 허용하지만 온라인화하면 바꿔야 한다.
+- 이미지 경로는 `/assets/...` 절대 경로다. GitHub Pages처럼 하위 경로로 배포하면 깨지므로 그때 함께 고쳐야 한다.
+- 프로젝트가 OneDrive 폴더 안에 있다. `node_modules` 동기화로 느려지거나 파일이 잠길 수 있다.
