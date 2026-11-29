@@ -1,0 +1,22 @@
+# 의존성 / 빌드 결과물
+node_modules/
+dist/
+
+# 로그
+*.log
+npm-debug.log*
+
+# 환경 변수
+.env
+.env.*
+
+# 편집기 / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude 개인 설정
+.claude/settings.local.json
