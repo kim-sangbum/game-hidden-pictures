@@ -1,0 +1,20 @@
+{
+  "id": "theme1_32",
+  "theme": "teenieping",
+  "title": "과일 빙수 산맥",
+  "stage": 7,
+  "source": "assets/theme1_32_bingsu_mountain.jpg",
+  "edited": "work/edited/theme1_32.png",
+  "imageA": "assets/pairs/theme1_32_a.jpg",
+  "imageB": "assets/pairs/theme1_32_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 17, "y": 20.5, "w": 5.5, "h": 9 }, "target": "왼쪽 위 빨간 곰젤리", "change": "빨간 곰젤리 → 초록 곰젤리", "en": "the big red gummy bear at the upper left becomes green", "recolor": { "from": "red", "to": "green" } },
+    { "box": { "x": 90.5, "y": 24, "w": 6.5, "h": 5.5 }, "target": "오른쪽 위 노란 텐트", "change": "노란 텐트 → 파란 텐트", "en": "the small yellow tent at the upper right becomes blue", "recolor": { "from": "yellow", "to": "blue" } },
+    { "box": { "x": 51, "y": 36.5, "w": 4.5, "h": 6.5 }, "target": "가운데 초록 곰젤리", "change": "초록 곰젤리 → 빨간 곰젤리", "en": "the small green gummy bear on the ice in the middle becomes red", "recolor": { "from": "green", "to": "red" } },
+    { "box": { "x": 93.5, "y": 4.5, "w": 5.5, "h": 6.5 }, "target": "오른쪽 위 딸기", "change": "빨간 딸기 → 노란 딸기", "en": "the red strawberry on top of the chocolate mountain becomes yellow", "recolor": { "from": "red", "to": "yellow" } },
+    { "box": { "x": 93, "y": 48, "w": 6, "h": 8 }, "target": "오른쪽 노란 별 사탕", "change": "노란 별 → 분홍 별", "en": "the yellow star candy on the right becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 39.5, "y": 52, "w": 5.5, "h": 8 }, "target": "키위 옆 빨간 곰젤리", "change": "빨간 곰젤리 → 파란 곰젤리", "en": "the red gummy bear sitting near the kiwi slices becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 10.5, "y": 34, "w": 5.5, "h": 6.5 }, "target": "왼쪽 갈색 장화", "change": "갈색 장화 → 빨간 장화", "en": "the pair of brown boots on the grass at the left becomes red", "recolor": { "from": "brown", "to": "red" } }
+  ]
+}

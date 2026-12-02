@@ -1,0 +1,20 @@
+{
+  "id": "theme1_49",
+  "theme": "teenieping",
+  "title": "동화책 속 탈출",
+  "stage": 10,
+  "source": "assets/theme1_49_fairytale_book_escape.jpg",
+  "edited": "work/edited/theme1_49.png",
+  "imageA": "assets/pairs/theme1_49_a.jpg",
+  "imageB": "assets/pairs/theme1_49_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 27, "y": 37.5, "w": 5.5, "h": 9.5 }, "target": "성 옆 초록 용", "change": "초록 용 → 보라 용", "en": "the small green dragon next to the castle on the open book becomes purple", "recolor": { "from": "green", "to": "purple" } },
+    { "box": { "x": 69.5, "y": 46, "w": 8, "h": 10 }, "target": "오른쪽 분홍 용", "change": "분홍 용 → 초록 용", "en": "the pink dragon on the right page of the book becomes green", "recolor": { "from": "pink", "to": "green" } },
+    { "box": { "x": 56.5, "y": 55, "w": 7.5, "h": 10 }, "target": "책 위 집 지붕", "change": "빨간 지붕 → 파란 지붕", "en": "the red tiled roof of the little house on the book page becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 7.5, "y": 20, "w": 5, "h": 8 }, "target": "왼쪽 위 보라 머리 인형", "change": "베이지 얼굴 → 분홍 얼굴", "en": "the cream part of the 왼쪽 위 보라 머리 인형 becomes pink", "recolor": { "from": "cream", "to": "pink" } },
+    { "box": { "x": 86.5, "y": 14, "w": 5.5, "h": 8 }, "target": "오른쪽 위 분홍 머리 인형", "change": "분홍 머리 → 노란 머리", "en": "the pink-haired doll on the top right shelf has blonde hair", "recolor": { "from": "pink", "to": "yellow" } },
+    { "box": { "x": 18.5, "y": 30.5, "w": 6, "h": 7.5 }, "target": "편지 위 빨간 밀랍", "change": "빨간 밀랍 → 초록 밀랍", "en": "the red wax seal on the stack of letters at the upper left becomes green", "recolor": { "from": "red", "to": "green" } },
+    { "box": { "x": 84.5, "y": 65, "w": 5.5, "h": 8 }, "target": "오른쪽 잉크병", "change": "보라 → 초록", "en": "the purple part of the 오른쪽 잉크병 becomes green", "recolor": { "from": "purple", "to": "green" } }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "theme1_02",
+  "theme": "teenieping",
+  "title": "과자 숲속 캠핑",
+  "stage": 1,
+  "source": "assets/theme1_02_cookie_camping.jpg",
+  "edited": "work/edited/theme1_02.png",
+  "imageA": "assets/pairs/theme1_02_a.jpg",
+  "imageB": "assets/pairs/theme1_02_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 47, "y": 1, "w": 6.5, "h": 9 }, "target": "하늘의 노란 초승달", "change": "노란 초승달 → 분홍 초승달", "en": "the small yellow crescent moon at the top center becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 58.7, "y": 9.1, "w": 4.3, "h": 8.7 }, "target": "오른쪽 위 빨간 버섯", "change": "빨간 버섯 → 파란 버섯", "en": "the red mushroom at the upper right becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 70, "y": 64, "w": 6.5, "h": 17 }, "target": "오른쪽 흰 토끼", "change": "하얀 토끼 → 분홍 토끼", "en": "the white bunny standing on the right becomes pink", "recolor": { "from": "cream", "to": "pink" } },
+    { "box": { "x": 20.5, "y": 70.5, "w": 7.5, "h": 16 }, "target": "왼쪽 아래 다람쥐", "change": "갈색 다람쥐 → 하얀 다람쥐", "en": "the brown squirrel at the bottom left becomes white", "recolor": { "from": "brown", "to": "white" } },
+    { "box": { "x": 8.5, "y": 57.5, "w": 9, "h": 13 }, "target": "왼쪽 빨간 버섯 두 개", "change": "빨간 버섯 → 파란 버섯", "en": "the two red-capped white-dotted mushrooms on the left get blue caps", "recolor": { "from": "red", "to": "blue" } }
+  ]
+}

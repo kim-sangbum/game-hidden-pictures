@@ -1,0 +1,21 @@
+[틀린그림 짝 만들기 요청] theme1_02 - 과자 숲속 캠핑
+
+원본 그림: public/assets/theme1_02_cookie_camping.jpg  (크기 1376x768)
+저장 위치: work/edited/theme1_02.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1376x768), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 하늘의 노란 초승달: 초승달 → 동그란 보름달  (위치: 가로 50%, 세로 6% 근처)
+2. 텐트 안 등불: 노란 불빛 → 파란 불빛  (위치: 가로 50%, 세로 28% 근처)
+3. 오른쪽 흰 토끼: 흰 토끼 → 분홍 토끼  (위치: 가로 73%, 세로 72% 근처)
+4. 왼쪽 아래 다람쥐: 갈색 다람쥐 → 하얀 다람쥐  (위치: 가로 24%, 세로 78% 근처)
+5. 왼쪽 빨간 버섯 두 개: 빨간 버섯 → 파란 버섯  (위치: 가로 13%, 세로 64% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1376x768), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the small yellow crescent moon in the sky at the top center becomes a round full moon; (2) the glowing yellow lantern hanging inside the tent glows blue instead; (3) the white bunny standing on the right becomes pink; (4) the brown squirrel at the bottom left becomes white; (5) the two red-capped white-dotted mushrooms on the left get blue caps.

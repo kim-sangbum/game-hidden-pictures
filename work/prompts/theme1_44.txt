@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_44 - 호박 마차 대기소
+
+원본 그림: public/assets/theme1_44_pumpkin_carriage_depot.jpg  (크기 1376x768)
+저장 위치: work/edited/theme1_44.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1376x768), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 하늘의 초승달: 초승달 → 보름달  (위치: 가로 76%, 세로 5% 근처)
+2. 가운데 파란 모자: 파란 모자 → 빨간 모자  (위치: 가로 48%, 세로 48% 근처)
+3. 왼쪽 쥐의 초록 모자: 초록 모자 → 보라 모자  (위치: 가로 28%, 세로 56% 근처)
+4. 게시판 위 시계: 금색 시계 → 은색 시계  (위치: 가로 62%, 세로 52% 근처)
+5. 오른쪽 쥐의 파란 옷: 파란 옷 → 빨간 옷  (위치: 가로 75%, 세로 44% 근처)
+6. 왼쪽 위 보라 나비: 보라 나비 → 노란 나비  (위치: 가로 4%, 세로 4% 근처)
+7. 오른쪽 아래 보라 꽃: 보라 꽃 → 분홍 꽃  (위치: 가로 97%, 세로 82% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1376x768), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the crescent moon in the evening sky at the top becomes a round full moon; (2) the blue top hat on the white pony in the middle becomes red; (3) the green top hat of the mouse at the left becomes purple; (4) the small golden clock on top of the departure board becomes silver; (5) the blue coat of the small mouse standing by the DEPARTURES arch becomes red; (6) the small purple butterfly at the top left corner becomes yellow; (7) the purple flowers at the lower right edge become pink.

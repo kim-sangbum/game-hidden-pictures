@@ -1,0 +1,21 @@
+[틀린그림 짝 만들기 요청] theme1_22 - 크리스마스 트리하우스
+
+원본 그림: public/assets/theme1_22_christmas_treehouse.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_22.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 진저브레드 쿠키: 진저브레드 → 작은 눈사람  (위치: 가로 96%, 세로 26% 근처)
+2. 오른쪽 끝 호두까기 병정: 빨간 옷 → 파란 옷  (위치: 가로 97%, 세로 50% 근처)
+3. 위쪽 등불: 노란 불빛 → 파란 불빛  (위치: 가로 74%, 세로 6% 근처)
+4. 아래쪽 장난감 기차: 빨간 기차 → 파란 기차  (위치: 가로 41%, 세로 87% 근처)
+5. 왼쪽 양말: 빨간 양말 → 초록 양말  (위치: 가로 10%, 세로 46% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the gingerbread man hanging at the upper right becomes a small snowman ornament; (2) the nutcracker soldier at the right edge wears a blue coat instead of red; (3) the lantern hanging at the top right of the star glows blue instead of yellow; (4) the red toy train engine on the track at the bottom becomes blue; (5) the red christmas stocking hanging at the left becomes green.

@@ -1,0 +1,18 @@
+{
+  "id": "theme1_07",
+  "theme": "teenieping",
+  "title": "크리스탈 동굴 탐험",
+  "stage": 2,
+  "source": "assets/theme1_07_crystal_cave.jpg",
+  "edited": "work/edited/theme1_07.png",
+  "imageA": "assets/pairs/theme1_07_a.jpg",
+  "imageB": "assets/pairs/theme1_07_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 17.5, "y": 17.5, "w": 18, "h": 27 }, "target": "왼쪽 커다란 분홍 수정", "change": "분홍 수정 → 초록 수정", "en": "the huge pink crystal cluster on the left becomes green", "recolor": { "from": "pink", "to": "green", "solid": true } },
+    { "box": { "x": 34.5, "y": 33.5, "w": 12, "h": 15.5 }, "target": "보라색 자수정 돌", "change": "보라색 → 주황색", "en": "the purple amethyst geode in the middle becomes orange inside", "recolor": { "from": "purple", "to": "orange" } },
+    { "box": { "x": 16.5, "y": 10, "w": 8.5, "h": 8 }, "target": "왼쪽 위 박쥐", "change": "주황 박쥐 → 보라 박쥐", "en": "the orange bat flying at the upper left becomes purple", "recolor": { "from": "orange", "to": "purple" } },
+    { "box": { "x": 40.5, "y": 62.5, "w": 6, "h": 8 }, "target": "파란 머리 요정이 든 지도", "change": "갈색 지도 → 하늘색 지도", "en": "the tan paper map held by the blue-haired fairy on the bridge becomes light blue", "recolor": { "from": "orange", "to": "lightblue" } },
+    { "box": { "x": 23, "y": 57, "w": 4.5, "h": 10 }, "target": "왼쪽 요정의 등불", "change": "노란 불빛 → 초록 불빛", "en": "the lantern carried by the girl on the left glows green instead of yellow", "recolor": { "from": "yellow", "to": "green" } }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "size": "1376x768",
+  "editedSize": "1376x768",
+  "outsideChangedPixels": 0,
+  "editedNoise": 0,
+  "boxes": [
+    { "index": 0, "changedRatio": 0.38, "spill": 0 },
+    { "index": 1, "changedRatio": 0.36, "spill": 0 },
+    { "index": 2, "changedRatio": 0.28, "spill": 12.3 },
+    { "index": 3, "changedRatio": 0.43, "spill": 0.41 },
+    { "index": 4, "changedRatio": 0.31, "spill": 0 },
+    { "index": 5, "changedRatio": 0.39, "spill": 0 },
+    { "index": 6, "changedRatio": 0.17, "spill": 0 }
+  ],
+  "warnings": [],
+  "checkedAt": "2026-11-30T01:02:26"
+}

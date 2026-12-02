@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import confetti from 'canvas-confetti';
-import { Difference, GameTheme, PuzzleData, ShopItem, UserAccount } from './types';
+import { Difference, GameTheme, HintArea, PuzzleData, ShopItem, UserAccount } from './types';
 import { generatePuzzle } from './utils/puzzleGenerator';
 import { sound } from './utils/sound';
 import {
@@ -30,6 +30,32 @@ const ROUNDS_PER_STAGE = 5;
 
 const getStageTime = (stage: number) => Math.max(60, 180 - (stage - 1) * 10);
 
+// 힌트: 라운드마다 쓸 수 있는 횟수, 보여주는 시간, 동그라미 반지름(그림판 가로에 대한 퍼센트)
+const HINTS_PER_ROUND = 3;
+const HINT_SHOW_MS = 3000;
+const HINT_RADIUS = 14;
+
+// 못 찾은 곳 하나를 골라, 그곳이 동그라미 안에 들어오되 한가운데는 아니게 살짝 비킨 동그라미를 만든다
+function makeHintArea(puzzle: PuzzleData): HintArea | null {
+  const left = puzzle.differences.filter(d => !d.found);
+  if (left.length === 0) return null;
+  const target = left[Math.floor(Math.random() * left.length)];
+  const aspect = puzzle.aspectRatio ?? 4 / 3; // 가로÷세로
+  const rx = HINT_RADIUS;
+  const ry = HINT_RADIUS * aspect; // 화면에서 동그랗게 보이도록 세로 퍼센트를 늘린다
+  const angle = Math.random() * Math.PI * 2;
+  const shift = 0.4 + Math.random() * 0.15; // 반지름의 40~55%만큼 비킨다
+  const clamp = (v: number, r: number) => Math.min(100 - r * 0.5, Math.max(r * 0.5, v));
+  let x = clamp(target.leftX + Math.cos(angle) * rx * shift, rx);
+  let y = clamp(target.leftY + Math.sin(angle) * ry * shift, ry);
+  // 그림 가장자리에서 밀려나 정답이 동그라미 밖으로 나가면 정답 쪽으로 되돌린다
+  if (((target.leftX - x) / rx) ** 2 + ((target.leftY - y) / ry) ** 2 > 0.64) {
+    x = target.leftX;
+    y = target.leftY;
+  }
+  return { x, y, rx, ry };
+}
+
 export const App: React.FC = () => {
   // 1. Auth & User Profile State
   const [activeUser, setActiveUser] = useState<UserAccount | null>(() => getActiveUser());
@@ -54,6 +80,17 @@ export const App: React.FC = () => {
   const [puzzle, setPuzzle] = useState<PuzzleData>(() => generatePuzzle(1, 1, 'teenieping'));
   const [isAnswerMode, setIsAnswerMode] = useState(false);
   const [soundEnabled, setSoundEnabled] = useState(true);
+
+  // 힌트
+  const [hintsLeft, setHintsLeft] = useState(HINTS_PER_ROUND);
+  const [hint, setHint] = useState<HintArea | null>(null);
+  const hintTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const clearHint = useCallback(() => {
+    if (hintTimerRef.current) clearTimeout(hintTimerRef.current);
+    hintTimerRef.current = null;
+    setHint(null);
+  }, []);
 
   // 6. Modals
   const [showRoundClear, setShowRoundClear] = useState(false);
@@ -81,7 +118,23 @@ export const App: React.FC = () => {
     setTimeLeft(getStageTime(newStage));
     setIsTimerRunning(true);
     setIsAnswerMode(false);
-  }, []);
+    setHintsLeft(HINTS_PER_ROUND);
+    clearHint();
+  }, [clearHint]);
+
+  // 힌트 버튼: 대략적인 위치를 잠깐 보여준다
+  const handleHint = () => {
+    if (isAnswerMode || hint || hintsLeft <= 0) return;
+    const area = makeHintArea(puzzle);
+    if (!area) return;
+    sound.playPop();
+    setHintsLeft(prev => prev - 1);
+    setHint(area);
+    hintTimerRef.current = setTimeout(() => {
+      hintTimerRef.current = null;
+      setHint(null);
+    }, HINT_SHOW_MS);
+  };
 
   // Timer countdown effect
   useEffect(() => {
@@ -105,6 +158,7 @@ export const App: React.FC = () => {
   const triggerAnswerKeyMode = () => {
     setIsTimerRunning(false);
     setIsAnswerMode(true);
+    clearHint();
     sound.playGameOver();
   };
 
@@ -268,9 +322,12 @@ export const App: React.FC = () => {
   const differencesLeft = puzzle.differences.filter(d => !d.found).length;
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-amber-50 via-rose-50/40 to-amber-100 flex flex-col justify-between p-2 md:p-4 relative">
+    <div className="min-h-screen bg-gradient-to-b from-amber-50 via-rose-50/40 to-amber-100 relative pb-4">
       {/* Custom Mouse Cursor & Touch Particle Trail */}
       <CursorPointer equippedItem={equippedItem} />
+
+      {/* 게임 화면: 화면 높이에 딱 맞춰서 스크롤 없이 두 그림이 다 보이게 한다 */}
+      <div className="h-[100dvh] flex flex-col p-2 md:p-3 short:p-1">
 
       {/* Header HUD (Auth info, Theme Switcher, Hearts, Stamps, Coins, Timer) */}
       <HeaderHUD
@@ -294,17 +351,38 @@ export const App: React.FC = () => {
         activeUser={activeUser}
         onSwitchUser={handleSwitchUser}
         onOpenStageSelect={() => setShowStageSelect(true)}
+        hintsLeft={hintsLeft}
+        hintsMax={HINTS_PER_ROUND}
+        hintDisabled={isAnswerMode || Boolean(hint) || hintsLeft <= 0 || differencesLeft === 0}
+        onHint={handleHint}
       />
 
       {/* Main Game Boards (Left / Right with Dual Coordinates & Independent Circles) */}
-      <main className="flex-1 flex flex-col justify-center my-2">
-        <GameBoard
-          puzzle={puzzle}
-          isAnswerMode={isAnswerMode}
-          onDifferenceFound={handleDifferenceFound}
-          onMissClick={handleMissClick}
-        />
+      <main className="flex-1 min-h-0 flex flex-col">
+        {/* 이번 라운드 그림의 제목·부제 (가운데) */}
+        <div className="shrink-0 flex justify-center px-2 mb-1.5">
+          <div className="min-w-0 text-center">
+            <h2 className="text-lg md:text-2xl short:text-base font-black text-amber-950 leading-tight truncate">
+              {puzzle.themeName}
+            </h2>
+            {puzzle.subtitle && (
+              <p className="text-xs md:text-sm font-bold text-amber-800/80 leading-snug truncate short:hidden">
+                {puzzle.subtitle}
+              </p>
+            )}
+          </div>
+        </div>
+        <div className="flex-1 min-h-0">
+          <GameBoard
+            puzzle={puzzle}
+            hint={hint}
+            isAnswerMode={isAnswerMode}
+            onDifferenceFound={handleDifferenceFound}
+            onMissClick={handleMissClick}
+          />
+        </div>
       </main>
+      </div>
 
       {/* Friends Status & URL Sharing */}
       {activeUser && (

@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_45 - 솜털 구름 공장
+
+원본 그림: public/assets/theme1_45_fluffy_cloud_factory.jpg  (크기 1376x768)
+저장 위치: work/edited/theme1_45.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1376x768), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 하늘의 분홍 하트 구름: 분홍 하트 → 노란 하트  (위치: 가로 36%, 세로 9% 근처)
+2. 하늘의 노란 별: 노란 별 → 분홍 별  (위치: 가로 47%, 세로 10% 근처)
+3. 하늘을 나는 토끼: 하얀 토끼 → 갈색 토끼  (위치: 가로 54%, 세로 14% 근처)
+4. 하늘의 하얀 새: 하얀 새 → 파랑새  (위치: 가로 63%, 세로 6% 근처)
+5. 왼쪽 위 찻잔: 하얀 찻잔 → 노란 찻잔  (위치: 가로 6%, 세로 23% 근처)
+6. 왼쪽 위 작은 새: 파란 새 → 빨간 새  (위치: 가로 22%, 세로 9% 근처)
+7. 오른쪽 위 수정: 하늘색 수정 → 보라 수정  (위치: 가로 97%, 세로 4% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1376x768), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the pink heart-shaped cloud in the sky becomes yellow; (2) the big yellow star in the sky becomes pink; (3) the white bunny floating in the sky becomes brown; (4) the white dove flying at the top becomes a blue bird; (5) the white teacup on the upper left shelf becomes yellow; (6) the tiny blue bird perched at the upper left becomes red; (7) the light blue crystal at the top right corner becomes purple.

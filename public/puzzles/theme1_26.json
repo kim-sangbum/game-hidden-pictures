@@ -1,0 +1,20 @@
+{
+  "id": "theme1_26",
+  "theme": "teenieping",
+  "title": "실타래 공방",
+  "stage": 6,
+  "source": "assets/theme1_26_yarn_workshop.jpg",
+  "edited": "work/edited/theme1_26.png",
+  "imageA": "assets/pairs/theme1_26_a.jpg",
+  "imageB": "assets/pairs/theme1_26_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 66, "y": 76.5, "w": 10, "h": 10 }, "target": "오른쪽 바늘꽂이", "change": "빨간 바늘꽂이 → 초록 바늘꽂이", "en": "the red pincushion on the table at the lower right becomes green", "recolor": { "from": "red", "to": "green" } },
+    { "box": { "x": 26, "y": 65, "w": 5, "h": 4.5 }, "target": "탁자 위 찻잔", "change": "하얀 찻잔 → 분홍 찻잔", "en": "the white teacup on the table at the left becomes pink", "recolor": { "from": "white", "to": "pink" } },
+    { "box": { "x": 60.5, "y": 68, "w": 4.5, "h": 5.5 }, "target": "바닥의 빨간 실뭉치", "change": "빨간 실뭉치 → 파란 실뭉치", "en": "the small red ball of yarn on the floor becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 17.5, "y": 54, "w": 8.5, "h": 10 }, "target": "탁자 위 금색 모래성 장식", "change": "분홍 지붕 → 파란 지붕", "en": "the pink roofs on the little golden castle ornament on the left table become blue", "recolor": { "from": "pink", "to": "blue" } },
+    { "box": { "x": 68, "y": 16, "w": 4, "h": 4.5 }, "target": "창가 찻잔", "change": "하얀 찻잔 → 노란 찻잔", "en": "the tiny white teacup on the window sill becomes yellow", "recolor": { "from": "white", "to": "yellow" } },
+    { "box": { "x": 5.6, "y": 45.2, "w": 9.2, "h": 13.7 }, "target": "왼쪽 하얀 드레스", "change": "하얀 드레스 → 분홍 드레스", "en": "the small white dress on the dress form at the left becomes pink", "recolor": { "from": "cream", "to": "pink" } },
+    { "box": { "x": 37, "y": 81, "w": 4.5, "h": 6 }, "target": "바닥의 은색 골무", "change": "은색 골무 → 금색 골무", "en": "the small silver thimble on the floor at the bottom becomes gold", "recolor": { "from": "silver", "to": "gold" } }
+  ]
+}

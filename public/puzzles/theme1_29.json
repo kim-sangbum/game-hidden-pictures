@@ -1,0 +1,20 @@
+{
+  "id": "theme1_29",
+  "theme": "teenieping",
+  "title": "책장 속 도서관",
+  "stage": 6,
+  "source": "assets/theme1_29_bookshelf_library.jpg",
+  "edited": "work/edited/theme1_29.png",
+  "imageA": "assets/pairs/theme1_29_a.jpg",
+  "imageB": "assets/pairs/theme1_29_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 69.5, "y": 77, "w": 10, "h": 10 }, "target": "책상 위 초록 스탠드", "change": "초록 갓 → 빨간 갓", "en": "the green shade of the desk lamp on the lower right desk becomes red", "recolor": { "from": "green", "to": "red" } },
+    { "box": { "x": 83, "y": 56.5, "w": 9.5, "h": 11.5 }, "target": "오른쪽 의자", "change": "빨간 의자 → 파란 의자", "en": "the red armchair in the reading nook on the right becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 39, "y": 8.5, "w": 3.5, "h": 7 }, "target": "위쪽 등불", "change": "노란 불빛 → 파란 불빛", "en": "the small lantern on the top shelf railing glows blue instead of yellow", "recolor": { "from": "yellow", "to": "blue" } },
+    { "box": { "x": 5, "y": 2, "w": 7.5, "h": 5 }, "target": "왼쪽 위 날개 달린 책", "change": "초록 책 → 빨간 책", "en": "the small green flying book with white wings at the top left becomes red", "recolor": { "from": "green", "to": "red" } },
+    { "box": { "x": 91.6, "y": 48, "w": 2.8, "h": 30 }, "target": "오른쪽 빨간 책", "change": "빨간 책 → 초록 책", "en": "the tall red book standing next to the FAIRY LEGENDS book becomes green", "recolor": { "from": "red", "to": "green", "solid": true } },
+    { "box": { "x": 95, "y": 2.5, "w": 4.5, "h": 6.5 }, "target": "오른쪽 위 초록 수정", "change": "초록 수정 → 보라 수정", "en": "the small green crystal on top of the books at the upper right becomes purple", "recolor": { "from": "green", "to": "purple" } },
+    { "box": { "x": 30, "y": 38.5, "w": 8, "h": 7.5 }, "target": "사다리 위 노란 옷 요정", "change": "노란 옷 → 초록 옷", "en": "the yellow shirt of the fairy climbing the ladder becomes green", "recolor": { "from": "yellow", "to": "green" } }
+  ]
+}

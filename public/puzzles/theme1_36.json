@@ -1,0 +1,20 @@
+{
+  "id": "theme1_36",
+  "theme": "teenieping",
+  "title": "아이스크림 협곡",
+  "stage": 8,
+  "source": "assets/theme1_36_icecream_canyon.jpg",
+  "edited": "work/edited/theme1_36.png",
+  "imageA": "assets/pairs/theme1_36_a.jpg",
+  "imageB": "assets/pairs/theme1_36_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 79.7, "y": 16.4, "w": 11.5, "h": 19.1 }, "target": "오른쪽 위 체리", "change": "빨간 체리 → 노란 체리", "en": "the big red cherry at the upper right becomes yellow", "recolor": { "from": "red", "to": "yellow" } },
+    { "box": { "x": 55.5, "y": 33.5, "w": 9, "h": 8 }, "target": "북극곰", "change": "하얀 북극곰 → 갈색 곰", "en": "the white polar bear standing on the ice at the upper middle becomes a brown bear", "recolor": { "from": "white", "to": "brown" } },
+    { "box": { "x": 2.5, "y": 33, "w": 7.5, "h": 7 }, "target": "왼쪽 젤리 사탕", "change": "알록달록 젤리 → 모두 파란 젤리", "en": "the three colorful gumdrops on the scaffold at the left all become blue", "recolor": { "from": "any", "to": "blue" } },
+    { "box": { "x": 62.5, "y": 84, "w": 7.5, "h": 10 }, "target": "아래쪽 장난감 기차", "change": "빨간 기차 → 파란 기차", "en": "the red toy steam engine on the tracks at the bottom becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 93.5, "y": 82, "w": 6.5, "h": 14 }, "target": "오른쪽 아래 수정", "change": "하늘색 수정 → 분홍 수정", "en": "the light blue crystal cluster at the lower right corner becomes pink", "recolor": { "from": "lightblue", "to": "pink" } },
+    { "box": { "x": 12, "y": 91, "w": 6, "h": 8.5 }, "target": "왼쪽 아래 초록 젤리", "change": "초록 젤리 → 빨간 젤리", "en": "the green gumdrop at the bottom left becomes red", "recolor": { "from": "green", "to": "red" } },
+    { "box": { "x": 93, "y": 74, "w": 4, "h": 4.5 }, "target": "오른쪽 초록 젤리", "change": "초록 젤리 → 빨간 젤리", "en": "the small green gumdrop at the right becomes red", "recolor": { "from": "green", "to": "red" } }
+  ]
+}

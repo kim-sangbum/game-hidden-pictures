@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_47 - 수정 구슬 속 겨울
+
+원본 그림: public/assets/theme1_47_snowglobe_winter.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_47.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 집 굴뚝: 빨간 벽돌 굴뚝 → 파란 굴뚝  (위치: 가로 33%, 세로 18% 근처)
+2. 선물 상자: 빨강·초록 선물 → 파란 선물  (위치: 가로 61%, 세로 51% 근처)
+3. 눈사람의 목도리: 파란 목도리 → 빨간 목도리  (위치: 가로 35%, 세로 41% 근처)
+4. 썰매를 끄는 하얀 동물: 하얀 동물 → 갈색 동물  (위치: 가로 52%, 세로 63% 근처)
+5. 보석함 위 초록 보석: 초록 보석 → 빨간 보석  (위치: 가로 29%, 세로 81% 근처)
+6. 오른쪽 선물 상자: 분홍 상자 → 초록 상자  (위치: 가로 96%, 세로 68% 근처)
+7. 아래쪽 별 쿠키: 별 쿠키 → 하트 쿠키  (위치: 가로 73%, 세로 94% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the red brick chimney on the left gingerbread house becomes blue; (2) the small red and green gift boxes in the snow become blue; (3) the blue scarf of the snowman in the middle left becomes red; (4) the white animal pulling the sleigh at the front becomes brown; (5) the green gem on the front of the music box base becomes red; (6) the pink gift box with a silver bow on the right becomes green; (7) the star-shaped gingerbread cookie at the bottom becomes heart-shaped.

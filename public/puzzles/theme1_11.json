@@ -1,0 +1,18 @@
+{
+  "id": "theme1_11",
+  "theme": "teenieping",
+  "title": "마법의 빵집",
+  "stage": 3,
+  "source": "assets/theme1_11_magic_bakery.jpg",
+  "edited": "work/edited/theme1_11.png",
+  "imageA": "assets/pairs/theme1_11_a.jpg",
+  "imageB": "assets/pairs/theme1_11_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 68, "y": 36.5, "w": 4, "h": 5.5 }, "target": "식빵 위 딸기", "change": "빨간 딸기 → 초록 딸기", "en": "the red strawberry on top of the giant loaf becomes green", "recolor": { "from": "red", "to": "green" } },
+    { "box": { "x": 74.5, "y": 19.5, "w": 6.5, "h": 9 }, "target": "오른쪽 위 구리 냄비", "change": "구리색 냄비 → 파란 냄비", "en": "the copper pot on the shelf at the upper right becomes blue", "recolor": { "from": "orange", "to": "blue" } },
+    { "box": { "x": 21.5, "y": 13, "w": 4.5, "h": 6 }, "target": "화덕 위 파랑새", "change": "회청색 새 → 노란 새", "en": "the little light blue bird sitting on top of the oven becomes yellow", "recolor": { "from": "bluegrey", "to": "yellow" } },
+    { "box": { "x": 54.5, "y": 72.5, "w": 6.5, "h": 12 }, "target": "아래쪽 요리사 쥐", "change": "회색 쥐 → 하얀 쥐", "en": "the grey chef mouse holding a pretzel at the bottom becomes white", "recolor": { "from": "grey", "to": "white" } },
+    { "box": { "x": 20, "y": 60.5, "w": 5, "h": 9 }, "target": "왼쪽 잼 병 뚜껑", "change": "빨간 뚜껑 → 초록 뚜껑", "en": "the red checkered lid of the jam jar on the left counter becomes green", "recolor": { "from": "red", "to": "green" } }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "theme1_12",
+  "theme": "teenieping",
+  "title": "바닷속 진주 궁전",
+  "stage": 3,
+  "source": "assets/theme1_12_underwater_palace.jpg",
+  "edited": "work/edited/theme1_12.png",
+  "imageA": "assets/pairs/theme1_12_a.jpg",
+  "imageB": "assets/pairs/theme1_12_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 82.5, "y": 49.5, "w": 13, "h": 11.5 }, "target": "오른쪽 바다거북", "change": "초록 거북 → 주황 거북", "en": "the green sea turtle swimming on the right becomes orange", "recolor": { "from": "green", "to": "orange" } },
+    { "box": { "x": 17.5, "y": 23.5, "w": 5.5, "h": 5 }, "target": "왼쪽 위 흰동가리", "change": "주황 물고기 → 보라 물고기", "en": "the orange clownfish at the upper left becomes purple", "recolor": { "from": "orange", "to": "purple" } },
+    { "box": { "x": 47.5, "y": 48.5, "w": 6, "h": 7 }, "target": "조개 침대 위 진주", "change": "하얀 진주 → 분홍 진주", "en": "the big glowing white pearl on the shell bed becomes pink", "recolor": { "from": "white", "to": "pink" } },
+    { "box": { "x": 87.5, "y": 74.5, "w": 5.5, "h": 15 }, "target": "오른쪽 주황 해마", "change": "주황 해마 → 초록 해마", "en": "the orange seahorse on the right by the stables becomes green", "recolor": { "from": "orange", "to": "green" } },
+    { "box": { "x": 26, "y": 14, "w": 4, "h": 4.5 }, "target": "왼쪽 탑 꼭대기 불가사리", "change": "주황 불가사리 → 파란 불가사리", "en": "the orange starfish on top of the left castle tower becomes blue", "recolor": { "from": "orange", "to": "blue" } }
+  ]
+}

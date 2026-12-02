@@ -6,6 +6,10 @@ export default {
   ],
   theme: {
     extend: {
+      // 휴대폰을 가로로 돌린 것처럼 높이가 낮은 화면. short:hidden 처럼 쓴다
+      screens: {
+        short: { raw: '(max-height: 520px)' },
+      },
       fontFamily: {
         kids: ['"Gamja Flower"', '"Gaegu"', 'sans-serif'],
       },

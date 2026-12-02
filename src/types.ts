@@ -91,17 +91,32 @@ export interface Difference {
   rightY: number;
   rightSize: number;
   rightRadius: number;
+
+  // 짝 그림 퍼즐의 정답 상자 (그림 크기에 대한 퍼센트). 있으면 원 대신 이 상자로 판정한다
+  box?: { x: number; y: number; w: number; h: number };
 }
 
 export interface PuzzleData {
   theme: GameTheme;
   themeName: string;
+  // 그림 위에 제목과 함께 보여주는 한 줄 설명 (없으면 제목만 보인다)
+  subtitle?: string;
   bgGradient: string;
   stickers: PlacedSticker[];
   differences: Difference[];
   illustrationMode?: boolean;
   originalImage?: string;
   diffImage?: string;
+  // 그림의 가로÷세로 비율. 있으면 그림판을 이 비율로 만들어 그림이 잘리지 않게 한다
+  aspectRatio?: number;
+}
+
+// 힌트로 보여주는 대략적인 동그라미 (그림판에 대한 퍼센트, 가운데 좌표와 가로·세로 반지름)
+export interface HintArea {
+  x: number;
+  y: number;
+  rx: number;
+  ry: number;
 }
 
 export interface UserAccount {

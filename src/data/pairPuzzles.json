@@ -1,0 +1,2702 @@
+[
+    {
+        "id":  "theme1_01",
+        "theme":  "teenieping",
+        "overallRound":  1,
+        "title":  "구름 위 놀이공원",
+        "imageA":  "/assets/pairs/theme1_01_a.jpg",
+        "imageB":  "/assets/pairs/theme1_01_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  5.4,
+                                "y":  2.8,
+                                "w":  14.2,
+                                "h":  17.3,
+                                "description":  "노란 초승달 → 하늘색 초승달"
+                            },
+                            {
+                                "x":  57.9,
+                                "y":  21.8,
+                                "w":  7.9,
+                                "h":  10.6,
+                                "description":  "노란 별 → 빨간 하트"
+                            },
+                            {
+                                "x":  30.8,
+                                "y":  31.6,
+                                "w":  6.3,
+                                "h":  4.9,
+                                "description":  "분홍 찻잔 → 노란 찻잔"
+                            },
+                            {
+                                "x":  73,
+                                "y":  52.3,
+                                "w":  9.5,
+                                "h":  6,
+                                "description":  "분홍 글씨 → 초록 글씨"
+                            },
+                            {
+                                "x":  34,
+                                "y":  79.5,
+                                "w":  5,
+                                "h":  7.5,
+                                "description":  "빨간 곰젤리 → 파란 곰젤리"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_02",
+        "theme":  "teenieping",
+        "overallRound":  2,
+        "title":  "과자 숲속 캠핑",
+        "imageA":  "/assets/pairs/theme1_02_a.jpg",
+        "imageB":  "/assets/pairs/theme1_02_b.jpg",
+        "width":  1376,
+        "height":  768,
+        "differences":  [
+                            {
+                                "x":  47,
+                                "y":  1,
+                                "w":  6.5,
+                                "h":  9,
+                                "description":  "노란 초승달 → 분홍 초승달"
+                            },
+                            {
+                                "x":  58.7,
+                                "y":  9.1,
+                                "w":  4.3,
+                                "h":  8.7,
+                                "description":  "빨간 버섯 → 파란 버섯"
+                            },
+                            {
+                                "x":  70,
+                                "y":  64,
+                                "w":  6.5,
+                                "h":  17,
+                                "description":  "하얀 토끼 → 분홍 토끼"
+                            },
+                            {
+                                "x":  20.5,
+                                "y":  70.5,
+                                "w":  7.5,
+                                "h":  16,
+                                "description":  "갈색 다람쥐 → 하얀 다람쥐"
+                            },
+                            {
+                                "x":  8.5,
+                                "y":  57.5,
+                                "w":  9,
+                                "h":  13,
+                                "description":  "빨간 버섯 → 파란 버섯"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_03",
+        "theme":  "teenieping",
+        "overallRound":  3,
+        "title":  "마카롱 티파티",
+        "imageA":  "/assets/pairs/theme1_03_a.jpg",
+        "imageB":  "/assets/pairs/theme1_03_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  40.5,
+                                "y":  46.5,
+                                "w":  13.5,
+                                "h":  15.5,
+                                "description":  "보라색 → 주황색"
+                            },
+                            {
+                                "x":  18.5,
+                                "y":  4,
+                                "w":  7,
+                                "h":  14,
+                                "description":  "노란 불빛 → 분홍 불빛"
+                            },
+                            {
+                                "x":  69,
+                                "y":  0,
+                                "w":  7.5,
+                                "h":  5.5,
+                                "description":  "분홍 지붕 → 파란 지붕"
+                            },
+                            {
+                                "x":  93,
+                                "y":  39,
+                                "w":  7,
+                                "h":  15,
+                                "description":  "분홍 장미 → 노란 장미"
+                            },
+                            {
+                                "x":  55.5,
+                                "y":  11.5,
+                                "w":  8,
+                                "h":  10.5,
+                                "description":  "하얀 찻주전자 → 파란 찻주전자"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_04",
+        "theme":  "teenieping",
+        "overallRound":  4,
+        "title":  "은하수 뱃놀이",
+        "imageA":  "/assets/pairs/theme1_04_a.jpg",
+        "imageB":  "/assets/pairs/theme1_04_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  42.5,
+                                "y":  69.5,
+                                "w":  12,
+                                "h":  18,
+                                "description":  "하늘색 돌고래 → 분홍 돌고래"
+                            },
+                            {
+                                "x":  19,
+                                "y":  51,
+                                "w":  6.5,
+                                "h":  8,
+                                "description":  "노란 별 → 빨간 하트"
+                            },
+                            {
+                                "x":  47.5,
+                                "y":  30.5,
+                                "w":  8,
+                                "h":  8,
+                                "description":  "보라 줄무늬 → 초록 줄무늬"
+                            },
+                            {
+                                "x":  5,
+                                "y":  3,
+                                "w":  6.5,
+                                "h":  8,
+                                "description":  "노란 초승달 → 하늘색 초승달"
+                            },
+                            {
+                                "x":  82.5,
+                                "y":  87,
+                                "w":  7,
+                                "h":  9,
+                                "description":  "분홍 불가사리 → 노란 불가사리"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_05",
+        "theme":  "teenieping",
+        "overallRound":  5,
+        "title":  "무지개 미끄럼틀",
+        "imageA":  "/assets/pairs/theme1_05_a.jpg",
+        "imageB":  "/assets/pairs/theme1_05_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  91,
+                                "y":  23.5,
+                                "w":  9,
+                                "h":  11,
+                                "description":  "빨간 지붕 → 파란 지붕"
+                            },
+                            {
+                                "x":  71.5,
+                                "y":  49,
+                                "w":  7,
+                                "h":  9,
+                                "description":  "노란 오리 → 분홍 오리"
+                            },
+                            {
+                                "x":  0.1,
+                                "y":  65.9,
+                                "w":  9.6,
+                                "h":  12.3,
+                                "description":  "노란 별 → 빨간 별"
+                            },
+                            {
+                                "x":  89.5,
+                                "y":  73.5,
+                                "w":  7,
+                                "h":  10,
+                                "description":  "금화 → 은화"
+                            },
+                            {
+                                "x":  32,
+                                "y":  81.5,
+                                "w":  5,
+                                "h":  7.5,
+                                "description":  "빨간 풍선 → 파란 풍선"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_06",
+        "theme":  "teenieping",
+        "overallRound":  6,
+        "title":  "찻잔 목욕탕",
+        "imageA":  "/assets/pairs/theme1_06_a.jpg",
+        "imageB":  "/assets/pairs/theme1_06_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  46.5,
+                                "y":  33.5,
+                                "w":  7,
+                                "h":  7.5,
+                                "description":  "노란 오리 → 파란 오리"
+                            },
+                            {
+                                "x":  35.5,
+                                "y":  78.5,
+                                "w":  7.5,
+                                "h":  7.5,
+                                "description":  "분홍 비누 → 하늘색 비누"
+                            },
+                            {
+                                "x":  58.5,
+                                "y":  76.5,
+                                "w":  8,
+                                "h":  10,
+                                "description":  "노란 스펀지 → 초록 스펀지"
+                            },
+                            {
+                                "x":  73,
+                                "y":  65,
+                                "w":  11,
+                                "h":  20,
+                                "description":  "노란 원피스 → 보라 원피스"
+                            },
+                            {
+                                "x":  48,
+                                "y":  51.5,
+                                "w":  6,
+                                "h":  6,
+                                "description":  "빨간 딸기 → 노란 딸기"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_07",
+        "theme":  "teenieping",
+        "overallRound":  7,
+        "title":  "크리스탈 동굴 탐험",
+        "imageA":  "/assets/pairs/theme1_07_a.jpg",
+        "imageB":  "/assets/pairs/theme1_07_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  17.5,
+                                "y":  17.5,
+                                "w":  18,
+                                "h":  27,
+                                "description":  "분홍 수정 → 초록 수정"
+                            },
+                            {
+                                "x":  34.5,
+                                "y":  33.5,
+                                "w":  12,
+                                "h":  15.5,
+                                "description":  "보라색 → 주황색"
+                            },
+                            {
+                                "x":  16.5,
+                                "y":  10,
+                                "w":  8.5,
+                                "h":  8,
+                                "description":  "주황 박쥐 → 보라 박쥐"
+                            },
+                            {
+                                "x":  40.5,
+                                "y":  62.5,
+                                "w":  6,
+                                "h":  8,
+                                "description":  "갈색 지도 → 하늘색 지도"
+                            },
+                            {
+                                "x":  23,
+                                "y":  57,
+                                "w":  4.5,
+                                "h":  10,
+                                "description":  "노란 불빛 → 초록 불빛"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_08",
+        "theme":  "teenieping",
+        "overallRound":  8,
+        "title":  "해바라기 미로 정원",
+        "imageA":  "/assets/pairs/theme1_08_a.jpg",
+        "imageB":  "/assets/pairs/theme1_08_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  20,
+                                "y":  83.5,
+                                "w":  16,
+                                "h":  16.5,
+                                "description":  "금색 물뿌리개 → 파란 물뿌리개"
+                            },
+                            {
+                                "x":  14.5,
+                                "y":  52,
+                                "w":  5,
+                                "h":  6,
+                                "description":  "빨간 무당벌레 → 노란 무당벌레"
+                            },
+                            {
+                                "x":  87.5,
+                                "y":  32.5,
+                                "w":  5.5,
+                                "h":  10,
+                                "description":  "켜진 등불 → 파란 불빛 등불"
+                            },
+                            {
+                                "x":  24.5,
+                                "y":  45.5,
+                                "w":  11,
+                                "h":  11,
+                                "description":  "빨간 수레 → 초록 수레"
+                            },
+                            {
+                                "x":  87,
+                                "y":  49.5,
+                                "w":  6,
+                                "h":  7,
+                                "description":  "분홍 나비 → 주황 나비"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_09",
+        "theme":  "teenieping",
+        "overallRound":  9,
+        "title":  "민들레 비행",
+        "imageA":  "/assets/pairs/theme1_09_a.jpg",
+        "imageB":  "/assets/pairs/theme1_09_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  71.5,
+                                "y":  36.5,
+                                "w":  9,
+                                "h":  10.5,
+                                "description":  "무지개 연 → 빨간 연"
+                            },
+                            {
+                                "x":  38.5,
+                                "y":  5,
+                                "w":  10,
+                                "h":  7,
+                                "description":  "줄무늬 → 노란색"
+                            },
+                            {
+                                "x":  91.5,
+                                "y":  23.5,
+                                "w":  5.5,
+                                "h":  17,
+                                "description":  "빨강·흰 줄무늬 → 파랑·흰 줄무늬"
+                            },
+                            {
+                                "x":  50,
+                                "y":  23.5,
+                                "w":  7.5,
+                                "h":  8.5,
+                                "description":  "금색 나침반 → 파란 나침반"
+                            },
+                            {
+                                "x":  12.5,
+                                "y":  32,
+                                "w":  5,
+                                "h":  5.5,
+                                "description":  "노란 별 과자 → 분홍 별 과자"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_10",
+        "theme":  "teenieping",
+        "overallRound":  10,
+        "title":  "초승달 낚시터",
+        "imageA":  "/assets/pairs/theme1_10_a.jpg",
+        "imageB":  "/assets/pairs/theme1_10_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  86.5,
+                                "y":  16,
+                                "w":  9.5,
+                                "h":  15.5,
+                                "description":  "베이지 부엉이 → 회색 부엉이"
+                            },
+                            {
+                                "x":  74.5,
+                                "y":  32.5,
+                                "w":  6,
+                                "h":  8.5,
+                                "description":  "분홍 컵 → 파란 컵"
+                            },
+                            {
+                                "x":  53.5,
+                                "y":  53.5,
+                                "w":  8,
+                                "h":  12,
+                                "description":  "은색 양동이 → 빨간 양동이"
+                            },
+                            {
+                                "x":  7.5,
+                                "y":  56.5,
+                                "w":  5.5,
+                                "h":  7.5,
+                                "description":  "노란 별 → 분홍 별"
+                            },
+                            {
+                                "x":  55.5,
+                                "y":  84.5,
+                                "w":  10,
+                                "h":  10,
+                                "description":  "하얀 물고기 → 주황 금붕어"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_11",
+        "theme":  "teenieping",
+        "overallRound":  11,
+        "title":  "마법의 빵집",
+        "imageA":  "/assets/pairs/theme1_11_a.jpg",
+        "imageB":  "/assets/pairs/theme1_11_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  68,
+                                "y":  36.5,
+                                "w":  4,
+                                "h":  5.5,
+                                "description":  "빨간 딸기 → 초록 딸기"
+                            },
+                            {
+                                "x":  74.5,
+                                "y":  19.5,
+                                "w":  6.5,
+                                "h":  9,
+                                "description":  "구리색 냄비 → 파란 냄비"
+                            },
+                            {
+                                "x":  21.5,
+                                "y":  13,
+                                "w":  4.5,
+                                "h":  6,
+                                "description":  "회청색 새 → 노란 새"
+                            },
+                            {
+                                "x":  54.5,
+                                "y":  72.5,
+                                "w":  6.5,
+                                "h":  12,
+                                "description":  "회색 쥐 → 하얀 쥐"
+                            },
+                            {
+                                "x":  20,
+                                "y":  60.5,
+                                "w":  5,
+                                "h":  9,
+                                "description":  "빨간 뚜껑 → 초록 뚜껑"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_12",
+        "theme":  "teenieping",
+        "overallRound":  12,
+        "title":  "바닷속 진주 궁전",
+        "imageA":  "/assets/pairs/theme1_12_a.jpg",
+        "imageB":  "/assets/pairs/theme1_12_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  82.5,
+                                "y":  49.5,
+                                "w":  13,
+                                "h":  11.5,
+                                "description":  "초록 거북 → 주황 거북"
+                            },
+                            {
+                                "x":  17.5,
+                                "y":  23.5,
+                                "w":  5.5,
+                                "h":  5,
+                                "description":  "주황 물고기 → 보라 물고기"
+                            },
+                            {
+                                "x":  47.5,
+                                "y":  48.5,
+                                "w":  6,
+                                "h":  7,
+                                "description":  "하얀 진주 → 분홍 진주"
+                            },
+                            {
+                                "x":  87.5,
+                                "y":  74.5,
+                                "w":  5.5,
+                                "h":  15,
+                                "description":  "주황 해마 → 초록 해마"
+                            },
+                            {
+                                "x":  26,
+                                "y":  14,
+                                "w":  4,
+                                "h":  4.5,
+                                "description":  "주황 불가사리 → 파란 불가사리"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_13",
+        "theme":  "teenieping",
+        "overallRound":  13,
+        "title":  "토마토 농장 수확",
+        "imageA":  "/assets/pairs/theme1_13_a.jpg",
+        "imageB":  "/assets/pairs/theme1_13_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  31.5,
+                                "y":  60.5,
+                                "w":  11,
+                                "h":  18,
+                                "description":  "초록 애벌레 → 분홍 애벌레"
+                            },
+                            {
+                                "x":  71.5,
+                                "y":  74,
+                                "w":  12,
+                                "h":  14.5,
+                                "description":  "빨간 수레 → 파란 수레"
+                            },
+                            {
+                                "x":  56.5,
+                                "y":  80.5,
+                                "w":  12,
+                                "h":  14,
+                                "description":  "은색 물뿌리개 → 노란 물뿌리개"
+                            },
+                            {
+                                "x":  51.5,
+                                "y":  87.5,
+                                "w":  7,
+                                "h":  8,
+                                "description":  "연두 장갑 → 분홍 장갑"
+                            },
+                            {
+                                "x":  28.2,
+                                "y":  4.6,
+                                "w":  8.9,
+                                "h":  13.5,
+                                "description":  "주황 토마토 → 초록 토마토"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_14",
+        "theme":  "teenieping",
+        "overallRound":  14,
+        "title":  "숲속 음악회",
+        "imageA":  "/assets/pairs/theme1_14_a.jpg",
+        "imageB":  "/assets/pairs/theme1_14_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  72.5,
+                                "y":  60,
+                                "w":  10,
+                                "h":  17,
+                                "description":  "갈색 눈·무늬 → 파란 눈·무늬"
+                            },
+                            {
+                                "x":  55,
+                                "y":  83.5,
+                                "w":  7.5,
+                                "h":  7.5,
+                                "description":  "파란 버섯 → 노란 버섯"
+                            },
+                            {
+                                "x":  91.5,
+                                "y":  20,
+                                "w":  7,
+                                "h":  19,
+                                "description":  "분홍 꽃 → 노란 꽃"
+                            },
+                            {
+                                "x":  34.5,
+                                "y":  72.5,
+                                "w":  6,
+                                "h":  10,
+                                "description":  "주황 조끼 → 파란 조끼"
+                            },
+                            {
+                                "x":  11.5,
+                                "y":  75,
+                                "w":  7.5,
+                                "h":  6.5,
+                                "description":  "금색 열쇠 → 빨간 열쇠"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_15",
+        "theme":  "teenieping",
+        "overallRound":  15,
+        "title":  "우주 정거장",
+        "imageA":  "/assets/pairs/theme1_15_a.jpg",
+        "imageB":  "/assets/pairs/theme1_15_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  53,
+                                "y":  5,
+                                "w":  8.5,
+                                "h":  8.5,
+                                "description":  "빨간 무당벌레 → 파란 무당벌레"
+                            },
+                            {
+                                "x":  27.5,
+                                "y":  3,
+                                "w":  9,
+                                "h":  11,
+                                "description":  "빨간 줄무늬 → 초록 줄무늬"
+                            },
+                            {
+                                "x":  79.5,
+                                "y":  6.5,
+                                "w":  13,
+                                "h":  23,
+                                "description":  "빨간 로켓 → 파란 로켓"
+                            },
+                            {
+                                "x":  4,
+                                "y":  70,
+                                "w":  17.5,
+                                "h":  22,
+                                "description":  "하늘색 상자 → 분홍 상자"
+                            },
+                            {
+                                "x":  79,
+                                "y":  32.5,
+                                "w":  7.5,
+                                "h":  6,
+                                "description":  "은색 비행접시 → 노란 비행접시"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_16",
+        "theme":  "teenieping",
+        "overallRound":  16,
+        "title":  "단풍잎 서핑",
+        "imageA":  "/assets/pairs/theme1_16_a.jpg",
+        "imageB":  "/assets/pairs/theme1_16_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  46.5,
+                                "y":  30.5,
+                                "w":  8,
+                                "h":  6,
+                                "description":  "빨간 물안경 → 파란 물안경"
+                            },
+                            {
+                                "x":  84.5,
+                                "y":  20,
+                                "w":  5,
+                                "h":  9,
+                                "description":  "노란 불빛 → 파란 불빛"
+                            },
+                            {
+                                "x":  91.8,
+                                "y":  13,
+                                "w":  4,
+                                "h":  6.5,
+                                "description":  "갈색 눈 → 파란 눈"
+                            },
+                            {
+                                "x":  0.5,
+                                "y":  94.5,
+                                "w":  4,
+                                "h":  5.5,
+                                "description":  "빨간 무당벌레 → 노란 무당벌레"
+                            },
+                            {
+                                "x":  73.5,
+                                "y":  61.5,
+                                "w":  6.5,
+                                "h":  9,
+                                "description":  "주황 컵 → 분홍 컵"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_17",
+        "theme":  "teenieping",
+        "overallRound":  17,
+        "title":  "눈꽃 요새",
+        "imageA":  "/assets/pairs/theme1_17_a.jpg",
+        "imageB":  "/assets/pairs/theme1_17_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  1.5,
+                                "y":  59.5,
+                                "w":  5.5,
+                                "h":  5.5,
+                                "description":  "주황 → 파란"
+                            },
+                            {
+                                "x":  41.5,
+                                "y":  86,
+                                "w":  9,
+                                "h":  11,
+                                "description":  "분홍 컵 → 파란 컵"
+                            },
+                            {
+                                "x":  92.5,
+                                "y":  65,
+                                "w":  7,
+                                "h":  11,
+                                "description":  "파란 목도리 → 빨간 목도리"
+                            },
+                            {
+                                "x":  72,
+                                "y":  70,
+                                "w":  5.5,
+                                "h":  10,
+                                "description":  "분홍 목도리 → 초록 목도리"
+                            },
+                            {
+                                "x":  90,
+                                "y":  52.5,
+                                "w":  10,
+                                "h":  9,
+                                "description":  "보라 구슬 → 금색 구슬"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_18",
+        "theme":  "teenieping",
+        "overallRound":  18,
+        "title":  "마법 물약 교실",
+        "imageA":  "/assets/pairs/theme1_18_a.jpg",
+        "imageB":  "/assets/pairs/theme1_18_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  51,
+                                "y":  82,
+                                "w":  6.5,
+                                "h":  7.5,
+                                "description":  "초록 개구리 → 주황 개구리"
+                            },
+                            {
+                                "x":  81.5,
+                                "y":  19,
+                                "w":  9.5,
+                                "h":  12.5,
+                                "description":  "금색 안경 → 빨간 안경"
+                            },
+                            {
+                                "x":  70,
+                                "y":  29,
+                                "w":  10.5,
+                                "h":  14,
+                                "description":  "금색 솥 → 은색 솥"
+                            },
+                            {
+                                "x":  94.5,
+                                "y":  1.5,
+                                "w":  5,
+                                "h":  7,
+                                "description":  "금색 초승달 → 은색 초승달"
+                            },
+                            {
+                                "x":  84.5,
+                                "y":  42,
+                                "w":  9,
+                                "h":  9,
+                                "description":  "하얀 절구 → 분홍 절구"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_19",
+        "theme":  "teenieping",
+        "overallRound":  19,
+        "title":  "버섯 하우스 마을",
+        "imageA":  "/assets/pairs/theme1_19_a.jpg",
+        "imageB":  "/assets/pairs/theme1_19_b.jpg",
+        "width":  1376,
+        "height":  768,
+        "differences":  [
+                            {
+                                "x":  59,
+                                "y":  39.5,
+                                "w":  4.5,
+                                "h":  12,
+                                "description":  "청록 문 → 빨간 문"
+                            },
+                            {
+                                "x":  62.5,
+                                "y":  51,
+                                "w":  7,
+                                "h":  7,
+                                "description":  "분홍 줄무늬 → 초록 줄무늬"
+                            },
+                            {
+                                "x":  2.5,
+                                "y":  26.5,
+                                "w":  5,
+                                "h":  6,
+                                "description":  "빨간 무당벌레 → 파란 무당벌레"
+                            },
+                            {
+                                "x":  44,
+                                "y":  69.5,
+                                "w":  5,
+                                "h":  9,
+                                "description":  "노란 달팽이 → 분홍 달팽이"
+                            },
+                            {
+                                "x":  82,
+                                "y":  5,
+                                "w":  4.5,
+                                "h":  7,
+                                "description":  "노란 별 → 분홍 별"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_20",
+        "theme":  "teenieping",
+        "overallRound":  20,
+        "title":  "장난감 기차 여행",
+        "imageA":  "/assets/pairs/theme1_20_a.jpg",
+        "imageB":  "/assets/pairs/theme1_20_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  89.5,
+                                "y":  59,
+                                "w":  7.5,
+                                "h":  8.5,
+                                "description":  "분홍 주전자 → 파란 주전자"
+                            },
+                            {
+                                "x":  22.5,
+                                "y":  69.5,
+                                "w":  4,
+                                "h":  10,
+                                "description":  "빨간 옷 → 파란 옷"
+                            },
+                            {
+                                "x":  47.5,
+                                "y":  58.5,
+                                "w":  5,
+                                "h":  7,
+                                "description":  "금색 종 → 은색 종"
+                            },
+                            {
+                                "x":  0.5,
+                                "y":  54,
+                                "w":  4.8,
+                                "h":  11,
+                                "description":  "빨간 지붕 → 파란 지붕"
+                            },
+                            {
+                                "x":  67.5,
+                                "y":  81.5,
+                                "w":  7.5,
+                                "h":  15,
+                                "description":  "은색 로봇 → 금색 로봇"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_21",
+        "theme":  "teenieping",
+        "overallRound":  21,
+        "title":  "팝콘 화산",
+        "imageA":  "/assets/pairs/theme1_21_a.jpg",
+        "imageB":  "/assets/pairs/theme1_21_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  86.5,
+                                "y":  11.5,
+                                "w":  7.5,
+                                "h":  6.5,
+                                "description":  "빨간 깃발 → 파란 깃발"
+                            },
+                            {
+                                "x":  79.5,
+                                "y":  66.5,
+                                "w":  11,
+                                "h":  9,
+                                "description":  "파란 지붕 → 분홍 지붕"
+                            },
+                            {
+                                "x":  28.5,
+                                "y":  45.5,
+                                "w":  8,
+                                "h":  11,
+                                "description":  "갈색 물레방아 → 빨간 물레방아"
+                            },
+                            {
+                                "x":  2.5,
+                                "y":  40.5,
+                                "w":  3.5,
+                                "h":  5,
+                                "description":  "빨간 체리 → 초록 체리"
+                            },
+                            {
+                                "x":  2.5,
+                                "y":  63.5,
+                                "w":  4.5,
+                                "h":  6,
+                                "description":  "하늘색 → 분홍색"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_22",
+        "theme":  "teenieping",
+        "overallRound":  22,
+        "title":  "크리스마스 트리하우스",
+        "imageA":  "/assets/pairs/theme1_22_a.jpg",
+        "imageB":  "/assets/pairs/theme1_22_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  92.5,
+                                "y":  21.5,
+                                "w":  6,
+                                "h":  10,
+                                "description":  "갈색 쿠키 → 분홍 쿠키"
+                            },
+                            {
+                                "x":  94.5,
+                                "y":  42.5,
+                                "w":  5,
+                                "h":  14,
+                                "description":  "빨간 옷 → 파란 옷"
+                            },
+                            {
+                                "x":  70.5,
+                                "y":  1.5,
+                                "w":  6,
+                                "h":  10,
+                                "description":  "노란 불빛 → 파란 불빛"
+                            },
+                            {
+                                "x":  35.5,
+                                "y":  81.5,
+                                "w":  11,
+                                "h":  11,
+                                "description":  "빨간 기차 → 파란 기차"
+                            },
+                            {
+                                "x":  7.5,
+                                "y":  41.5,
+                                "w":  4,
+                                "h":  8,
+                                "description":  "빨간 양말 → 초록 양말"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_23",
+        "theme":  "teenieping",
+        "overallRound":  23,
+        "title":  "거대 피자 놀이터",
+        "imageA":  "/assets/pairs/theme1_23_a.jpg",
+        "imageB":  "/assets/pairs/theme1_23_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  51.5,
+                                "y":  17,
+                                "w":  7.5,
+                                "h":  9.5,
+                                "description":  "검은 타이어 → 빨간 타이어"
+                            },
+                            {
+                                "x":  22.5,
+                                "y":  1.5,
+                                "w":  4,
+                                "h":  5,
+                                "description":  "빨간 별 → 노란 별"
+                            },
+                            {
+                                "x":  63,
+                                "y":  44.5,
+                                "w":  6.5,
+                                "h":  6,
+                                "description":  "파란 헬멧 → 노란 헬멧"
+                            },
+                            {
+                                "x":  79,
+                                "y":  76,
+                                "w":  12,
+                                "h":  9.5,
+                                "description":  "빨간 체크 → 파란 체크"
+                            },
+                            {
+                                "x":  0,
+                                "y":  79,
+                                "w":  7.5,
+                                "h":  8.5,
+                                "description":  "빨간 토마토 → 노란 토마토"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_24",
+        "theme":  "teenieping",
+        "overallRound":  24,
+        "title":  "은빛 얼음 호수",
+        "imageA":  "/assets/pairs/theme1_24_a.jpg",
+        "imageB":  "/assets/pairs/theme1_24_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  17,
+                                "y":  35.5,
+                                "w":  4,
+                                "h":  6,
+                                "description":  "초록 화환 → 빨간 화환"
+                            },
+                            {
+                                "x":  90.5,
+                                "y":  52,
+                                "w":  5,
+                                "h":  5.5,
+                                "description":  "보라 → 초록"
+                            },
+                            {
+                                "x":  12.5,
+                                "y":  86,
+                                "w":  4.5,
+                                "h":  8,
+                                "description":  "노란 등불 → 초록 등불"
+                            },
+                            {
+                                "x":  34.5,
+                                "y":  34.5,
+                                "w":  4.5,
+                                "h":  5,
+                                "description":  "빨간 버섯 → 파란 버섯"
+                            },
+                            {
+                                "x":  75,
+                                "y":  82.5,
+                                "w":  4.5,
+                                "h":  5,
+                                "description":  "파랑새 → 빨간 새"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_25",
+        "theme":  "teenieping",
+        "overallRound":  25,
+        "title":  "우산 속 피난처",
+        "imageA":  "/assets/pairs/theme1_25_a.jpg",
+        "imageB":  "/assets/pairs/theme1_25_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  21,
+                                "y":  48.5,
+                                "w":  10.5,
+                                "h":  13,
+                                "description":  "노란 비옷 → 분홍 비옷"
+                            },
+                            {
+                                "x":  21.5,
+                                "y":  62,
+                                "w":  6,
+                                "h":  7.5,
+                                "description":  "빨간 장화 → 초록 장화"
+                            },
+                            {
+                                "x":  50.5,
+                                "y":  55.5,
+                                "w":  8,
+                                "h":  13,
+                                "description":  "초록 개구리 → 파란 개구리"
+                            },
+                            {
+                                "x":  60.5,
+                                "y":  47,
+                                "w":  7,
+                                "h":  7.5,
+                                "description":  "구리 주전자 → 파란 주전자"
+                            },
+                            {
+                                "x":  76,
+                                "y":  86.5,
+                                "w":  4,
+                                "h":  5,
+                                "description":  "갈색 달팽이 → 파란 달팽이"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_26",
+        "theme":  "teenieping",
+        "overallRound":  26,
+        "title":  "실타래 공방",
+        "imageA":  "/assets/pairs/theme1_26_a.jpg",
+        "imageB":  "/assets/pairs/theme1_26_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  66,
+                                "y":  76.5,
+                                "w":  10,
+                                "h":  10,
+                                "description":  "빨간 바늘꽂이 → 초록 바늘꽂이"
+                            },
+                            {
+                                "x":  26,
+                                "y":  65,
+                                "w":  5,
+                                "h":  4.5,
+                                "description":  "하얀 찻잔 → 분홍 찻잔"
+                            },
+                            {
+                                "x":  60.5,
+                                "y":  68,
+                                "w":  4.5,
+                                "h":  5.5,
+                                "description":  "빨간 실뭉치 → 파란 실뭉치"
+                            },
+                            {
+                                "x":  17.5,
+                                "y":  54,
+                                "w":  8.5,
+                                "h":  10,
+                                "description":  "분홍 지붕 → 파란 지붕"
+                            },
+                            {
+                                "x":  68,
+                                "y":  16,
+                                "w":  4,
+                                "h":  4.5,
+                                "description":  "하얀 찻잔 → 노란 찻잔"
+                            },
+                            {
+                                "x":  5.6,
+                                "y":  45.2,
+                                "w":  9.2,
+                                "h":  13.7,
+                                "description":  "하얀 드레스 → 분홍 드레스"
+                            },
+                            {
+                                "x":  37,
+                                "y":  81,
+                                "w":  4.5,
+                                "h":  6,
+                                "description":  "은색 골무 → 금색 골무"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_27",
+        "theme":  "teenieping",
+        "overallRound":  27,
+        "title":  "반딧불이 랜턴 축제",
+        "imageA":  "/assets/pairs/theme1_27_a.jpg",
+        "imageB":  "/assets/pairs/theme1_27_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  47,
+                                "y":  2.5,
+                                "w":  5.5,
+                                "h":  6.5,
+                                "description":  "노란 초승달 → 분홍 초승달"
+                            },
+                            {
+                                "x":  17.5,
+                                "y":  14.5,
+                                "w":  6.5,
+                                "h":  9.5,
+                                "description":  "하늘색 별 → 분홍 별"
+                            },
+                            {
+                                "x":  65.2,
+                                "y":  76.7,
+                                "w":  16.4,
+                                "h":  13.6,
+                                "description":  "주황 여우 → 하얀 여우"
+                            },
+                            {
+                                "x":  64.5,
+                                "y":  91,
+                                "w":  5.5,
+                                "h":  6,
+                                "description":  "하얀 찻잔 → 노란 찻잔"
+                            },
+                            {
+                                "x":  87.5,
+                                "y":  51.5,
+                                "w":  4.5,
+                                "h":  6.5,
+                                "description":  "빨간 책 → 파란 책"
+                            },
+                            {
+                                "x":  84.4,
+                                "y":  12.2,
+                                "w":  6.2,
+                                "h":  9.7,
+                                "description":  "주황 별 → 분홍 별"
+                            },
+                            {
+                                "x":  0.5,
+                                "y":  67,
+                                "w":  6.5,
+                                "h":  8.5,
+                                "description":  "빨강·초록 바람개비 → 보라 바람개비"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_28",
+        "theme":  "teenieping",
+        "overallRound":  28,
+        "title":  "거미줄 하프",
+        "imageA":  "/assets/pairs/theme1_28_a.jpg",
+        "imageB":  "/assets/pairs/theme1_28_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  24,
+                                "y":  18,
+                                "w":  6.5,
+                                "h":  4.5,
+                                "description":  "노란 나비넥타이 → 빨간 나비넥타이"
+                            },
+                            {
+                                "x":  69.5,
+                                "y":  5.5,
+                                "w":  4,
+                                "h":  8,
+                                "description":  "노란 불빛 → 초록 불빛"
+                            },
+                            {
+                                "x":  70,
+                                "y":  68,
+                                "w":  12,
+                                "h":  8.5,
+                                "description":  "빨간 상자 → 파란 상자"
+                            },
+                            {
+                                "x":  45.5,
+                                "y":  78,
+                                "w":  4.5,
+                                "h":  5.5,
+                                "description":  "갈색 도토리 → 노란 도토리"
+                            },
+                            {
+                                "x":  78.5,
+                                "y":  57,
+                                "w":  4.5,
+                                "h":  8,
+                                "description":  "갈색 → 빨간색"
+                            },
+                            {
+                                "x":  46,
+                                "y":  90,
+                                "w":  4.5,
+                                "h":  6.5,
+                                "description":  "빨간 딸기 → 하얀 딸기"
+                            },
+                            {
+                                "x":  95.5,
+                                "y":  26,
+                                "w":  4.5,
+                                "h":  5.5,
+                                "description":  "보라 나비 → 노란 나비"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_29",
+        "theme":  "teenieping",
+        "overallRound":  29,
+        "title":  "책장 속 도서관",
+        "imageA":  "/assets/pairs/theme1_29_a.jpg",
+        "imageB":  "/assets/pairs/theme1_29_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  69.5,
+                                "y":  77,
+                                "w":  10,
+                                "h":  10,
+                                "description":  "초록 갓 → 빨간 갓"
+                            },
+                            {
+                                "x":  83,
+                                "y":  56.5,
+                                "w":  9.5,
+                                "h":  11.5,
+                                "description":  "빨간 의자 → 파란 의자"
+                            },
+                            {
+                                "x":  39,
+                                "y":  8.5,
+                                "w":  3.5,
+                                "h":  7,
+                                "description":  "노란 불빛 → 파란 불빛"
+                            },
+                            {
+                                "x":  5,
+                                "y":  2,
+                                "w":  7.5,
+                                "h":  5,
+                                "description":  "초록 책 → 빨간 책"
+                            },
+                            {
+                                "x":  91.6,
+                                "y":  48,
+                                "w":  2.8,
+                                "h":  30,
+                                "description":  "빨간 책 → 초록 책"
+                            },
+                            {
+                                "x":  95,
+                                "y":  2.5,
+                                "w":  4.5,
+                                "h":  6.5,
+                                "description":  "초록 수정 → 보라 수정"
+                            },
+                            {
+                                "x":  30,
+                                "y":  38.5,
+                                "w":  8,
+                                "h":  7.5,
+                                "description":  "노란 옷 → 초록 옷"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_30",
+        "theme":  "teenieping",
+        "overallRound":  30,
+        "title":  "오르골 무도회",
+        "imageA":  "/assets/pairs/theme1_30_a.jpg",
+        "imageB":  "/assets/pairs/theme1_30_b.jpg",
+        "width":  1376,
+        "height":  768,
+        "differences":  [
+                            {
+                                "x":  12,
+                                "y":  10,
+                                "w":  5,
+                                "h":  16.5,
+                                "description":  "노란 → 보라"
+                            },
+                            {
+                                "x":  44,
+                                "y":  22,
+                                "w":  10,
+                                "h":  13,
+                                "description":  "금색 태엽 → 은색 태엽"
+                            },
+                            {
+                                "x":  0,
+                                "y":  18,
+                                "w":  7,
+                                "h":  8,
+                                "description":  "분홍 장미 → 노란 장미"
+                            },
+                            {
+                                "x":  64,
+                                "y":  24,
+                                "w":  9,
+                                "h":  12,
+                                "description":  "분홍 드레스 → 노란 드레스"
+                            },
+                            {
+                                "x":  89.5,
+                                "y":  16.5,
+                                "w":  6.5,
+                                "h":  5,
+                                "description":  "갈색 머리 → 파란 머리"
+                            },
+                            {
+                                "x":  79.5,
+                                "y":  33.5,
+                                "w":  4.5,
+                                "h":  13,
+                                "description":  "분홍 치마 → 하늘색 치마"
+                            },
+                            {
+                                "x":  19.5,
+                                "y":  83,
+                                "w":  4.5,
+                                "h":  7,
+                                "description":  "분홍 가면 → 금색 가면"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_31",
+        "theme":  "teenieping",
+        "overallRound":  31,
+        "title":  "비눗방울 이동",
+        "imageA":  "/assets/pairs/theme1_31_a.jpg",
+        "imageB":  "/assets/pairs/theme1_31_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  11,
+                                "y":  20,
+                                "w":  9,
+                                "h":  10.5,
+                                "description":  "보라 소파 → 초록 소파"
+                            },
+                            {
+                                "x":  21,
+                                "y":  30.5,
+                                "w":  5,
+                                "h":  4,
+                                "description":  "노란 쿠션 → 분홍 쿠션"
+                            },
+                            {
+                                "x":  58.5,
+                                "y":  20.5,
+                                "w":  7,
+                                "h":  6.5,
+                                "description":  "초록 옷 → 분홍 옷"
+                            },
+                            {
+                                "x":  77.5,
+                                "y":  15.5,
+                                "w":  7.5,
+                                "h":  5.5,
+                                "description":  "금색 망원경 → 빨간 망원경"
+                            },
+                            {
+                                "x":  90.5,
+                                "y":  82.5,
+                                "w":  8.5,
+                                "h":  10,
+                                "description":  "노란 꽃 → 분홍 꽃"
+                            },
+                            {
+                                "x":  7,
+                                "y":  56,
+                                "w":  5,
+                                "h":  6,
+                                "description":  "노란 별 → 파란 별"
+                            },
+                            {
+                                "x":  89.5,
+                                "y":  75,
+                                "w":  5,
+                                "h":  6,
+                                "description":  "분홍 얼굴 → 초록 얼굴"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_32",
+        "theme":  "teenieping",
+        "overallRound":  32,
+        "title":  "과일 빙수 산맥",
+        "imageA":  "/assets/pairs/theme1_32_a.jpg",
+        "imageB":  "/assets/pairs/theme1_32_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  17,
+                                "y":  20.5,
+                                "w":  5.5,
+                                "h":  9,
+                                "description":  "빨간 곰젤리 → 초록 곰젤리"
+                            },
+                            {
+                                "x":  90.5,
+                                "y":  24,
+                                "w":  6.5,
+                                "h":  5.5,
+                                "description":  "노란 텐트 → 파란 텐트"
+                            },
+                            {
+                                "x":  51,
+                                "y":  36.5,
+                                "w":  4.5,
+                                "h":  6.5,
+                                "description":  "초록 곰젤리 → 빨간 곰젤리"
+                            },
+                            {
+                                "x":  93.5,
+                                "y":  4.5,
+                                "w":  5.5,
+                                "h":  6.5,
+                                "description":  "빨간 딸기 → 노란 딸기"
+                            },
+                            {
+                                "x":  93,
+                                "y":  48,
+                                "w":  6,
+                                "h":  8,
+                                "description":  "노란 별 → 분홍 별"
+                            },
+                            {
+                                "x":  39.5,
+                                "y":  52,
+                                "w":  5.5,
+                                "h":  8,
+                                "description":  "빨간 곰젤리 → 파란 곰젤리"
+                            },
+                            {
+                                "x":  10.5,
+                                "y":  34,
+                                "w":  5.5,
+                                "h":  6.5,
+                                "description":  "갈색 장화 → 빨간 장화"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_33",
+        "theme":  "teenieping",
+        "overallRound":  33,
+        "title":  "물감 팔레트 공장",
+        "imageA":  "/assets/pairs/theme1_33_a.jpg",
+        "imageB":  "/assets/pairs/theme1_33_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  8,
+                                "y":  2.5,
+                                "w":  12.5,
+                                "h":  16,
+                                "description":  "무지개 열기구 → 빨간 열기구"
+                            },
+                            {
+                                "x":  25.5,
+                                "y":  21.5,
+                                "w":  5,
+                                "h":  5,
+                                "description":  "노란 나비 → 파란 나비"
+                            },
+                            {
+                                "x":  71.5,
+                                "y":  53,
+                                "w":  8,
+                                "h":  6.5,
+                                "description":  "보라 베레모 → 빨간 베레모"
+                            },
+                            {
+                                "x":  93.5,
+                                "y":  48,
+                                "w":  6,
+                                "h":  9,
+                                "description":  "주황 고양이 → 회색 고양이"
+                            },
+                            {
+                                "x":  69.5,
+                                "y":  8,
+                                "w":  6.5,
+                                "h":  8.5,
+                                "description":  "작은 그림 속 색 → 파란색"
+                            },
+                            {
+                                "x":  77,
+                                "y":  1,
+                                "w":  6,
+                                "h":  6,
+                                "description":  "노란 별 → 초록 별"
+                            },
+                            {
+                                "x":  93.5,
+                                "y":  76,
+                                "w":  6,
+                                "h":  7.5,
+                                "description":  "하얀 고양이 → 검은 고양이"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_34",
+        "theme":  "teenieping",
+        "overallRound":  34,
+        "title":  "조약돌 징검다리",
+        "imageA":  "/assets/pairs/theme1_34_a.jpg",
+        "imageB":  "/assets/pairs/theme1_34_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  37.2,
+                                "y":  14.8,
+                                "w":  3,
+                                "h":  4,
+                                "description":  "빨간 깃발 → 파란 깃발"
+                            },
+                            {
+                                "x":  34,
+                                "y":  42.5,
+                                "w":  6,
+                                "h":  5.5,
+                                "description":  "빨간 돌 → 보라 돌"
+                            },
+                            {
+                                "x":  49,
+                                "y":  52.5,
+                                "w":  7.5,
+                                "h":  5.5,
+                                "description":  "주황 돌 → 초록 돌"
+                            },
+                            {
+                                "x":  29,
+                                "y":  81,
+                                "w":  15,
+                                "h":  11,
+                                "description":  "주황 비늘 → 보라 비늘"
+                            },
+                            {
+                                "x":  70,
+                                "y":  61,
+                                "w":  6.5,
+                                "h":  6,
+                                "description":  "금색 왕관 → 분홍 왕관"
+                            },
+                            {
+                                "x":  1,
+                                "y":  23.5,
+                                "w":  4.5,
+                                "h":  7.5,
+                                "description":  "빨간 버섯 → 노란 버섯"
+                            },
+                            {
+                                "x":  1,
+                                "y":  9.5,
+                                "w":  3.5,
+                                "h":  8,
+                                "description":  "금색 열쇠 → 은색 열쇠"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_35",
+        "theme":  "teenieping",
+        "overallRound":  35,
+        "title":  "모래성 궁전",
+        "imageA":  "/assets/pairs/theme1_35_a.jpg",
+        "imageB":  "/assets/pairs/theme1_35_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  36.5,
+                                "y":  89,
+                                "w":  5,
+                                "h":  6,
+                                "description":  "빨간 게 → 파란 게"
+                            },
+                            {
+                                "x":  60.5,
+                                "y":  72,
+                                "w":  10,
+                                "h":  8.5,
+                                "description":  "하늘색 → 분홍"
+                            },
+                            {
+                                "x":  76,
+                                "y":  82,
+                                "w":  5,
+                                "h":  5.5,
+                                "description":  "빨간 불가사리 → 파란 불가사리"
+                            },
+                            {
+                                "x":  83.5,
+                                "y":  89,
+                                "w":  7.5,
+                                "h":  7,
+                                "description":  "하늘색 → 분홍"
+                            },
+                            {
+                                "x":  17.5,
+                                "y":  46.5,
+                                "w":  4.5,
+                                "h":  10,
+                                "description":  "분홍 해마 → 노란 해마"
+                            },
+                            {
+                                "x":  83.5,
+                                "y":  49,
+                                "w":  5.5,
+                                "h":  5.5,
+                                "description":  "초록 거북 → 파란 거북"
+                            },
+                            {
+                                "x":  57.5,
+                                "y":  87,
+                                "w":  6.5,
+                                "h":  7.5,
+                                "description":  "노란 → 보라"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_36",
+        "theme":  "teenieping",
+        "overallRound":  36,
+        "title":  "아이스크림 협곡",
+        "imageA":  "/assets/pairs/theme1_36_a.jpg",
+        "imageB":  "/assets/pairs/theme1_36_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  79.7,
+                                "y":  16.4,
+                                "w":  11.5,
+                                "h":  19.1,
+                                "description":  "빨간 체리 → 노란 체리"
+                            },
+                            {
+                                "x":  55.5,
+                                "y":  33.5,
+                                "w":  9,
+                                "h":  8,
+                                "description":  "하얀 북극곰 → 갈색 곰"
+                            },
+                            {
+                                "x":  2.5,
+                                "y":  33,
+                                "w":  7.5,
+                                "h":  7,
+                                "description":  "알록달록 젤리 → 모두 파란 젤리"
+                            },
+                            {
+                                "x":  62.5,
+                                "y":  84,
+                                "w":  7.5,
+                                "h":  10,
+                                "description":  "빨간 기차 → 파란 기차"
+                            },
+                            {
+                                "x":  93.5,
+                                "y":  82,
+                                "w":  6.5,
+                                "h":  14,
+                                "description":  "하늘색 수정 → 분홍 수정"
+                            },
+                            {
+                                "x":  12,
+                                "y":  91,
+                                "w":  6,
+                                "h":  8.5,
+                                "description":  "초록 젤리 → 빨간 젤리"
+                            },
+                            {
+                                "x":  93,
+                                "y":  74,
+                                "w":  4,
+                                "h":  4.5,
+                                "description":  "초록 젤리 → 빨간 젤리"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_37",
+        "theme":  "teenieping",
+        "overallRound":  37,
+        "title":  "별가루 청소부",
+        "imageA":  "/assets/pairs/theme1_37_a.jpg",
+        "imageB":  "/assets/pairs/theme1_37_b.jpg",
+        "width":  1024,
+        "height":  1024,
+        "differences":  [
+                            {
+                                "x":  2.5,
+                                "y":  3,
+                                "w":  7.5,
+                                "h":  7,
+                                "description":  "보라 토성 → 주황 토성"
+                            },
+                            {
+                                "x":  38.5,
+                                "y":  22.5,
+                                "w":  5.5,
+                                "h":  4.5,
+                                "description":  "분홍 행성 → 초록 행성"
+                            },
+                            {
+                                "x":  94,
+                                "y":  41.5,
+                                "w":  6,
+                                "h":  6,
+                                "description":  "보라 보석 → 초록 보석"
+                            },
+                            {
+                                "x":  0.5,
+                                "y":  66,
+                                "w":  6,
+                                "h":  10,
+                                "description":  "하얀 고양이 → 노란 고양이"
+                            },
+                            {
+                                "x":  52.4,
+                                "y":  20.0,
+                                "w":  3.6,
+                                "h":  4.9,
+                                "description":  "노란 불빛 → 하늘색 불빛"
+                            },
+                            {
+                                "x":  60,
+                                "y":  91.5,
+                                "w":  8,
+                                "h":  7,
+                                "description":  "보라 토성 → 초록 토성"
+                            },
+                            {
+                                "x":  58.5,
+                                "y":  50.5,
+                                "w":  5.5,
+                                "h":  6,
+                                "description":  "구리색 톱니 → 은색 톱니"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_38",
+        "theme":  "teenieping",
+        "overallRound":  38,
+        "title":  "시계탑 내부",
+        "imageA":  "/assets/pairs/theme1_38_a.jpg",
+        "imageB":  "/assets/pairs/theme1_38_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  45,
+                                "y":  44,
+                                "w":  13,
+                                "h":  19,
+                                "description":  "금색 진자 → 은색 진자"
+                            },
+                            {
+                                "x":  84.5,
+                                "y":  12,
+                                "w":  6.5,
+                                "h":  8.5,
+                                "description":  "검은 새 → 빨간 새"
+                            },
+                            {
+                                "x":  76,
+                                "y":  41,
+                                "w":  4,
+                                "h":  12.5,
+                                "description":  "민트색 유리관 → 분홍 유리관"
+                            },
+                            {
+                                "x":  33.5,
+                                "y":  62,
+                                "w":  4.5,
+                                "h":  6.5,
+                                "description":  "금색 기름통 → 빨간 기름통"
+                            },
+                            {
+                                "x":  69.5,
+                                "y":  17,
+                                "w":  4,
+                                "h":  7,
+                                "description":  "갈색 → 빨간색"
+                            },
+                            {
+                                "x":  51,
+                                "y":  3,
+                                "w":  5.5,
+                                "h":  9.5,
+                                "description":  "금색 시계 → 은색 시계"
+                            },
+                            {
+                                "x":  94.5,
+                                "y":  0,
+                                "w":  5.5,
+                                "h":  6,
+                                "description":  "회색 관 → 빨간 관"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_39",
+        "theme":  "teenieping",
+        "overallRound":  39,
+        "title":  "풍선껌 열기구",
+        "imageA":  "/assets/pairs/theme1_39_a.jpg",
+        "imageB":  "/assets/pairs/theme1_39_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  64.5,
+                                "y":  8.5,
+                                "w":  5,
+                                "h":  4.5,
+                                "description":  "분홍 별 → 노란 별"
+                            },
+                            {
+                                "x":  69,
+                                "y":  3.5,
+                                "w":  11,
+                                "h":  10,
+                                "description":  "하얀 날다람쥐 → 갈색 날다람쥐"
+                            },
+                            {
+                                "x":  3.5,
+                                "y":  36.5,
+                                "w":  6,
+                                "h":  6,
+                                "description":  "빨간 막대사탕 → 파란 막대사탕"
+                            },
+                            {
+                                "x":  91.5,
+                                "y":  38.5,
+                                "w":  6,
+                                "h":  7,
+                                "description":  "빨간 무당벌레 → 초록 무당벌레"
+                            },
+                            {
+                                "x":  63,
+                                "y":  76.5,
+                                "w":  6,
+                                "h":  10,
+                                "description":  "초록 열기구 → 빨간 열기구"
+                            },
+                            {
+                                "x":  59,
+                                "y":  91,
+                                "w":  4,
+                                "h":  8,
+                                "description":  "분홍 사탕 → 초록 사탕"
+                            },
+                            {
+                                "x":  77.5,
+                                "y":  69,
+                                "w":  7,
+                                "h":  7,
+                                "description":  "빨간 조타륜 → 파란 조타륜"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_40",
+        "theme":  "teenieping",
+        "overallRound":  40,
+        "title":  "마법의 거울 방",
+        "imageA":  "/assets/pairs/theme1_40_a.jpg",
+        "imageB":  "/assets/pairs/theme1_40_b.jpg",
+        "width":  1376,
+        "height":  768,
+        "differences":  [
+                            {
+                                "x":  59,
+                                "y":  20.5,
+                                "w":  4.5,
+                                "h":  9,
+                                "description":  "금발 → 분홍 머리"
+                            },
+                            {
+                                "x":  55,
+                                "y":  25.5,
+                                "w":  4,
+                                "h":  5,
+                                "description":  "노란 물고기 → 빨간 물고기"
+                            },
+                            {
+                                "x":  64.5,
+                                "y":  51,
+                                "w":  4.5,
+                                "h":  9,
+                                "description":  "분홍 깃털 → 파란 깃털"
+                            },
+                            {
+                                "x":  85,
+                                "y":  64.5,
+                                "w":  4.5,
+                                "h":  7.5,
+                                "description":  "하얀 거울 → 분홍 거울"
+                            },
+                            {
+                                "x":  25,
+                                "y":  57.5,
+                                "w":  6,
+                                "h":  4.5,
+                                "description":  "파란 왕관 → 금색 왕관"
+                            },
+                            {
+                                "x":  1.5,
+                                "y":  16.5,
+                                "w":  7,
+                                "h":  10,
+                                "description":  "분홍 천 → 파란 천"
+                            },
+                            {
+                                "x":  55.5,
+                                "y":  47.5,
+                                "w":  5,
+                                "h":  6,
+                                "description":  "은색 뚜껑 → 분홍 뚜껑"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_41",
+        "theme":  "teenieping",
+        "overallRound":  41,
+        "title":  "꽃잎 침대",
+        "imageA":  "/assets/pairs/theme1_41_a.jpg",
+        "imageB":  "/assets/pairs/theme1_41_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  37,
+                                "y":  29,
+                                "w":  6,
+                                "h":  5.5,
+                                "description":  "빨간 무당벌레 → 노란 무당벌레"
+                            },
+                            {
+                                "x":  5.5,
+                                "y":  71,
+                                "w":  5.5,
+                                "h":  6.5,
+                                "description":  "빨간 무당벌레 → 파란 무당벌레"
+                            },
+                            {
+                                "x":  91.5,
+                                "y":  29.5,
+                                "w":  4.5,
+                                "h":  8,
+                                "description":  "노란 불빛 → 파란 불빛"
+                            },
+                            {
+                                "x":  62.5,
+                                "y":  1,
+                                "w":  4,
+                                "h":  5,
+                                "description":  "갈색 다람쥐 → 하얀 다람쥐"
+                            },
+                            {
+                                "x":  84,
+                                "y":  38,
+                                "w":  6.5,
+                                "h":  9,
+                                "description":  "은색 시계 → 금색 시계"
+                            },
+                            {
+                                "x":  69.5,
+                                "y":  61,
+                                "w":  6.5,
+                                "h":  6.5,
+                                "description":  "주황 차 → 초록 차"
+                            },
+                            {
+                                "x":  33.5,
+                                "y":  0,
+                                "w":  4.5,
+                                "h":  4.5,
+                                "description":  "주황 꽃 → 파란 꽃"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_42",
+        "theme":  "teenieping",
+        "overallRound":  42,
+        "title":  "종이배 경주",
+        "imageA":  "/assets/pairs/theme1_42_a.jpg",
+        "imageB":  "/assets/pairs/theme1_42_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  37,
+                                "y":  47.5,
+                                "w":  8,
+                                "h":  8,
+                                "description":  "빨간 단풍잎 → 초록 단풍잎"
+                            },
+                            {
+                                "x":  44.5,
+                                "y":  9.5,
+                                "w":  7,
+                                "h":  8,
+                                "description":  "빨간 버섯 → 보라 버섯"
+                            },
+                            {
+                                "x":  92.2,
+                                "y":  66.2,
+                                "w":  3.6,
+                                "h":  4.0,
+                                "description":  "보라 단추 → 빨간 단추"
+                            },
+                            {
+                                "x":  22,
+                                "y":  56,
+                                "w":  4.5,
+                                "h":  6,
+                                "description":  "보라 옷 → 초록 옷"
+                            },
+                            {
+                                "x":  59,
+                                "y":  59.5,
+                                "w":  6,
+                                "h":  7,
+                                "description":  "흑백 체크 깃발 → 빨강·검정 체크 깃발"
+                            },
+                            {
+                                "x":  2,
+                                "y":  26,
+                                "w":  6,
+                                "h":  6,
+                                "description":  "빨간 꽃 → 노란 꽃"
+                            },
+                            {
+                                "x":  36.5,
+                                "y":  19,
+                                "w":  4.5,
+                                "h":  4.5,
+                                "description":  "노란 단추 → 파란 단추"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_43",
+        "theme":  "teenieping",
+        "overallRound":  43,
+        "title":  "젤리빈 광산",
+        "imageA":  "/assets/pairs/theme1_43_a.jpg",
+        "imageB":  "/assets/pairs/theme1_43_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  37,
+                                "y":  18,
+                                "w":  6,
+                                "h":  8.5,
+                                "description":  "노란 불빛 → 파란 불빛"
+                            },
+                            {
+                                "x":  49.5,
+                                "y":  52,
+                                "w":  6.5,
+                                "h":  7.5,
+                                "description":  "초록 수레 → 빨간 수레"
+                            },
+                            {
+                                "x":  43,
+                                "y":  82,
+                                "w":  9,
+                                "h":  9,
+                                "description":  "갈색 두더지 → 회색 두더지"
+                            },
+                            {
+                                "x":  90,
+                                "y":  17.5,
+                                "w":  6,
+                                "h":  8,
+                                "description":  "노란 불빛 → 분홍 불빛"
+                            },
+                            {
+                                "x":  2.5,
+                                "y":  2,
+                                "w":  5.5,
+                                "h":  8,
+                                "description":  "보라 수정 → 초록 수정"
+                            },
+                            {
+                                "x":  80,
+                                "y":  13.5,
+                                "w":  5,
+                                "h":  5.5,
+                                "description":  "갈색 자루 → 빨간 자루"
+                            },
+                            {
+                                "x":  56.5,
+                                "y":  43,
+                                "w":  5.5,
+                                "h":  6.5,
+                                "description":  "노란 헬멧 → 빨간 헬멧"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_44",
+        "theme":  "teenieping",
+        "overallRound":  44,
+        "title":  "호박 마차 대기소",
+        "imageA":  "/assets/pairs/theme1_44_a.jpg",
+        "imageB":  "/assets/pairs/theme1_44_b.jpg",
+        "width":  1376,
+        "height":  768,
+        "differences":  [
+                            {
+                                "x":  74,
+                                "y":  2,
+                                "w":  4.5,
+                                "h":  5.5,
+                                "description":  "노란 초승달 → 하늘색 초승달"
+                            },
+                            {
+                                "x":  46.5,
+                                "y":  44.5,
+                                "w":  4,
+                                "h":  6.5,
+                                "description":  "파란 모자 → 빨간 모자"
+                            },
+                            {
+                                "x":  24.5,
+                                "y":  52,
+                                "w":  6,
+                                "h":  7.5,
+                                "description":  "초록 모자 → 보라 모자"
+                            },
+                            {
+                                "x":  60,
+                                "y":  49,
+                                "w":  4.5,
+                                "h":  5.5,
+                                "description":  "금색 시계 → 은색 시계"
+                            },
+                            {
+                                "x":  72.5,
+                                "y":  40,
+                                "w":  4.5,
+                                "h":  8,
+                                "description":  "파란 옷 → 빨간 옷"
+                            },
+                            {
+                                "x":  1,
+                                "y":  1,
+                                "w":  5,
+                                "h":  5.5,
+                                "description":  "보라 나비 → 노란 나비"
+                            },
+                            {
+                                "x":  94.5,
+                                "y":  79,
+                                "w":  4.5,
+                                "h":  7,
+                                "description":  "빨간 잼 → 보라 잼"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_45",
+        "theme":  "teenieping",
+        "overallRound":  45,
+        "title":  "솜털 구름 공장",
+        "imageA":  "/assets/pairs/theme1_45_a.jpg",
+        "imageB":  "/assets/pairs/theme1_45_b.jpg",
+        "width":  1376,
+        "height":  768,
+        "differences":  [
+                            {
+                                "x":  32.2,
+                                "y":  4.0,
+                                "w":  8.3,
+                                "h":  12.5,
+                                "description":  "분홍 하트 → 노란 하트"
+                            },
+                            {
+                                "x":  43.5,
+                                "y":  3.9,
+                                "w":  7.2,
+                                "h":  11.2,
+                                "description":  "노란 별 → 분홍 별"
+                            },
+                            {
+                                "x":  54.5,
+                                "y":  1.5,
+                                "w":  6,
+                                "h":  10,
+                                "description":  "노란 초승달 → 분홍 초승달"
+                            },
+                            {
+                                "x":  60,
+                                "y":  2.5,
+                                "w":  5.5,
+                                "h":  6.5,
+                                "description":  "하얀 새 → 파랑새"
+                            },
+                            {
+                                "x":  3,
+                                "y":  20.5,
+                                "w":  5,
+                                "h":  5.5,
+                                "description":  "하얀 찻잔 → 노란 찻잔"
+                            },
+                            {
+                                "x":  20.5,
+                                "y":  6.5,
+                                "w":  3.5,
+                                "h":  5,
+                                "description":  "파란 새 → 빨간 새"
+                            },
+                            {
+                                "x":  94.5,
+                                "y":  0,
+                                "w":  4.5,
+                                "h":  8,
+                                "description":  "하늘색 수정 → 보라 수정"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_46",
+        "theme":  "teenieping",
+        "overallRound":  46,
+        "title":  "나비 택시",
+        "imageA":  "/assets/pairs/theme1_46_a.jpg",
+        "imageB":  "/assets/pairs/theme1_46_b.jpg",
+        "width":  1024,
+        "height":  1024,
+        "differences":  [
+                            {
+                                "x":  57.5,
+                                "y":  9.5,
+                                "w":  12,
+                                "h":  15,
+                                "description":  "분홍 나비 → 노란 나비"
+                            },
+                            {
+                                "x":  75,
+                                "y":  18,
+                                "w":  6,
+                                "h":  6,
+                                "description":  "금색 망원경 → 은색 망원경"
+                            },
+                            {
+                                "x":  90,
+                                "y":  63.5,
+                                "w":  5.5,
+                                "h":  8,
+                                "description":  "금색 시계 → 은색 시계"
+                            },
+                            {
+                                "x":  69.5,
+                                "y":  81,
+                                "w":  5.5,
+                                "h":  6,
+                                "description":  "파란 가방 → 빨간 가방"
+                            },
+                            {
+                                "x":  2.4,
+                                "y":  53.8,
+                                "w":  5.3,
+                                "h":  6.7,
+                                "description":  "분홍 꽃봉오리 → 노란 꽃봉오리"
+                            },
+                            {
+                                "x":  93,
+                                "y":  48.5,
+                                "w":  6,
+                                "h":  7,
+                                "description":  "주황 화분 → 파란 화분"
+                            },
+                            {
+                                "x":  48,
+                                "y":  84,
+                                "w":  18,
+                                "h":  15,
+                                "description":  "주황 나비 → 파란 나비"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_47",
+        "theme":  "teenieping",
+        "overallRound":  47,
+        "title":  "수정 구슬 속 겨울",
+        "imageA":  "/assets/pairs/theme1_47_a.jpg",
+        "imageB":  "/assets/pairs/theme1_47_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  31,
+                                "y":  13.5,
+                                "w":  4.5,
+                                "h":  10,
+                                "description":  "빨간 벽돌 굴뚝 → 파란 굴뚝"
+                            },
+                            {
+                                "x":  57,
+                                "y":  41.5,
+                                "w":  6,
+                                "h":  7,
+                                "description":  "빨강·초록 선물 → 파란 선물"
+                            },
+                            {
+                                "x":  33,
+                                "y":  37.5,
+                                "w":  4.5,
+                                "h":  6.5,
+                                "description":  "파란 목도리 → 빨간 목도리"
+                            },
+                            {
+                                "x":  32,
+                                "y":  54,
+                                "w":  10,
+                                "h":  11,
+                                "description":  "빨간 썰매 → 파란 썰매"
+                            },
+                            {
+                                "x":  26,
+                                "y":  77,
+                                "w":  5.5,
+                                "h":  8,
+                                "description":  "초록 보석 → 빨간 보석"
+                            },
+                            {
+                                "x":  93,
+                                "y":  63,
+                                "w":  6.5,
+                                "h":  9,
+                                "description":  "분홍 상자 → 초록 상자"
+                            },
+                            {
+                                "x":  69.2,
+                                "y":  89.7,
+                                "w":  10.1,
+                                "h":  10.2,
+                                "description":  "갈색 별 쿠키 → 분홍 별 쿠키"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_48",
+        "theme":  "teenieping",
+        "overallRound":  48,
+        "title":  "딸기잼 폭포",
+        "imageA":  "/assets/pairs/theme1_48_a.jpg",
+        "imageB":  "/assets/pairs/theme1_48_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  75,
+                                "y":  37,
+                                "w":  4,
+                                "h":  10,
+                                "description":  "은색 통 → 금색 통"
+                            },
+                            {
+                                "x":  84.5,
+                                "y":  7,
+                                "w":  6,
+                                "h":  6.5,
+                                "description":  "주황 지붕 → 파란 지붕"
+                            },
+                            {
+                                "x":  69,
+                                "y":  9,
+                                "w":  4.5,
+                                "h":  6.5,
+                                "description":  "노란 등불 → 초록 등불"
+                            },
+                            {
+                                "x":  53.5,
+                                "y":  10.5,
+                                "w":  6,
+                                "h":  6.5,
+                                "description":  "빨간 딸기 → 보라 딸기"
+                            },
+                            {
+                                "x":  23.5,
+                                "y":  63,
+                                "w":  4,
+                                "h":  8,
+                                "description":  "금색 → 은색"
+                            },
+                            {
+                                "x":  54.5,
+                                "y":  71.5,
+                                "w":  4.5,
+                                "h":  5.5,
+                                "description":  "초록 잎 → 빨간 잎"
+                            },
+                            {
+                                "x":  16,
+                                "y":  87.5,
+                                "w":  6.5,
+                                "h":  7,
+                                "description":  "하얀 지도 → 빨간 지도"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_49",
+        "theme":  "teenieping",
+        "overallRound":  49,
+        "title":  "동화책 속 탈출",
+        "imageA":  "/assets/pairs/theme1_49_a.jpg",
+        "imageB":  "/assets/pairs/theme1_49_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  27,
+                                "y":  37.5,
+                                "w":  5.5,
+                                "h":  9.5,
+                                "description":  "초록 용 → 보라 용"
+                            },
+                            {
+                                "x":  69.5,
+                                "y":  46,
+                                "w":  8,
+                                "h":  10,
+                                "description":  "분홍 용 → 초록 용"
+                            },
+                            {
+                                "x":  56.5,
+                                "y":  55,
+                                "w":  7.5,
+                                "h":  10,
+                                "description":  "빨간 지붕 → 파란 지붕"
+                            },
+                            {
+                                "x":  7.5,
+                                "y":  20,
+                                "w":  5,
+                                "h":  8,
+                                "description":  "베이지 얼굴 → 분홍 얼굴"
+                            },
+                            {
+                                "x":  86.5,
+                                "y":  14,
+                                "w":  5.5,
+                                "h":  8,
+                                "description":  "분홍 머리 → 노란 머리"
+                            },
+                            {
+                                "x":  18.5,
+                                "y":  30.5,
+                                "w":  6,
+                                "h":  7.5,
+                                "description":  "빨간 밀랍 → 초록 밀랍"
+                            },
+                            {
+                                "x":  84.5,
+                                "y":  65,
+                                "w":  5.5,
+                                "h":  8,
+                                "description":  "보라 → 초록"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_50",
+        "theme":  "teenieping",
+        "overallRound":  50,
+        "title":  "야광 버섯 정원",
+        "imageA":  "/assets/pairs/theme1_50_a.jpg",
+        "imageB":  "/assets/pairs/theme1_50_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  32.5,
+                                "y":  2.5,
+                                "w":  5,
+                                "h":  7,
+                                "description":  "하늘색 초승달 → 노란 초승달"
+                            },
+                            {
+                                "x":  33.5,
+                                "y":  43,
+                                "w":  6,
+                                "h":  6.5,
+                                "description":  "초록 달팽이 → 분홍 달팽이"
+                            },
+                            {
+                                "x":  30.5,
+                                "y":  66,
+                                "w":  5,
+                                "h":  9,
+                                "description":  "하늘색 토끼 → 분홍 토끼"
+                            },
+                            {
+                                "x":  8,
+                                "y":  65,
+                                "w":  10,
+                                "h":  8,
+                                "description":  "보라 지붕 → 초록 지붕"
+                            },
+                            {
+                                "x":  81.5,
+                                "y":  49.5,
+                                "w":  5.5,
+                                "h":  7.5,
+                                "description":  "보라 딱정벌레 → 초록 딱정벌레"
+                            },
+                            {
+                                "x":  93,
+                                "y":  87.5,
+                                "w":  6,
+                                "h":  6.5,
+                                "description":  "노란 꽃 → 분홍 꽃"
+                            },
+                            {
+                                "x":  2,
+                                "y":  10,
+                                "w":  5,
+                                "h":  6,
+                                "description":  "청록 반딧불이 → 분홍 반딧불이"
+                            }
+                        ]
+    }
+]

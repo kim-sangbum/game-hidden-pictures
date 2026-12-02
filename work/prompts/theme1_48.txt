@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_48 - 딸기잼 폭포
+
+원본 그림: public/assets/theme1_48_strawberry_jam_waterfall.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_48.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 꿀벌: 노란 꿀벌 → 파란 꿀벌  (위치: 가로 94%, 세로 22% 근처)
+2. 오른쪽 위 버섯집: 분홍 지붕 → 파란 지붕  (위치: 가로 88%, 세로 10% 근처)
+3. 위쪽 등불: 노란 등불 → 초록 등불  (위치: 가로 71%, 세로 12% 근처)
+4. 딸기 바구니: 빨간 딸기 → 블루베리  (위치: 가로 56%, 세로 14% 근처)
+5. 금색 주전자: 금색 → 은색  (위치: 가로 26%, 세로 67% 근처)
+6. 강물 위 초록 잎: 초록 잎 → 빨간 딸기  (위치: 가로 57%, 세로 74% 근처)
+7. 아래쪽 지도: 종이 지도 → 빨간 책  (위치: 가로 19%, 세로 91% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the yellow and black bee flying at the right of the sign becomes blue and black; (2) the pink roof of the mushroom house in the distance at the upper right becomes blue; (3) the hanging lantern at the top center glows green instead of yellow; (4) the basket of red strawberries on the machine at the top becomes a basket of blueberries; (5) the golden kettle next to the fairy at the left becomes silver; (6) the green mint leaf floating on the jam river becomes a strawberry; (7) the paper map lying at the bottom left becomes a red book.

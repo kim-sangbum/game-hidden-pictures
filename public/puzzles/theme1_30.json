@@ -1,0 +1,20 @@
+{
+  "id": "theme1_30",
+  "theme": "teenieping",
+  "title": "오르골 무도회",
+  "stage": 6,
+  "source": "assets/theme1_30_musicbox_ball.jpg",
+  "edited": "work/edited/theme1_30.png",
+  "imageA": "assets/pairs/theme1_30_a.jpg",
+  "imageB": "assets/pairs/theme1_30_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 12, "y": 10, "w": 5, "h": 16.5 }, "target": "왼쪽 위 메뚜기 연주자", "change": "노란 → 보라", "en": "the yellow part of the 왼쪽 위 메뚜기 연주자 becomes purple", "recolor": { "from": "yellow", "to": "purple" } },
+    { "box": { "x": 44, "y": 22, "w": 10, "h": 13 }, "target": "가운데 태엽 손잡이", "change": "금색 태엽 → 은색 태엽", "en": "the big golden wind-up key in the center of the music box becomes silver", "recolor": { "from": "yellow", "to": "silver" } },
+    { "box": { "x": 0, "y": 18, "w": 7, "h": 8 }, "target": "왼쪽 위 분홍 장미", "change": "분홍 장미 → 노란 장미", "en": "the pink rose next to the pitcher at the upper left becomes yellow", "recolor": { "from": "pink", "to": "yellow" } },
+    { "box": { "x": 64, "y": 24, "w": 9, "h": 12 }, "target": "가운데 오른쪽 커플 공주 드레스", "change": "분홍 드레스 → 노란 드레스", "en": "the pink dress of the dancing princess on the upper right of the mirror floor becomes yellow", "recolor": { "from": "pink", "to": "yellow" } },
+    { "box": { "x": 89.5, "y": 16.5, "w": 6.5, "h": 5 }, "target": "가면 쓴 요정의 머리", "change": "갈색 머리 → 파란 머리", "en": "the brown hair of the fairy wearing the purple mask becomes blue", "recolor": { "from": "brown", "to": "blue" } },
+    { "box": { "x": 79.5, "y": 33.5, "w": 4.5, "h": 13 }, "target": "오른쪽 작은 발레리나 인형", "change": "분홍 치마 → 하늘색 치마", "en": "the small ballerina figurine on the right pedestal wears a light blue tutu instead of pink", "recolor": { "from": "pink", "to": "lightblue" } },
+    { "box": { "x": 19.5, "y": 83, "w": 4.5, "h": 7 }, "target": "왼쪽 아래 요정의 가면", "change": "분홍 가면 → 금색 가면", "en": "the pink mask on a stick held by the fairy at the lower left becomes gold", "recolor": { "from": "pink", "to": "gold" } }
+  ]
+}

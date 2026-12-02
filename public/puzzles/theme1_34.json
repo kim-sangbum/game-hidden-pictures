@@ -1,0 +1,20 @@
+{
+  "id": "theme1_34",
+  "theme": "teenieping",
+  "title": "조약돌 징검다리",
+  "stage": 7,
+  "source": "assets/theme1_34_pebble_stepping_stones.jpg",
+  "edited": "work/edited/theme1_34.png",
+  "imageA": "assets/pairs/theme1_34_a.jpg",
+  "imageB": "assets/pairs/theme1_34_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 37.2, "y": 14.8, "w": 3, "h": 4 }, "target": "위쪽 배의 빨간 깃발", "change": "빨간 깃발 → 파란 깃발", "en": "the small red flag on the mast of the sailboat at the top center becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 34, "y": 42.5, "w": 6, "h": 5.5 }, "target": "빨간 징검돌", "change": "빨간 돌 → 보라 돌", "en": "the red glowing stepping stone in the middle of the pond becomes purple", "recolor": { "from": "red", "to": "purple" } },
+    { "box": { "x": 49, "y": 52.5, "w": 7.5, "h": 5.5 }, "target": "주황 징검돌", "change": "주황 돌 → 초록 돌", "en": "the orange glowing stepping stone becomes green", "recolor": { "from": "orange", "to": "green" } },
+    { "box": { "x": 29, "y": 81, "w": 15, "h": 11 }, "target": "아래쪽 무지개 물고기", "change": "주황 비늘 → 보라 비늘", "en": "the orange scales of the rainbow fish swimming at the bottom left become purple", "recolor": { "from": "orange", "to": "purple" } },
+    { "box": { "x": 70, "y": 61, "w": 6.5, "h": 6 }, "target": "오른쪽 개구리 왕관", "change": "금색 왕관 → 분홍 왕관", "en": "the golden crown on the big frog at the right becomes pink", "recolor": { "from": "gold", "to": "pink" } },
+    { "box": { "x": 1, "y": 23.5, "w": 4.5, "h": 7.5 }, "target": "왼쪽 빨간 버섯", "change": "빨간 버섯 → 노란 버섯", "en": "the red spotted mushroom at the far left becomes yellow", "recolor": { "from": "red", "to": "yellow" } },
+    { "box": { "x": 1, "y": 9.5, "w": 3.5, "h": 8 }, "target": "왼쪽 위 열쇠", "change": "금색 열쇠 → 은색 열쇠", "en": "the small golden key hanging at the top left becomes silver", "recolor": { "from": "gold", "to": "silver" } }
+  ]
+}

@@ -1,0 +1,21 @@
+[틀린그림 짝 만들기 요청] theme1_18 - 마법 물약 교실
+
+원본 그림: public/assets/theme1_18_potion_classroom.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_18.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 바닥의 초록 개구리: 초록 개구리 → 주황 개구리  (위치: 가로 54%, 세로 86% 근처)
+2. 오른쪽 위 부엉이: 동그란 안경 → 안경 없음  (위치: 가로 86%, 세로 25% 근처)
+3. 오른쪽 금색 솥: 금색 솥 → 은색 솥  (위치: 가로 75%, 세로 36% 근처)
+4. 오른쪽 위 구석 초승달: 초승달 → 별  (위치: 가로 97%, 세로 5% 근처)
+5. 아래쪽 파란 책: 파란 책 → 빨간 책  (위치: 가로 32%, 세로 94% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the green frog on the floor under the table becomes orange; (2) the owl on the upper right shelf no longer wears its round golden glasses; (3) the golden cauldron bubbling on the right becomes silver; (4) the small golden crescent moon in the top right corner becomes a golden star; (5) the blue stardust powder book lying at the bottom becomes red.

@@ -1,0 +1,20 @@
+{
+  "id": "theme1_45",
+  "theme": "teenieping",
+  "title": "솜털 구름 공장",
+  "stage": 9,
+  "source": "assets/theme1_45_fluffy_cloud_factory.jpg",
+  "edited": "work/edited/theme1_45.png",
+  "imageA": "assets/pairs/theme1_45_a.jpg",
+  "imageB": "assets/pairs/theme1_45_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 32.2, "y": 4.0, "w": 8.3, "h": 12.5 }, "target": "하늘의 분홍 하트 구름", "change": "분홍 하트 → 노란 하트", "en": "the pink heart-shaped cloud in the sky becomes yellow", "recolor": { "from": "pink", "to": "yellow" } },
+    { "box": { "x": 43.5, "y": 3.9, "w": 7.2, "h": 11.2 }, "target": "하늘의 노란 별", "change": "노란 별 → 분홍 별", "en": "the big yellow star in the sky becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 54.5, "y": 1.5, "w": 6, "h": 10 }, "target": "하늘의 노란 초승달", "change": "노란 초승달 → 분홍 초승달", "en": "the yellow crescent moon in the sky at the top becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 60, "y": 2.5, "w": 5.5, "h": 6.5 }, "target": "하늘의 하얀 새", "change": "하얀 새 → 파랑새", "en": "the white dove flying at the top becomes a blue bird", "recolor": { "from": "white", "to": "blue" } },
+    { "box": { "x": 3, "y": 20.5, "w": 5, "h": 5.5 }, "target": "왼쪽 위 찻잔", "change": "하얀 찻잔 → 노란 찻잔", "en": "the white teacup on the upper left shelf becomes yellow", "recolor": { "from": "white", "to": "yellow" } },
+    { "box": { "x": 20.5, "y": 6.5, "w": 3.5, "h": 5 }, "target": "왼쪽 위 작은 새", "change": "파란 새 → 빨간 새", "en": "the tiny blue bird perched at the upper left becomes red", "recolor": { "from": "blue", "to": "red" } },
+    { "box": { "x": 94.5, "y": 0, "w": 4.5, "h": 8 }, "target": "오른쪽 위 수정", "change": "하늘색 수정 → 보라 수정", "en": "the light blue crystal at the top right corner becomes purple", "recolor": { "from": "lightblue", "to": "purple" } }
+  ]
+}

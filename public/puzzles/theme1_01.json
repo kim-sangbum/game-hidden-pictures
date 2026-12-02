@@ -1,0 +1,18 @@
+{
+  "id": "theme1_01",
+  "theme": "teenieping",
+  "title": "구름 위 놀이공원",
+  "stage": 1,
+  "source": "assets/theme1_01_cloud_amusement_park.jpg",
+  "edited": "work/edited/theme1_01.png",
+  "imageA": "assets/pairs/theme1_01_a.jpg",
+  "imageB": "assets/pairs/theme1_01_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 5.4, "y": 2.8, "w": 14.2, "h": 17.3 }, "target": "왼쪽 위 초승달", "change": "노란 초승달 → 하늘색 초승달", "en": "the big yellow crescent moon in the top-left corner becomes light blue", "recolor": { "from": "yellow", "to": "lightblue" } },
+    { "box": { "x": 57.9, "y": 21.8, "w": 7.9, "h": 10.6 }, "target": "관람차 한가운데 별", "change": "노란 별 → 빨간 하트", "en": "the glowing yellow star at the center hub of the ferris wheel becomes a red heart", "recolor": { "from": "yellow", "to": "red" } },
+    { "box": { "x": 30.8, "y": 31.6, "w": 6.3, "h": 4.9 }, "target": "구름 위 아래쪽 찻잔", "change": "분홍 찻잔 → 노란 찻잔", "en": "the lower pink teacup floating on the blue cloud becomes yellow", "recolor": { "from": "pink", "to": "yellow" } },
+    { "box": { "x": 73, "y": 52.3, "w": 9.5, "h": 6 }, "target": "오른쪽 젤리빈 가게 간판", "change": "분홍 글씨 → 초록 글씨", "en": "the pink letters of the JELLYBEAN SHOP sign on the right become green", "recolor": { "from": "pink", "to": "green" } },
+    { "box": { "x": 34, "y": 79.5, "w": 5, "h": 7.5 }, "target": "바닥의 빨간 곰젤리", "change": "빨간 곰젤리 → 파란 곰젤리", "en": "the red gummy bear on the ground at the bottom becomes blue", "recolor": { "from": "red", "to": "blue" } }
+  ]
+}

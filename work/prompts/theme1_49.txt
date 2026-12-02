@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_49 - 동화책 속 탈출
+
+원본 그림: public/assets/theme1_49_fairytale_book_escape.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_49.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 성 옆 초록 용: 초록 용 → 보라 용  (위치: 가로 30%, 세로 42% 근처)
+2. 오른쪽 분홍 용: 분홍 용 → 초록 용  (위치: 가로 74%, 세로 51% 근처)
+3. 책 위 집 지붕: 빨간 지붕 → 파란 지붕  (위치: 가로 60%, 세로 60% 근처)
+4. 왼쪽 위 보라 머리 인형: 보라 머리 → 분홍 머리  (위치: 가로 10%, 세로 24% 근처)
+5. 오른쪽 위 분홍 머리 인형: 분홍 머리 → 노란 머리  (위치: 가로 89%, 세로 18% 근처)
+6. 편지 위 빨간 밀랍: 빨간 밀랍 → 초록 밀랍  (위치: 가로 22%, 세로 34% 근처)
+7. 오른쪽 잉크병: 남색 잉크병 → 빨간 잉크병  (위치: 가로 87%, 세로 69% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the small green dragon next to the castle on the open book becomes purple; (2) the pink dragon on the right page of the book becomes green; (3) the red tiled roof of the little house on the book page becomes blue; (4) the purple-haired doll on the top left shelf has pink hair; (5) the pink-haired doll on the top right shelf has blonde hair; (6) the red wax seal on the stack of letters at the upper left becomes green; (7) the dark blue ink bottle at the right becomes red.

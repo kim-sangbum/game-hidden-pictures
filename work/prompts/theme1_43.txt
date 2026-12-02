@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_43 - 젤리빈 광산
+
+원본 그림: public/assets/theme1_43_jellybean_mine.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_43.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 등불: 노란 불빛 → 파란 불빛  (위치: 가로 40%, 세로 22% 근처)
+2. 초록 손수레: 초록 수레 → 빨간 수레  (위치: 가로 53%, 세로 56% 근처)
+3. 아래쪽 두더지: 갈색 두더지 → 회색 두더지  (위치: 가로 48%, 세로 86% 근처)
+4. 오른쪽 위 등불: 노란 불빛 → 분홍 불빛  (위치: 가로 93%, 세로 18% 근처)
+5. 왼쪽 위 보라 수정: 보라 수정 → 초록 수정  (위치: 가로 5%, 세로 6% 근처)
+6. 오른쪽 위 자루: 갈색 자루 → 빨간 자루  (위치: 가로 82%, 세로 16% 근처)
+7. 갱도 안 노란 헬멧 요정: 노란 헬멧 → 빨간 헬멧  (위치: 가로 59%, 세로 46% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the glowing yellow lantern hanging at the upper left of the mine glows blue; (2) the green wheelbarrow full of jellybeans in the middle becomes red; (3) the small brown mole next to the wheelbarrow at the bottom becomes grey; (4) the glowing lantern hanging at the upper right glows pink instead of yellow; (5) the purple crystal at the top left corner becomes green; (6) the small brown sack hanging at the upper right becomes red; (7) the yellow helmet of the little fairy inside the dark tunnel becomes red.

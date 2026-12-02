@@ -1,0 +1,20 @@
+{
+  "id": "theme1_47",
+  "theme": "teenieping",
+  "title": "수정 구슬 속 겨울",
+  "stage": 10,
+  "source": "assets/theme1_47_snowglobe_winter.jpg",
+  "edited": "work/edited/theme1_47.png",
+  "imageA": "assets/pairs/theme1_47_a.jpg",
+  "imageB": "assets/pairs/theme1_47_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 31, "y": 13.5, "w": 4.5, "h": 10 }, "target": "왼쪽 집 굴뚝", "change": "빨간 벽돌 굴뚝 → 파란 굴뚝", "en": "the red brick chimney on the left gingerbread house becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 57, "y": 41.5, "w": 6, "h": 7 }, "target": "선물 상자", "change": "빨강·초록 선물 → 파란 선물", "en": "the small red and green gift boxes in the snow become blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 33, "y": 37.5, "w": 4.5, "h": 6.5 }, "target": "눈사람의 목도리", "change": "파란 목도리 → 빨간 목도리", "en": "the blue scarf of the snowman in the middle left becomes red", "recolor": { "from": "blue", "to": "red" } },
+    { "box": { "x": 32, "y": 54, "w": 10, "h": 11 }, "target": "빨간 썰매", "change": "빨간 썰매 → 파란 썰매", "en": "the red sleigh in the snow globe becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 26, "y": 77, "w": 5.5, "h": 8 }, "target": "보석함 위 초록 보석", "change": "초록 보석 → 빨간 보석", "en": "the green gem on the front of the music box base becomes red", "recolor": { "from": "green", "to": "red" } },
+    { "box": { "x": 93, "y": 63, "w": 6.5, "h": 9 }, "target": "오른쪽 선물 상자", "change": "분홍 상자 → 초록 상자", "en": "the pink gift box with a silver bow on the right becomes green", "recolor": { "from": "pink", "to": "green" } },
+    { "box": { "x": 69.2, "y": 89.7, "w": 10.1, "h": 10.2 }, "target": "아래쪽 별 쿠키", "change": "갈색 별 쿠키 → 분홍 별 쿠키", "en": "the brown star-shaped gingerbread cookie at the bottom becomes pink", "recolor": { "from": "brown", "to": "pink" } }
+  ]
+}

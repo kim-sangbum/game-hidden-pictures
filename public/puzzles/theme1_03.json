@@ -1,0 +1,18 @@
+{
+  "id": "theme1_03",
+  "theme": "teenieping",
+  "title": "마카롱 티파티",
+  "stage": 1,
+  "source": "assets/theme1_03_macaron_teaparty.jpg",
+  "edited": "work/edited/theme1_03.png",
+  "imageA": "assets/pairs/theme1_03_a.jpg",
+  "imageB": "assets/pairs/theme1_03_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 40.5, "y": 46.5, "w": 13.5, "h": 15.5 }, "target": "가운데 커다란 보라 마카롱", "change": "보라색 → 주황색", "en": "the big purple macaron in the center becomes orange", "recolor": { "from": "purple", "to": "orange" } },
+    { "box": { "x": 18.5, "y": 4, "w": 7, "h": 14 }, "target": "왼쪽 위 등불", "change": "노란 불빛 → 분홍 불빛", "en": "the glowing yellow lantern at the top left glows pink instead", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 69, "y": 0, "w": 7.5, "h": 5.5 }, "target": "왼쪽 분홍 지붕 새집", "change": "분홍 지붕 → 파란 지붕", "en": "the pink roof of the small birdhouse at the top becomes blue", "recolor": { "from": "pink", "to": "blue" } },
+    { "box": { "x": 93, "y": 39, "w": 7, "h": 15 }, "target": "오른쪽 끝 분홍 장미", "change": "분홍 장미 → 노란 장미", "en": "the big pink rose at the right edge becomes yellow", "recolor": { "from": "pink", "to": "yellow" } },
+    { "box": { "x": 55.5, "y": 11.5, "w": 8, "h": 10.5 }, "target": "위쪽 하얀 찻주전자", "change": "하얀 찻주전자 → 파란 찻주전자", "en": "the white teapot pouring tea at the top center becomes blue", "recolor": { "from": "white", "to": "blue" } }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "theme1_50",
+  "theme": "teenieping",
+  "title": "야광 버섯 정원",
+  "stage": 10,
+  "source": "assets/theme1_50_bioluminescent_mushroom_garden.jpg",
+  "edited": "work/edited/theme1_50.png",
+  "imageA": "assets/pairs/theme1_50_a.jpg",
+  "imageB": "assets/pairs/theme1_50_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 32.5, "y": 2.5, "w": 5, "h": 7 }, "target": "하늘의 초승달", "change": "하늘색 초승달 → 노란 초승달", "en": "the pale blue crescent moon in the night sky becomes yellow", "recolor": { "from": "lightblue", "to": "yellow" } },
+    { "box": { "x": 33.5, "y": 43, "w": 6, "h": 6.5 }, "target": "왼쪽 달팽이", "change": "초록 달팽이 → 분홍 달팽이", "en": "the glowing green snail on the branch in the middle left becomes pink", "recolor": { "from": "green", "to": "pink" } },
+    { "box": { "x": 30.5, "y": 66, "w": 5, "h": 9 }, "target": "하늘색 토끼", "change": "하늘색 토끼 → 분홍 토끼", "en": "the light blue bunny near the tree door becomes pink", "recolor": { "from": "lightblue", "to": "pink" } },
+    { "box": { "x": 8, "y": 65, "w": 10, "h": 8 }, "target": "왼쪽 아래 가게", "change": "보라 지붕 → 초록 지붕", "en": "the purple roof of the little shop at the lower left becomes green", "recolor": { "from": "purple", "to": "green" } },
+    { "box": { "x": 81.5, "y": 49.5, "w": 5.5, "h": 7.5 }, "target": "오른쪽 보라 딱정벌레", "change": "보라 딱정벌레 → 초록 딱정벌레", "en": "the purple beetle on the right side becomes green", "recolor": { "from": "purple", "to": "green" } },
+    { "box": { "x": 93, "y": 87.5, "w": 6, "h": 6.5 }, "target": "오른쪽 아래 노란 꽃", "change": "노란 꽃 → 분홍 꽃", "en": "the glowing yellow flower at the lower right becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 2, "y": 10, "w": 5, "h": 6 }, "target": "왼쪽 위 반딧불이", "change": "청록 반딧불이 → 분홍 반딧불이", "en": "the small teal glowing firefly at the top left glows pink", "recolor": { "from": "teal", "to": "pink" } }
+  ]
+}

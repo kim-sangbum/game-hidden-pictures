@@ -1,0 +1,21 @@
+[틀린그림 짝 만들기 요청] theme1_04 - 은하수 뱃놀이
+
+원본 그림: public/assets/theme1_04_milkyway_boating.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_04.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 아래쪽 큰 돌고래: 하늘색 돌고래 → 분홍 돌고래  (위치: 가로 48%, 세로 78% 근처)
+2. 왼쪽 배의 별 등불: 노란 별 → 빨간 하트  (위치: 가로 22%, 세로 55% 근처)
+3. 가운데 토성: 보라 줄무늬 → 초록 줄무늬  (위치: 가로 52%, 세로 34% 근처)
+4. 왼쪽 위 초승달: 초승달 → 노란 하트  (위치: 가로 8%, 세로 7% 근처)
+5. 오른쪽 아래 분홍 불가사리: 분홍 불가사리 → 노란 불가사리  (위치: 가로 86%, 세로 92% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the big light blue dolphin jumping at the bottom center becomes pink; (2) the glowing yellow star lantern hanging on the left boat becomes a red heart; (3) the purple striped ringed planet in the middle becomes green striped; (4) the small yellow crescent moon at the top left becomes a yellow heart; (5) the pink starfish at the bottom right becomes yellow.

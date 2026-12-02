@@ -1,0 +1,20 @@
+{
+  "id": "theme1_48",
+  "theme": "teenieping",
+  "title": "딸기잼 폭포",
+  "stage": 10,
+  "source": "assets/theme1_48_strawberry_jam_waterfall.jpg",
+  "edited": "work/edited/theme1_48.png",
+  "imageA": "assets/pairs/theme1_48_a.jpg",
+  "imageB": "assets/pairs/theme1_48_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 75, "y": 37, "w": 4, "h": 10 }, "target": "오른쪽 은색 우유통", "change": "은색 통 → 금색 통", "en": "the silver milk can near the jam jars becomes gold", "recolor": { "from": "grey", "to": "gold" } },
+    { "box": { "x": 84.5, "y": 7, "w": 6, "h": 6.5 }, "target": "오른쪽 위 버섯집", "change": "주황 지붕 → 파란 지붕", "en": "the orange roof of the mushroom house in the distance at the upper right becomes blue", "recolor": { "from": "orange", "to": "blue" } },
+    { "box": { "x": 69, "y": 9, "w": 4.5, "h": 6.5 }, "target": "위쪽 등불", "change": "노란 등불 → 초록 등불", "en": "the hanging lantern at the top center glows green instead of yellow", "recolor": { "from": "yellow", "to": "green" } },
+    { "box": { "x": 53.5, "y": 10.5, "w": 6, "h": 6.5 }, "target": "딸기 바구니", "change": "빨간 딸기 → 보라 딸기", "en": "the red strawberries in the basket on the machine become purple", "recolor": { "from": "red", "to": "purple" } },
+    { "box": { "x": 23.5, "y": 63, "w": 4, "h": 8 }, "target": "금색 주전자", "change": "금색 → 은색", "en": "the golden kettle next to the fairy at the left becomes silver", "recolor": { "from": "gold", "to": "silver" } },
+    { "box": { "x": 54.5, "y": 71.5, "w": 4.5, "h": 5.5 }, "target": "강물 위 초록 잎", "change": "초록 잎 → 빨간 잎", "en": "the green mint leaf floating on the jam river becomes red", "recolor": { "from": "green", "to": "red" } },
+    { "box": { "x": 16, "y": 87.5, "w": 6.5, "h": 7 }, "target": "아래쪽 지도", "change": "하얀 지도 → 빨간 지도", "en": "the pale paper map lying at the bottom left becomes red", "recolor": { "from": "white", "to": "red" } }
+  ]
+}

@@ -1,0 +1,21 @@
+[틀린그림 짝 만들기 요청] theme1_20 - 장난감 기차 여행
+
+원본 그림: public/assets/theme1_20_toy_train.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_20.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 기관사의 등불: 초록 불빛 → 빨간 불빛  (위치: 가로 92%, 세로 51% 근처)
+2. 왼쪽 장난감 병정: 빨간 옷 → 파란 옷  (위치: 가로 24%, 세로 74% 근처)
+3. 다리 아치의 종: 금색 종 → 은색 종  (위치: 가로 50%, 세로 62% 근처)
+4. 왼쪽 앞 곰인형: 갈색 곰 → 하얀 곰  (위치: 가로 8%, 세로 85% 근처)
+5. 아래쪽 로봇: 은색 로봇 → 금색 로봇  (위치: 가로 71%, 세로 89% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the green glowing lantern held by the train conductor fairy glows red instead; (2) the left toy soldier in the red coat now wears a blue coat; (3) the golden bell hanging under the block bridge arch becomes silver; (4) the brown teddy bear in front at the lower left becomes white; (5) the silver toy robot standing at the bottom center becomes gold.

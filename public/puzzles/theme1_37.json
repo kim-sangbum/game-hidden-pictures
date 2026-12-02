@@ -1,0 +1,20 @@
+{
+  "id": "theme1_37",
+  "theme": "teenieping",
+  "title": "별가루 청소부",
+  "stage": 8,
+  "source": "assets/theme1_37_stardust_sweeper.jpg",
+  "edited": "work/edited/theme1_37.png",
+  "imageA": "assets/pairs/theme1_37_a.jpg",
+  "imageB": "assets/pairs/theme1_37_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 2.5, "y": 3, "w": 7.5, "h": 7 }, "target": "왼쪽 위 토성", "change": "보라 토성 → 주황 토성", "en": "the small purple ringed planet at the top left becomes orange", "recolor": { "from": "purple", "to": "orange" } },
+    { "box": { "x": 38.5, "y": 22.5, "w": 5.5, "h": 4.5 }, "target": "하늘의 작은 행성", "change": "분홍 행성 → 초록 행성", "en": "the tiny pink planet floating in the sky near the center becomes green", "recolor": { "from": "pink", "to": "green" } },
+    { "box": { "x": 94, "y": 41.5, "w": 6, "h": 6 }, "target": "오른쪽 보석 자루 위 보라 보석", "change": "보라 보석 → 초록 보석", "en": "the purple crystals sticking out of the GEMS sack on the right become green", "recolor": { "from": "purple", "to": "green" } },
+    { "box": { "x": 0.5, "y": 66, "w": 6, "h": 10 }, "target": "왼쪽 하얀 고양이", "change": "하얀 고양이 → 노란 고양이", "en": "the small white cat sitting at the left edge becomes yellow", "recolor": { "from": "white", "to": "yellow" } },
+    { "box": { "x": 52.4, "y": 20.0, "w": 3.6, "h": 4.9 }, "target": "오른쪽 등불", "change": "노란 불빛 → 하늘색 불빛", "en": "the glowing lantern hanging on the right glows light blue", "recolor": { "from": "yellow", "to": "lightblue" } },
+    { "box": { "x": 60, "y": 91.5, "w": 8, "h": 7 }, "target": "아래쪽 토성", "change": "보라 토성 → 초록 토성", "en": "the purple ringed planet at the bottom becomes green", "recolor": { "from": "purple", "to": "green" } },
+    { "box": { "x": 58.5, "y": 50.5, "w": 5.5, "h": 6 }, "target": "다리 밑 톱니바퀴", "change": "구리색 톱니 → 은색 톱니", "en": "the bronze gear under the bridge in the middle becomes silver", "recolor": { "from": "brown", "to": "silver" } }
+  ]
+}

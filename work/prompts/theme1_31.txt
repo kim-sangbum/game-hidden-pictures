@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_31 - 비눗방울 이동
+
+원본 그림: public/assets/theme1_31_bubble_travel.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_31.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 거품 속 보라 소파: 보라 소파 → 초록 소파  (위치: 가로 16%, 세로 25% 근처)
+2. 거품 속 쿠션: 노란 쿠션 → 분홍 쿠션  (위치: 가로 24%, 세로 32% 근처)
+3. 초록 옷 요정의 머리: 갈색 머리 → 노란 머리  (위치: 가로 63%, 세로 16% 근처)
+4. 오른쪽 위 망원경: 금색 망원경 → 빨간 망원경  (위치: 가로 81%, 세로 18% 근처)
+5. 오른쪽 아래 노란 꽃: 노란 꽃 → 분홍 꽃  (위치: 가로 95%, 세로 88% 근처)
+6. 왼쪽 나무의 노란 별: 노란 별 → 파란 별  (위치: 가로 10%, 세로 59% 근처)
+7. 오른쪽 나무 옆 작은 얼굴: 분홍 얼굴 → 초록 얼굴  (위치: 가로 92%, 세로 78% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the purple armchair inside the big bubble room at the upper left becomes green; (2) the yellow cushion on the floor inside the bubble room becomes pink; (3) the brown hair of the waving fairy in the green dress inside the top bubble becomes blonde; (4) the golden telescope held by the fairy in the upper right bubble becomes red; (5) the big yellow flower at the lower right becomes pink; (6) the small yellow star hanging on the tree at the left becomes blue; (7) the small pink round creature peeking near the tree at the right becomes green.

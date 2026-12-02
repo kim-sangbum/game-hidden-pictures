@@ -1,0 +1,21 @@
+[틀린그림 짝 만들기 요청] theme1_25 - 우산 속 피난처
+
+원본 그림: public/assets/theme1_25_umbrella_shelter.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_25.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 옷걸이의 노란 비옷: 노란 비옷 → 분홍 비옷  (위치: 가로 26%, 세로 55% 근처)
+2. 빨간 장화: 빨간 장화 → 초록 장화  (위치: 가로 24%, 세로 66% 근처)
+3. 가운데 개구리: 초록 개구리 → 파란 개구리  (위치: 가로 54%, 세로 62% 근처)
+4. 난로 위 주전자: 구리 주전자 → 파란 주전자  (위치: 가로 64%, 세로 51% 근처)
+5. 오른쪽 아래 달팽이: 달팽이 → 없어짐  (위치: 가로 78%, 세로 89% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the two yellow raincoats hanging on the clothes rack become pink; (2) the red rain boots under the clothes rack become green; (3) the green frog sitting next to the fairies becomes blue; (4) the copper kettle on top of the wood stove becomes blue; (5) the small snail on the ground at the lower right is removed, leaving only the grass and ground.

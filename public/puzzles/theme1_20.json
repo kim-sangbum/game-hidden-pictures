@@ -1,0 +1,18 @@
+{
+  "id": "theme1_20",
+  "theme": "teenieping",
+  "title": "장난감 기차 여행",
+  "stage": 4,
+  "source": "assets/theme1_20_toy_train.jpg",
+  "edited": "work/edited/theme1_20.png",
+  "imageA": "assets/pairs/theme1_20_a.jpg",
+  "imageB": "assets/pairs/theme1_20_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 89.5, "y": 59, "w": 7.5, "h": 8.5 }, "target": "아래쪽 분홍 찻주전자", "change": "분홍 주전자 → 파란 주전자", "en": "the pink teapot on the floor at the bottom becomes blue", "recolor": { "from": "pink", "to": "blue" } },
+    { "box": { "x": 22.5, "y": 69.5, "w": 4, "h": 10 }, "target": "왼쪽 장난감 병정", "change": "빨간 옷 → 파란 옷", "en": "the left toy soldier in the red coat now wears a blue coat", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 47.5, "y": 58.5, "w": 5, "h": 7 }, "target": "다리 아치의 종", "change": "금색 종 → 은색 종", "en": "the golden bell hanging under the block bridge arch becomes silver", "recolor": { "from": "gold", "to": "silver" } },
+    { "box": { "x": 0.5, "y": 54, "w": 4.8, "h": 11 }, "target": "왼쪽 성 탑의 빨간 지붕", "change": "빨간 지붕 → 파란 지붕", "en": "the red cone roof of the left castle tower becomes blue", "recolor": { "from": "red", "to": "blue", "solid": true } },
+    { "box": { "x": 67.5, "y": 81.5, "w": 7.5, "h": 15 }, "target": "아래쪽 로봇", "change": "은색 로봇 → 금색 로봇", "en": "the silver toy robot standing at the bottom center becomes gold", "recolor": { "from": "silver", "to": "gold" } }
+  ]
+}

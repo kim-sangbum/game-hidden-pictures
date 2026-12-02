@@ -1,0 +1,20 @@
+{
+  "id": "theme1_46",
+  "theme": "teenieping",
+  "title": "나비 택시",
+  "stage": 10,
+  "source": "assets/theme1_46_butterfly_taxi.jpg",
+  "edited": "work/edited/theme1_46.png",
+  "imageA": "assets/pairs/theme1_46_a.jpg",
+  "imageB": "assets/pairs/theme1_46_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 57.5, "y": 9.5, "w": 12, "h": 15 }, "target": "위쪽 분홍 나비", "change": "분홍 나비 → 노란 나비", "en": "the pink and black butterfly at the top center becomes yellow and black", "recolor": { "from": "pink", "to": "yellow" } },
+    { "box": { "x": 75, "y": 18, "w": 6, "h": 6 }, "target": "나무집 망원경", "change": "금색 망원경 → 은색 망원경", "en": "the golden telescope in the acorn treehouse becomes silver", "recolor": { "from": "gold", "to": "silver" } },
+    { "box": { "x": 90, "y": 63.5, "w": 5.5, "h": 8 }, "target": "오른쪽 벽시계", "change": "금색 시계 → 은색 시계", "en": "the round golden clock on the post at the right becomes silver", "recolor": { "from": "gold", "to": "silver" } },
+    { "box": { "x": 69.5, "y": 81, "w": 5.5, "h": 6 }, "target": "분홍 옷 요정의 가방", "change": "파란 가방 → 빨간 가방", "en": "the blue suitcase carried by the fairy in pink at the bottom becomes red", "recolor": { "from": "blue", "to": "red" } },
+    { "box": { "x": 2.4, "y": 53.8, "w": 5.3, "h": 6.7 }, "target": "왼쪽 분홍 꽃봉오리", "change": "분홍 꽃봉오리 → 노란 꽃봉오리", "en": "the pink tulip bud on the left becomes yellow", "recolor": { "from": "pink", "to": "yellow" } },
+    { "box": { "x": 93, "y": 48.5, "w": 6, "h": 7 }, "target": "오른쪽 화분", "change": "주황 화분 → 파란 화분", "en": "the orange terracotta flower pot at the right becomes blue", "recolor": { "from": "orange", "to": "blue" } },
+    { "box": { "x": 48, "y": 84, "w": 18, "h": 15 }, "target": "아래쪽 주황 나비", "change": "주황 나비 → 파란 나비", "en": "the orange monarch butterfly at the bottom becomes blue", "recolor": { "from": "orange", "to": "blue" } }
+  ]
+}

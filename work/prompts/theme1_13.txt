@@ -1,0 +1,21 @@
+[틀린그림 짝 만들기 요청] theme1_13 - 토마토 농장 수확
+
+원본 그림: public/assets/theme1_13_tomato_harvest.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_13.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 아래 애벌레: 초록 애벌레 → 분홍 애벌레  (위치: 가로 37%, 세로 70% 근처)
+2. 오른쪽 아래 손수레: 빨간 수레 → 파란 수레  (위치: 가로 78%, 세로 81% 근처)
+3. 아래쪽 물뿌리개: 은색 물뿌리개 → 노란 물뿌리개  (위치: 가로 62%, 세로 88% 근처)
+4. 바닥의 장갑: 하늘색 장갑 → 분홍 장갑  (위치: 가로 55%, 세로 92% 근처)
+5. 위쪽 주황 토마토: 주황 토마토 → 초록 토마토  (위치: 가로 32%, 세로 11% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the big green caterpillar at the lower left becomes pink; (2) the red wheelbarrow full of tomatoes at the lower right becomes blue; (3) the silver watering can at the bottom becomes yellow; (4) the light blue gardening gloves on the ground at the bottom become pink; (5) the big orange tomato hanging at the top becomes green and unripe.

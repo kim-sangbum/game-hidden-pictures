@@ -1,0 +1,18 @@
+{
+  "id": "theme1_08",
+  "theme": "teenieping",
+  "title": "해바라기 미로 정원",
+  "stage": 2,
+  "source": "assets/theme1_08_sunflower_maze.jpg",
+  "edited": "work/edited/theme1_08.png",
+  "imageA": "assets/pairs/theme1_08_a.jpg",
+  "imageB": "assets/pairs/theme1_08_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 20, "y": 83.5, "w": 16, "h": 16.5 }, "target": "왼쪽 아래 물뿌리개", "change": "금색 물뿌리개 → 파란 물뿌리개", "en": "the golden watering can at the bottom left becomes blue", "recolor": { "from": "gold", "to": "blue" } },
+    { "box": { "x": 14.5, "y": 52, "w": 5, "h": 6 }, "target": "잎 위의 무당벌레", "change": "빨간 무당벌레 → 노란 무당벌레", "en": "the red ladybug on the big leaf at the left becomes yellow with black dots", "recolor": { "from": "red", "to": "yellow" } },
+    { "box": { "x": 87.5, "y": 32.5, "w": 5.5, "h": 10 }, "target": "나무에 걸린 등불", "change": "켜진 등불 → 파란 불빛 등불", "en": "the lantern hanging on the tree at the right glows blue instead of warm yellow", "recolor": { "from": "yellow", "to": "blue" } },
+    { "box": { "x": 24.5, "y": 45.5, "w": 11, "h": 11 }, "target": "꽃밭 수레", "change": "빨간 수레 → 초록 수레", "en": "the red wheelbarrow full of soil on the left path becomes green", "recolor": { "from": "red", "to": "green" } },
+    { "box": { "x": 87, "y": 49.5, "w": 6, "h": 7 }, "target": "오른쪽 분홍 나비", "change": "분홍 나비 → 주황 나비", "en": "the pink butterfly on the right becomes orange", "recolor": { "from": "pink", "to": "orange" } }
+  ]
+}

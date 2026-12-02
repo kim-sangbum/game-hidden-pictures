@@ -1,0 +1,20 @@
+{
+  "id": "theme1_40",
+  "theme": "teenieping",
+  "title": "마법의 거울 방",
+  "stage": 8,
+  "source": "assets/theme1_40_magic_mirror_room.jpg",
+  "edited": "work/edited/theme1_40.png",
+  "imageA": "assets/pairs/theme1_40_a.jpg",
+  "imageB": "assets/pairs/theme1_40_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 59, "y": 20.5, "w": 4.5, "h": 9 }, "target": "바닷속 거울의 인어", "change": "금발 → 분홍 머리", "en": "the golden hair of the little mermaid inside the underwater mirror becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 55, "y": 25.5, "w": 4, "h": 5 }, "target": "바닷속 거울의 노란 물고기", "change": "노란 물고기 → 빨간 물고기", "en": "the yellow fish inside the underwater mirror becomes red", "recolor": { "from": "yellow", "to": "red" } },
+    { "box": { "x": 64.5, "y": 51, "w": 4.5, "h": 9 }, "target": "노란 요정의 가면 깃털", "change": "분홍 깃털 → 파란 깃털", "en": "the pink feather on the mask of the yellow-haired fairy becomes blue", "recolor": { "from": "pink", "to": "blue" } },
+    { "box": { "x": 85, "y": 64.5, "w": 4.5, "h": 7.5 }, "target": "오른쪽 손거울의 거울 면", "change": "하얀 거울 → 분홍 거울", "en": "the pale glass of the small round hand mirror on the right becomes pink", "recolor": { "from": "white", "to": "pink" } },
+    { "box": { "x": 25, "y": 57.5, "w": 6, "h": 4.5 }, "target": "파란 요정의 왕관", "change": "파란 왕관 → 금색 왕관", "en": "the blue tiara of the blue-haired fairy becomes gold", "recolor": { "from": "blue", "to": "gold" } },
+    { "box": { "x": 1.5, "y": 16.5, "w": 7, "h": 10 }, "target": "왼쪽 위 분홍 레이스 천", "change": "분홍 천 → 파란 천", "en": "the pink lace cloth draped at the upper left becomes blue", "recolor": { "from": "pink", "to": "blue" } },
+    { "box": { "x": 55.5, "y": 47.5, "w": 5, "h": 6 }, "target": "탁자 위 동그란 보석함", "change": "은색 뚜껑 → 분홍 뚜껑", "en": "the silver lid of the round jewel box on the table becomes pink", "recolor": { "from": "silver", "to": "pink" } }
+  ]
+}

@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_32 - 과일 빙수 산맥
+
+원본 그림: public/assets/theme1_32_bingsu_mountain.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_32.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 위 빨간 곰젤리: 빨간 곰젤리 → 초록 곰젤리  (위치: 가로 20%, 세로 25% 근처)
+2. 오른쪽 위 노란 텐트: 노란 텐트 → 파란 텐트  (위치: 가로 94%, 세로 27% 근처)
+3. 가운데 초록 곰젤리: 초록 곰젤리 → 빨간 곰젤리  (위치: 가로 53%, 세로 40% 근처)
+4. 오른쪽 위 딸기: 빨간 딸기 → 노란 레몬  (위치: 가로 96%, 세로 8% 근처)
+5. 오른쪽 노란 별 사탕: 노란 별 → 분홍 별  (위치: 가로 96%, 세로 52% 근처)
+6. 키위 옆 빨간 곰젤리: 빨간 곰젤리 → 파란 곰젤리  (위치: 가로 42%, 세로 56% 근처)
+7. 왼쪽 갈색 장화: 갈색 장화 → 빨간 장화  (위치: 가로 13%, 세로 37% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the big red gummy bear at the upper left becomes green; (2) the small yellow tent at the upper right becomes blue; (3) the small green gummy bear on the ice in the middle becomes red; (4) the red strawberry on top of the chocolate mountain at the upper right becomes a yellow lemon; (5) the yellow star candy on the right becomes pink; (6) the red gummy bear sitting near the kiwi slices becomes blue; (7) the pair of brown boots on the grass at the left becomes red.

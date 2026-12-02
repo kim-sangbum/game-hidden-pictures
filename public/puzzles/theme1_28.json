@@ -1,0 +1,20 @@
+{
+  "id": "theme1_28",
+  "theme": "teenieping",
+  "title": "거미줄 하프",
+  "stage": 6,
+  "source": "assets/theme1_28_spiderweb_harp.jpg",
+  "edited": "work/edited/theme1_28.png",
+  "imageA": "assets/pairs/theme1_28_a.jpg",
+  "imageB": "assets/pairs/theme1_28_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 24, "y": 18, "w": 6.5, "h": 4.5 }, "target": "거미의 나비넥타이", "change": "노란 나비넥타이 → 빨간 나비넥타이", "en": "the yellow bow tie of the purple spider becomes red", "recolor": { "from": "yellow", "to": "red" } },
+    { "box": { "x": 69.5, "y": 5.5, "w": 4, "h": 8 }, "target": "위쪽 등불", "change": "노란 불빛 → 초록 불빛", "en": "the small lantern hanging in the tree at the top glows green instead of yellow", "recolor": { "from": "yellow", "to": "green" } },
+    { "box": { "x": 70, "y": 68, "w": 12, "h": 8.5 }, "target": "오른쪽 바이올린 상자", "change": "빨간 상자 → 파란 상자", "en": "the red velvet violin case lying open on the grass at the right becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 45.5, "y": 78, "w": 4.5, "h": 5.5 }, "target": "바닥의 도토리", "change": "갈색 도토리 → 노란 도토리", "en": "the brown acorn on the ground near the metronome becomes yellow", "recolor": { "from": "brown", "to": "yellow" } },
+    { "box": { "x": 78.5, "y": 57, "w": 4.5, "h": 8 }, "target": "오른쪽 메트로놈", "change": "갈색 → 빨간색", "en": "the wooden metronome on the right becomes red", "recolor": { "from": "brown", "to": "red", "solid": true } },
+    { "box": { "x": 46, "y": 90, "w": 4.5, "h": 6.5 }, "target": "아래쪽 딸기", "change": "빨간 딸기 → 하얀 딸기", "en": "the red strawberry at the bottom center becomes white", "recolor": { "from": "red", "to": "white" } },
+    { "box": { "x": 95.5, "y": 26, "w": 4.5, "h": 5.5 }, "target": "오른쪽 보라 나비", "change": "보라 나비 → 노란 나비", "en": "the small purple butterfly at the right edge becomes yellow", "recolor": { "from": "purple", "to": "yellow" } }
+  ]
+}

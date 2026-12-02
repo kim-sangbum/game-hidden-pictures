@@ -1,0 +1,21 @@
+[틀린그림 짝 만들기 요청] theme1_12 - 바닷속 진주 궁전
+
+원본 그림: public/assets/theme1_12_underwater_palace.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_12.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 바다거북: 초록 거북 → 주황 거북  (위치: 가로 89%, 세로 55% 근처)
+2. 왼쪽 위 흰동가리: 주황 물고기 → 보라 물고기  (위치: 가로 20%, 세로 26% 근처)
+3. 조개 침대 위 진주: 하얀 진주 → 분홍 진주  (위치: 가로 50%, 세로 52% 근처)
+4. 오른쪽 주황 해마: 주황 해마 → 초록 해마  (위치: 가로 90%, 세로 82% 근처)
+5. 왼쪽 탑 꼭대기 불가사리: 주황 불가사리 → 파란 불가사리  (위치: 가로 28%, 세로 16% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the green sea turtle swimming on the right becomes orange; (2) the orange clownfish at the upper left becomes purple; (3) the big glowing white pearl on the shell bed becomes pink; (4) the orange seahorse on the right by the stables becomes green; (5) the orange starfish on top of the left castle tower becomes blue.

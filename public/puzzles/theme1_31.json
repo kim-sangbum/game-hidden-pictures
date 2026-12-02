@@ -1,0 +1,20 @@
+{
+  "id": "theme1_31",
+  "theme": "teenieping",
+  "title": "비눗방울 이동",
+  "stage": 7,
+  "source": "assets/theme1_31_bubble_travel.jpg",
+  "edited": "work/edited/theme1_31.png",
+  "imageA": "assets/pairs/theme1_31_a.jpg",
+  "imageB": "assets/pairs/theme1_31_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 11, "y": 20, "w": 9, "h": 10.5 }, "target": "거품 속 보라 소파", "change": "보라 소파 → 초록 소파", "en": "the purple armchair inside the big bubble room at the upper left becomes green", "recolor": { "from": "purple", "to": "green" } },
+    { "box": { "x": 21, "y": 30.5, "w": 5, "h": 4 }, "target": "거품 속 쿠션", "change": "노란 쿠션 → 분홍 쿠션", "en": "the yellow cushion on the floor inside the bubble room becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 58.5, "y": 20.5, "w": 7, "h": 6.5 }, "target": "초록 옷 요정의 옷", "change": "초록 옷 → 분홍 옷", "en": "the green dress of the waving fairy inside the top bubble becomes pink", "recolor": { "from": "green", "to": "pink" } },
+    { "box": { "x": 77.5, "y": 15.5, "w": 7.5, "h": 5.5 }, "target": "오른쪽 위 망원경", "change": "금색 망원경 → 빨간 망원경", "en": "the golden telescope held by the fairy in the upper right bubble becomes red", "recolor": { "from": "gold", "to": "red" } },
+    { "box": { "x": 90.5, "y": 82.5, "w": 8.5, "h": 10 }, "target": "오른쪽 아래 노란 꽃", "change": "노란 꽃 → 분홍 꽃", "en": "the big yellow flower at the lower right becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 7, "y": 56, "w": 5, "h": 6 }, "target": "왼쪽 나무의 노란 별", "change": "노란 별 → 파란 별", "en": "the small yellow star hanging on the tree at the left becomes blue", "recolor": { "from": "yellow", "to": "blue" } },
+    { "box": { "x": 89.5, "y": 75, "w": 5, "h": 6 }, "target": "오른쪽 나무 옆 작은 얼굴", "change": "분홍 얼굴 → 초록 얼굴", "en": "the small pink round creature peeking near the tree at the right becomes green", "recolor": { "from": "pink", "to": "green" } }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "theme1_15",
+  "theme": "teenieping",
+  "title": "우주 정거장",
+  "stage": 3,
+  "source": "assets/theme1_15_space_station.jpg",
+  "edited": "work/edited/theme1_15.png",
+  "imageA": "assets/pairs/theme1_15_a.jpg",
+  "imageB": "assets/pairs/theme1_15_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 53, "y": 5, "w": 8.5, "h": 8.5 }, "target": "위쪽 무당벌레", "change": "빨간 무당벌레 → 파란 무당벌레", "en": "the red ladybug floating at the top becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 27.5, "y": 3, "w": 9, "h": 11 }, "target": "위쪽 사탕 행성", "change": "빨간 줄무늬 → 초록 줄무늬", "en": "the red and white peppermint candy planet at the top becomes green and white", "recolor": { "from": "red", "to": "green" } },
+    { "box": { "x": 79.5, "y": 6.5, "w": 13, "h": 23 }, "target": "오른쪽 위 로켓", "change": "빨간 로켓 → 파란 로켓", "en": "the red and white rocket at the upper right becomes blue and white", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 4, "y": 70, "w": 17.5, "h": 22 }, "target": "왼쪽 아래 공구 상자", "change": "하늘색 상자 → 분홍 상자", "en": "the light blue glowing toolbox at the lower left becomes pink", "recolor": { "from": "lightblue", "to": "pink" } },
+    { "box": { "x": 79, "y": 32.5, "w": 7.5, "h": 6 }, "target": "오른쪽 작은 비행접시", "change": "은색 비행접시 → 노란 비행접시", "en": "the small silver flying saucer on the right becomes yellow", "recolor": { "from": "silver", "to": "yellow" } }
+  ]
+}

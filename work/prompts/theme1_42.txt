@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_42 - 종이배 경주
+
+원본 그림: public/assets/theme1_42_paper_boat_race.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_42.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 배 돛의 단풍잎: 빨간 단풍잎 → 노란 별  (위치: 가로 41%, 세로 52% 근처)
+2. 위쪽 빨간 버섯: 빨간 버섯 → 보라 버섯  (위치: 가로 48%, 세로 14% 근처)
+3. 오른쪽 보라 단추: 보라 단추 → 빨간 단추  (위치: 가로 95%, 세로 63% 근처)
+4. 뗏목 위 아이의 보라 옷: 보라 옷 → 초록 옷  (위치: 가로 24%, 세로 59% 근처)
+5. 가운데 체크 깃발: 체크 깃발 → 빨간 깃발  (위치: 가로 62%, 세로 63% 근처)
+6. 왼쪽 빨간 꽃: 빨간 꽃 → 노란 꽃  (위치: 가로 5%, 세로 29% 근처)
+7. 왼쪽 위 노란 단추: 노란 단추 → 파란 단추  (위치: 가로 39%, 세로 21% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the red maple leaf printed on the pink sail of the blue boat becomes a yellow star; (2) the big red spotted mushroom at the top becomes purple spotted; (3) the purple button on the right bank becomes red; (4) the purple shirt of the child sitting on the pinecone raft at the left becomes green; (5) the black and white checkered flag on the water strider in the middle becomes plain red; (6) the red flower at the far left becomes yellow; (7) the yellow button lying on the grass at the upper left becomes blue.

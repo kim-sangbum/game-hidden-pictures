@@ -1,0 +1,1247 @@
+[틀린그림 짝 만들기 요청] theme1_01 - 구름 위 놀이공원
+
+원본 그림: public/assets/theme1_01_cloud_amusement_park.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_01.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 위 초승달: 노란 초승달 → 하늘색 초승달  (위치: 가로 12%, 세로 11% 근처)
+2. 관람차 한가운데 별: 노란 별 → 빨간 하트  (위치: 가로 62%, 세로 27% 근처)
+3. 구름 위 아래쪽 찻잔: 분홍 찻잔 → 커다란 딸기  (위치: 가로 34%, 세로 32% 근처)
+4. 오른쪽 젤리빈 가게 간판: 분홍 간판 → 초록 간판  (위치: 가로 78%, 세로 55% 근처)
+5. 바닥의 빨간 곰젤리: 빨간 곰젤리 → 파란 곰젤리  (위치: 가로 36%, 세로 83% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the big yellow crescent moon in the top-left corner becomes light blue; (2) the glowing yellow star at the center hub of the ferris wheel becomes a red heart; (3) the lower pink teacup with a fairy, floating on the blue cloud, becomes a big red strawberry with the same fairy sitting in it; (4) the pink JELLYBEAN SHOP signboard on the right becomes mint green; (5) the red gummy bear on the ground at the bottom becomes blue.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_02 - 과자 숲속 캠핑
+
+원본 그림: public/assets/theme1_02_cookie_camping.jpg  (크기 1376x768)
+저장 위치: work/edited/theme1_02.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1376x768), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 하늘의 노란 초승달: 초승달 → 동그란 보름달  (위치: 가로 50%, 세로 6% 근처)
+2. 텐트 안 등불: 노란 불빛 → 파란 불빛  (위치: 가로 50%, 세로 28% 근처)
+3. 오른쪽 흰 토끼: 흰 토끼 → 분홍 토끼  (위치: 가로 73%, 세로 72% 근처)
+4. 왼쪽 아래 다람쥐: 갈색 다람쥐 → 하얀 다람쥐  (위치: 가로 24%, 세로 78% 근처)
+5. 왼쪽 빨간 버섯 두 개: 빨간 버섯 → 파란 버섯  (위치: 가로 13%, 세로 64% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1376x768), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the small yellow crescent moon in the sky at the top center becomes a round full moon; (2) the glowing yellow lantern hanging inside the tent glows blue instead; (3) the white bunny standing on the right becomes pink; (4) the brown squirrel at the bottom left becomes white; (5) the two red-capped white-dotted mushrooms on the left get blue caps.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_03 - 마카롱 티파티
+
+원본 그림: public/assets/theme1_03_macaron_teaparty.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_03.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 가운데 커다란 보라 마카롱: 보라색 → 주황색  (위치: 가로 47%, 세로 54% 근처)
+2. 왼쪽 위 등불: 노란 불빛 → 분홍 불빛  (위치: 가로 22%, 세로 11% 근처)
+3. 오른쪽 위 새집: 청록 지붕 → 빨간 지붕  (위치: 가로 80%, 세로 9% 근처)
+4. 오른쪽 끝 분홍 장미: 분홍 장미 → 노란 장미  (위치: 가로 96%, 세로 46% 근처)
+5. 위쪽 하얀 찻주전자: 하얀 찻주전자 → 파란 찻주전자  (위치: 가로 60%, 세로 17% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the big purple macaron in the center becomes orange; (2) the glowing yellow lantern at the top left glows pink instead; (3) the teal roof of the birdhouse at the top right becomes red; (4) the big pink rose at the right edge becomes yellow; (5) the white teapot pouring tea at the top center becomes blue.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_04 - 은하수 뱃놀이
+
+원본 그림: public/assets/theme1_04_milkyway_boating.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_04.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 아래쪽 큰 돌고래: 하늘색 돌고래 → 분홍 돌고래  (위치: 가로 48%, 세로 78% 근처)
+2. 왼쪽 배의 별 등불: 노란 별 → 빨간 하트  (위치: 가로 22%, 세로 55% 근처)
+3. 가운데 토성: 보라 줄무늬 → 초록 줄무늬  (위치: 가로 52%, 세로 34% 근처)
+4. 왼쪽 위 초승달: 초승달 → 노란 하트  (위치: 가로 8%, 세로 7% 근처)
+5. 오른쪽 아래 분홍 불가사리: 분홍 불가사리 → 노란 불가사리  (위치: 가로 86%, 세로 92% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the big light blue dolphin jumping at the bottom center becomes pink; (2) the glowing yellow star lantern hanging on the left boat becomes a red heart; (3) the purple striped ringed planet in the middle becomes green striped; (4) the small yellow crescent moon at the top left becomes a yellow heart; (5) the pink starfish at the bottom right becomes yellow.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_05 - 무지개 미끄럼틀
+
+원본 그림: public/assets/theme1_05_rainbow_slide.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_05.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 위 버섯집: 빨간 지붕 → 파란 지붕  (위치: 가로 96%, 세로 29% 근처)
+2. 오른쪽 노란 오리 튜브: 노란 오리 → 분홍 오리  (위치: 가로 75%, 세로 54% 근처)
+3. 왼쪽 화분의 큰 노란 별: 노란 별 → 빨간 별  (위치: 가로 6%, 세로 73% 근처)
+4. 오른쪽 보물상자: 열린 상자 → 닫힌 상자  (위치: 가로 93%, 세로 78% 근처)
+5. 물웅덩이 위 빨간 풍선: 빨간 풍선 → 파란 풍선  (위치: 가로 34%, 세로 85% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the red spotted cap of the mushroom house at the upper right becomes blue spotted; (2) the yellow duck swim ring on the right slide becomes pink; (3) the big yellow star flower on the plant at the left becomes red; (4) the open treasure chest full of gold on the right becomes closed; (5) the red balloon above the pool at the bottom becomes blue.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_06 - 찻잔 목욕탕
+
+원본 그림: public/assets/theme1_06_teacup_bath.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_06.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 고무 오리: 노란 오리 → 파란 오리  (위치: 가로 50%, 세로 37% 근처)
+2. 조개 접시 위 비누: 분홍 비누 → 하늘색 비누  (위치: 가로 39%, 세로 82% 근처)
+3. 바닥의 노란 스펀지: 노란 스펀지 → 초록 스펀지  (위치: 가로 62%, 세로 82% 근처)
+4. 오른쪽 아래 요정 옷: 노란 원피스 → 보라 원피스  (위치: 가로 78%, 세로 75% 근처)
+5. 거품 속 딸기 조각: 딸기 → 레몬 조각  (위치: 가로 51%, 세로 54% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the yellow rubber duck on the left in the bath becomes blue; (2) the pink soap bar on the shell dish at the bottom becomes light blue; (3) the yellow sponge on the floor below the cup becomes green; (4) the yellow dress of the fairy at the bottom right becomes purple; (5) the strawberry half floating in the foam at the front of the bath becomes a lemon slice.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_07 - 크리스탈 동굴 탐험
+
+원본 그림: public/assets/theme1_07_crystal_cave.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_07.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 커다란 분홍 수정: 분홍 수정 → 하늘색 수정  (위치: 가로 26%, 세로 31% 근처)
+2. 보라색 자수정 돌: 보라색 → 주황색  (위치: 가로 40%, 세로 41% 근처)
+3. 왼쪽 위 박쥐: 주황 박쥐 → 보라 박쥐  (위치: 가로 21%, 세로 14% 근처)
+4. 파란 머리 요정이 든 지도: 지도 → 빨간 책  (위치: 가로 44%, 세로 66% 근처)
+5. 왼쪽 요정의 등불: 노란 불빛 → 초록 불빛  (위치: 가로 25%, 세로 62% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the huge pink crystal cluster on the left becomes light blue; (2) the purple amethyst geode in the middle becomes orange inside; (3) the orange bat flying at the upper left becomes purple; (4) the paper map held by the blue-haired fairy on the bridge becomes a red book; (5) the lantern carried by the girl on the left glows green instead of yellow.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_08 - 해바라기 미로 정원
+
+원본 그림: public/assets/theme1_08_sunflower_maze.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_08.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 아래 물뿌리개: 금색 물뿌리개 → 파란 물뿌리개  (위치: 가로 28%, 세로 92% 근처)
+2. 잎 위의 무당벌레: 빨간 무당벌레 → 노란 무당벌레  (위치: 가로 17%, 세로 55% 근처)
+3. 나무에 걸린 등불: 켜진 등불 → 파란 불빛 등불  (위치: 가로 90%, 세로 38% 근처)
+4. 꽃밭 수레: 빨간 수레 → 초록 수레  (위치: 가로 30%, 세로 51% 근처)
+5. 오른쪽 분홍 나비: 분홍 나비 → 주황 나비  (위치: 가로 90%, 세로 53% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the golden watering can at the bottom left becomes blue; (2) the red ladybug on the big leaf at the left becomes yellow with black dots; (3) the lantern hanging on the tree at the right glows blue instead of warm yellow; (4) the red wheelbarrow full of soil on the left path becomes green; (5) the pink butterfly on the right becomes orange.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_09 - 민들레 비행
+
+원본 그림: public/assets/theme1_09_dandelion_flight.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_09.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 무지개 연: 무지개 연 → 빨간 연  (위치: 가로 76%, 세로 42% 근처)
+2. 위쪽 줄무늬 바람자루: 줄무늬 → 노란색  (위치: 가로 44%, 세로 8% 근처)
+3. 오른쪽 등대: 빨강·흰 줄무늬 → 파랑·흰 줄무늬  (위치: 가로 94%, 세로 32% 근처)
+4. 나뭇잎 비행기에 매달린 나침반: 나침반 → 동그란 시계  (위치: 가로 54%, 세로 28% 근처)
+5. 왼쪽 별 모양 과자: 별 → 하트  (위치: 가로 15%, 세로 35% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the rainbow colored kite on the right becomes plain red; (2) the striped windsock at the top center becomes solid yellow; (3) the red and white striped lighthouse on the right becomes blue and white striped; (4) the compass hanging under the leaf glider becomes a round clock; (5) the star-shaped cookie floating on the left becomes heart-shaped.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_10 - 초승달 낚시터
+
+원본 그림: public/assets/theme1_10_crescent_fishing.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_10.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 위 부엉이 모자: 파란 잠모자 → 빨간 잠모자  (위치: 가로 91%, 세로 24% 근처)
+2. 담요 위 머그컵: 보라 컵 → 빨간 컵  (위치: 가로 78%, 세로 37% 근처)
+3. 별이 담긴 양동이: 은색 양동이 → 빨간 양동이  (위치: 가로 58%, 세로 60% 근처)
+4. 왼쪽 낚싯줄 끝 별: 노란 별 → 분홍 별  (위치: 가로 10%, 세로 60% 근처)
+5. 아래쪽 하얀 물고기: 하얀 물고기 → 주황 금붕어  (위치: 가로 60%, 세로 90% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the blue nightcap of the owl sitting on the book at the top right becomes red; (2) the purple steaming mug on the blanket becomes red; (3) the silver bucket full of stars in the middle becomes red; (4) the glowing yellow star caught on the fishing line at the left becomes pink; (5) the white glowing fish swimming at the bottom becomes an orange goldfish.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_11 - 마법의 빵집
+
+원본 그림: public/assets/theme1_11_magic_bakery.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_11.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 큰 식빵 위 버터: 노란 버터 → 초콜릿 조각  (위치: 가로 66%, 세로 43% 근처)
+2. 오른쪽 위 구리 냄비: 구리색 냄비 → 파란 냄비  (위치: 가로 78%, 세로 24% 근처)
+3. 화덕 위 파랑새: 파랑새 → 노랑새  (위치: 가로 22%, 세로 16% 근처)
+4. 아래쪽 요리사 쥐: 회색 쥐 → 하얀 쥐  (위치: 가로 58%, 세로 78% 근처)
+5. 왼쪽 잼 병 뚜껑: 빨간 뚜껑 → 초록 뚜껑  (위치: 가로 22%, 세로 65% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the yellow butter pat on top of the giant loaf becomes a brown chocolate piece; (2) the copper pot on the shelf at the upper right becomes blue; (3) the little blue bird sitting on top of the oven becomes yellow; (4) the grey chef mouse holding a pretzel at the bottom becomes white; (5) the red checkered lid of the jam jar on the left counter becomes green.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_12 - 바닷속 진주 궁전
+
+원본 그림: public/assets/theme1_12_underwater_palace.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_12.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 바다거북: 초록 거북 → 주황 거북  (위치: 가로 89%, 세로 55% 근처)
+2. 왼쪽 위 흰동가리: 주황 물고기 → 보라 물고기  (위치: 가로 20%, 세로 26% 근처)
+3. 조개 침대 위 진주: 하얀 진주 → 분홍 진주  (위치: 가로 50%, 세로 52% 근처)
+4. 오른쪽 주황 해마: 주황 해마 → 초록 해마  (위치: 가로 90%, 세로 82% 근처)
+5. 왼쪽 탑 꼭대기 불가사리: 주황 불가사리 → 파란 불가사리  (위치: 가로 28%, 세로 16% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the green sea turtle swimming on the right becomes orange; (2) the orange clownfish at the upper left becomes purple; (3) the big glowing white pearl on the shell bed becomes pink; (4) the orange seahorse on the right by the stables becomes green; (5) the orange starfish on top of the left castle tower becomes blue.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_13 - 토마토 농장 수확
+
+원본 그림: public/assets/theme1_13_tomato_harvest.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_13.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 아래 애벌레: 초록 애벌레 → 분홍 애벌레  (위치: 가로 37%, 세로 70% 근처)
+2. 오른쪽 아래 손수레: 빨간 수레 → 파란 수레  (위치: 가로 78%, 세로 81% 근처)
+3. 아래쪽 물뿌리개: 은색 물뿌리개 → 노란 물뿌리개  (위치: 가로 62%, 세로 88% 근처)
+4. 바닥의 장갑: 하늘색 장갑 → 분홍 장갑  (위치: 가로 55%, 세로 92% 근처)
+5. 위쪽 주황 토마토: 주황 토마토 → 초록 토마토  (위치: 가로 32%, 세로 11% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the big green caterpillar at the lower left becomes pink; (2) the red wheelbarrow full of tomatoes at the lower right becomes blue; (3) the silver watering can at the bottom becomes yellow; (4) the light blue gardening gloves on the ground at the bottom become pink; (5) the big orange tomato hanging at the top becomes green and unripe.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_14 - 숲속 음악회
+
+원본 그림: public/assets/theme1_14_forest_concert.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_14.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 부엉이: 갈색 부엉이 → 하얀 부엉이  (위치: 가로 78%, 세로 68% 근처)
+2. 새가 앉은 파란 버섯: 파란 버섯 → 노란 버섯  (위치: 가로 59%, 세로 87% 근처)
+3. 오른쪽 보라 꽃: 보라 꽃 → 노란 꽃  (위치: 가로 95%, 세로 30% 근처)
+4. 고슴도치 조끼: 주황 조끼 → 파란 조끼  (위치: 가로 38%, 세로 78% 근처)
+5. 왼쪽 아래 열쇠: 금색 열쇠 → 빨간 열쇠  (위치: 가로 15%, 세로 78% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the brown owl sitting on the red mushroom on the right becomes a white snowy owl; (2) the blue spotted mushroom under the second robin becomes yellow spotted; (3) the tall purple foxglove flower at the upper right becomes yellow; (4) the orange plaid vest of the hedgehog becomes blue plaid; (5) the golden key lying on the ground at the lower left becomes red.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_15 - 우주 정거장
+
+원본 그림: public/assets/theme1_15_space_station.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_15.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 위쪽 무당벌레: 빨간 무당벌레 → 파란 무당벌레  (위치: 가로 57%, 세로 9% 근처)
+2. 위쪽 사탕 행성: 빨간 줄무늬 → 초록 줄무늬  (위치: 가로 32%, 세로 8% 근처)
+3. 오른쪽 위 로켓: 빨간 로켓 → 파란 로켓  (위치: 가로 86%, 세로 18% 근처)
+4. 왼쪽 아래 공구 상자: 하늘색 상자 → 분홍 상자  (위치: 가로 13%, 세로 81% 근처)
+5. 오른쪽 작은 비행접시: 은색 비행접시 → 노란 비행접시  (위치: 가로 83%, 세로 36% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the red ladybug floating at the top becomes blue; (2) the red and white peppermint candy planet at the top becomes green and white; (3) the red and white rocket at the upper right becomes blue and white; (4) the light blue glowing toolbox at the lower left becomes pink; (5) the small silver flying saucer on the right becomes yellow.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_16 - 단풍잎 서핑
+
+원본 그림: public/assets/theme1_16_maple_surfing.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_16.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 분홍 옷 서퍼의 물안경: 빨간 물안경 → 파란 물안경  (위치: 가로 50%, 세로 34% 근처)
+2. 오른쪽 나무에 걸린 등불: 노란 불빛 → 파란 불빛  (위치: 가로 87%, 세로 24% 근처)
+3. 오른쪽 위 부엉이: 갈색 부엉이 → 하얀 부엉이  (위치: 가로 94%, 세로 16% 근처)
+4. 왼쪽 아래 무당벌레: 빨간 무당벌레 → 노란 무당벌레  (위치: 가로 4%, 세로 93% 근처)
+5. 사과주 간판 컵: 주황 컵 → 분홍 컵  (위치: 가로 77%, 세로 66% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the red goggles of the surfer in the magenta wetsuit become blue; (2) the lantern hanging from the tree on the right glows blue instead of yellow; (3) the small brown owl on the branch at the upper right becomes white; (4) the red ladybug at the bottom left corner becomes yellow; (5) the orange SPICED CIDER mug sign on the right becomes pink.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_17 - 눈꽃 요새
+
+원본 그림: public/assets/theme1_17_snow_fortress.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_17.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 눈사람 모자: 갈색 양동이 모자 → 빨간 모자  (위치: 가로 4%, 세로 62% 근처)
+2. 아래쪽 코코아 컵: 분홍 컵 → 파란 컵  (위치: 가로 46%, 세로 92% 근처)
+3. 오른쪽 다람쥐 목도리: 파란 목도리 → 빨간 목도리  (위치: 가로 96%, 세로 70% 근처)
+4. 흰 토끼 목도리: 빨간 목도리 → 초록 목도리  (위치: 가로 75%, 세로 75% 근처)
+5. 오른쪽 큰 장식 구슬: 보라 구슬 → 금색 구슬  (위치: 가로 95%, 세로 57% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the brown bucket hat of the snowman at the far left becomes red; (2) the pink hot cocoa mug at the bottom becomes blue; (3) the blue scarf of the squirrel at the right edge becomes red; (4) the red scarf of the white bunny near the igloo becomes green; (5) the big purple christmas ornament ball on the right becomes gold.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_18 - 마법 물약 교실
+
+원본 그림: public/assets/theme1_18_potion_classroom.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_18.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 바닥의 초록 개구리: 초록 개구리 → 주황 개구리  (위치: 가로 54%, 세로 86% 근처)
+2. 오른쪽 위 부엉이: 동그란 안경 → 안경 없음  (위치: 가로 86%, 세로 25% 근처)
+3. 오른쪽 금색 솥: 금색 솥 → 은색 솥  (위치: 가로 75%, 세로 36% 근처)
+4. 오른쪽 위 구석 초승달: 초승달 → 별  (위치: 가로 97%, 세로 5% 근처)
+5. 아래쪽 파란 책: 파란 책 → 빨간 책  (위치: 가로 32%, 세로 94% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the green frog on the floor under the table becomes orange; (2) the owl on the upper right shelf no longer wears its round golden glasses; (3) the golden cauldron bubbling on the right becomes silver; (4) the small golden crescent moon in the top right corner becomes a golden star; (5) the blue stardust powder book lying at the bottom becomes red.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_19 - 버섯 하우스 마을
+
+원본 그림: public/assets/theme1_19_mushroom_village.jpg  (크기 1376x768)
+저장 위치: work/edited/theme1_19.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1376x768), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 보라 버섯집 문: 청록 문 → 빨간 문  (위치: 가로 61%, 세로 46% 근처)
+2. 가게 줄무늬 차양: 분홍 줄무늬 → 초록 줄무늬  (위치: 가로 66%, 세로 54% 근처)
+3. 왼쪽 위 무당벌레: 빨간 무당벌레 → 파란 무당벌레  (위치: 가로 5%, 세로 30% 근처)
+4. 수레를 끄는 달팽이: 노란 달팽이 → 분홍 달팽이  (위치: 가로 46%, 세로 74% 근처)
+5. 오른쪽 위 별 등불: 노란 별 → 분홍 별  (위치: 가로 84%, 세로 8% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1376x768), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the teal front door of the purple starry mushroom house becomes red; (2) the pink and blue striped awning of the little market stall becomes green and white striped; (3) the red ladybug on the clover at the upper left becomes blue; (4) the yellow snail pulling the little carriage becomes pink; (5) the glowing yellow star lantern hanging at the upper right becomes pink.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_20 - 장난감 기차 여행
+
+원본 그림: public/assets/theme1_20_toy_train.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_20.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 기관사의 등불: 초록 불빛 → 빨간 불빛  (위치: 가로 92%, 세로 51% 근처)
+2. 왼쪽 장난감 병정: 빨간 옷 → 파란 옷  (위치: 가로 24%, 세로 74% 근처)
+3. 다리 아치의 종: 금색 종 → 은색 종  (위치: 가로 50%, 세로 62% 근처)
+4. 왼쪽 앞 곰인형: 갈색 곰 → 하얀 곰  (위치: 가로 8%, 세로 85% 근처)
+5. 아래쪽 로봇: 은색 로봇 → 금색 로봇  (위치: 가로 71%, 세로 89% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the green glowing lantern held by the train conductor fairy glows red instead; (2) the left toy soldier in the red coat now wears a blue coat; (3) the golden bell hanging under the block bridge arch becomes silver; (4) the brown teddy bear in front at the lower left becomes white; (5) the silver toy robot standing at the bottom center becomes gold.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_21 - 팝콘 화산
+
+원본 그림: public/assets/theme1_21_popcorn_volcano.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_21.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 위 깃발: 빨간 깃발 → 파란 깃발  (위치: 가로 90%, 세로 15% 근처)
+2. SWEET TREATS 가게 지붕: 파란 지붕 → 분홍 지붕  (위치: 가로 85%, 세로 71% 근처)
+3. 왼쪽 물레방아: 갈색 물레방아 → 빨간 물레방아  (위치: 가로 32%, 세로 51% 근처)
+4. 왼쪽 아이스크림 위 체리: 빨간 체리 → 초록 체리  (위치: 가로 4%, 세로 43% 근처)
+5. 왼쪽 가게 지붕 위 하늘색 장식: 하늘색 → 분홍색  (위치: 가로 5%, 세로 66% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the red pennant flag on the pole at the upper right becomes blue; (2) the blue roof of the SWEET TREATS stand at the lower right becomes pink; (3) the brown water wheel on the left side of the volcano becomes red; (4) the red cherry on top of the ice cream mountain at the left becomes green; (5) the light blue decoration on top of the red shop at the left becomes pink.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_22 - 크리스마스 트리하우스
+
+원본 그림: public/assets/theme1_22_christmas_treehouse.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_22.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 진저브레드 쿠키: 진저브레드 → 작은 눈사람  (위치: 가로 96%, 세로 26% 근처)
+2. 오른쪽 끝 호두까기 병정: 빨간 옷 → 파란 옷  (위치: 가로 97%, 세로 50% 근처)
+3. 위쪽 등불: 노란 불빛 → 파란 불빛  (위치: 가로 74%, 세로 6% 근처)
+4. 아래쪽 장난감 기차: 빨간 기차 → 파란 기차  (위치: 가로 41%, 세로 87% 근처)
+5. 왼쪽 양말: 빨간 양말 → 초록 양말  (위치: 가로 10%, 세로 46% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the gingerbread man hanging at the upper right becomes a small snowman ornament; (2) the nutcracker soldier at the right edge wears a blue coat instead of red; (3) the lantern hanging at the top right of the star glows blue instead of yellow; (4) the red toy train engine on the track at the bottom becomes blue; (5) the red christmas stocking hanging at the left becomes green.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_23 - 거대 피자 놀이터
+
+원본 그림: public/assets/theme1_23_pizza_playground.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_23.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 가운데 타이어 그네: 검은 타이어 → 빨간 타이어  (위치: 가로 55%, 세로 22% 근처)
+2. 위쪽 빨간 별: 빨간 별 → 노란 별  (위치: 가로 24%, 세로 4% 근처)
+3. 파란 헬멧 요정: 파란 헬멧 → 노란 헬멧  (위치: 가로 66%, 세로 48% 근처)
+4. 오른쪽 소풍 식탁보: 빨간 체크 → 파란 체크  (위치: 가로 85%, 세로 81% 근처)
+5. 왼쪽 아래 토마토: 빨간 토마토 → 노란 토마토  (위치: 가로 4%, 세로 83% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the black tire swing hanging in the middle becomes red; (2) the small red star shape floating at the top becomes yellow; (3) the blue helmet of the fairy skating on the right side of the pizza becomes yellow; (4) the red checkered tablecloth on the picnic table at the lower right becomes blue checkered; (5) the big red tomato at the lower left edge becomes yellow.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_24 - 은빛 얼음 호수
+
+원본 그림: public/assets/theme1_24_silver_ice_lake.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_24.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 과자집 문의 화환: 초록 화환 → 빨간 화환  (위치: 가로 19%, 세로 38% 근처)
+2. 오른쪽 눈사람 모자: 검은 모자 → 빨간 모자  (위치: 가로 93%, 세로 55% 근처)
+3. 왼쪽 아래 노란 등불: 노란 등불 → 초록 등불  (위치: 가로 15%, 세로 90% 근처)
+4. 왼쪽 빨간 버섯: 빨간 버섯 → 파란 버섯  (위치: 가로 37%, 세로 37% 근처)
+5. 아래쪽 파랑새: 파랑새 → 빨간 새  (위치: 가로 77%, 세로 85% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the green wreath on the door of the gingerbread house becomes red; (2) the black top hat of the snowman on the right becomes red; (3) the yellow paper lantern on the string at the lower left becomes green; (4) the red white-spotted mushroom near the left fire pit becomes blue; (5) the little blue bird perched on the rope at the bottom becomes a red cardinal.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_25 - 우산 속 피난처
+
+원본 그림: public/assets/theme1_25_umbrella_shelter.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_25.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 옷걸이의 노란 비옷: 노란 비옷 → 분홍 비옷  (위치: 가로 26%, 세로 55% 근처)
+2. 빨간 장화: 빨간 장화 → 초록 장화  (위치: 가로 24%, 세로 66% 근처)
+3. 가운데 개구리: 초록 개구리 → 파란 개구리  (위치: 가로 54%, 세로 62% 근처)
+4. 난로 위 주전자: 구리 주전자 → 파란 주전자  (위치: 가로 64%, 세로 51% 근처)
+5. 오른쪽 아래 달팽이: 달팽이 → 없어짐  (위치: 가로 78%, 세로 89% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the two yellow raincoats hanging on the clothes rack become pink; (2) the red rain boots under the clothes rack become green; (3) the green frog sitting next to the fairies becomes blue; (4) the copper kettle on top of the wood stove becomes blue; (5) the small snail on the ground at the lower right is removed, leaving only the grass and ground.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_26 - 실타래 공방
+
+원본 그림: public/assets/theme1_26_yarn_workshop.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_26.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 바늘꽂이: 빨간 바늘꽂이 → 초록 바늘꽂이  (위치: 가로 71%, 세로 82% 근처)
+2. 탁자 위 찻잔: 하얀 찻잔 → 분홍 찻잔  (위치: 가로 28%, 세로 67% 근처)
+3. 바닥의 빨간 실뭉치: 빨간 실뭉치 → 파란 실뭉치  (위치: 가로 63%, 세로 71% 근처)
+4. 탁자 위 금색 모래성 장식: 분홍 지붕 → 파란 지붕  (위치: 가로 22%, 세로 59% 근처)
+5. 창가 찻잔: 하얀 찻잔 → 노란 찻잔  (위치: 가로 70%, 세로 18% 근처)
+6. 왼쪽 하얀 드레스: 하얀 드레스 → 분홍 드레스  (위치: 가로 11%, 세로 52% 근처)
+7. 바닥의 은색 골무: 은색 골무 → 금색 골무  (위치: 가로 39%, 세로 84% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the red pincushion on the table at the lower right becomes green; (2) the white teacup on the table at the left becomes pink; (3) the small red ball of yarn on the floor becomes blue; (4) the pink roofs on the little golden castle ornament on the left table become blue; (5) the tiny white teacup on the window sill becomes yellow; (6) the small white dress on the dress form at the left becomes pink; (7) the small silver thimble on the floor at the bottom becomes gold.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_27 - 반딧불이 랜턴 축제
+
+원본 그림: public/assets/theme1_27_firefly_festival.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_27.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 하늘의 초승달: 초승달 → 보름달  (위치: 가로 50%, 세로 6% 근처)
+2. 왼쪽 하늘색 별 등불: 하늘색 별 → 분홍 별  (위치: 가로 21%, 세로 19% 근처)
+3. 오른쪽 아래 잠자는 여우: 주황 여우 → 하얀 여우  (위치: 가로 73%, 세로 83% 근처)
+4. 바닥의 찻잔: 하얀 찻잔 → 노란 찻잔  (위치: 가로 67%, 세로 94% 근처)
+5. 오른쪽 빨간 책: 빨간 책 → 파란 책  (위치: 가로 90%, 세로 55% 근처)
+6. 오른쪽 깃발 줄: 알록달록 깃발 → 노란 깃발  (위치: 가로 85%, 세로 24% 근처)
+7. 왼쪽 바람개비: 빨강·초록 바람개비 → 보라 바람개비  (위치: 가로 4%, 세로 71% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the yellow crescent moon in the night sky becomes a round full moon; (2) the light blue star lantern hanging at the upper left becomes pink; (3) the sleeping orange fox in the burrow at the lower right becomes white; (4) the tiny white teacup on the ground at the bottom becomes yellow; (5) the small red book on the mossy tree at the right becomes blue; (6) the colorful bunting flags near the MAGIC CROWNS stand all become yellow; (7) the red and green pinwheel at the far left becomes purple.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_28 - 거미줄 하프
+
+원본 그림: public/assets/theme1_28_spiderweb_harp.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_28.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 거미의 나비넥타이: 노란 나비넥타이 → 빨간 나비넥타이  (위치: 가로 27%, 세로 20% 근처)
+2. 위쪽 등불: 노란 불빛 → 초록 불빛  (위치: 가로 72%, 세로 10% 근처)
+3. 오른쪽 바이올린 상자: 빨간 상자 → 파란 상자  (위치: 가로 76%, 세로 72% 근처)
+4. 바닥의 도토리: 갈색 도토리 → 노란 도토리  (위치: 가로 48%, 세로 81% 근처)
+5. 오른쪽 메트로놈: 갈색 → 빨간색  (위치: 가로 81%, 세로 61% 근처)
+6. 아래쪽 딸기: 빨간 딸기 → 하얀 딸기  (위치: 가로 48%, 세로 93% 근처)
+7. 오른쪽 보라 나비: 보라 나비 → 노란 나비  (위치: 가로 98%, 세로 29% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the yellow bow tie of the purple spider becomes red; (2) the small lantern hanging in the tree at the top glows green instead of yellow; (3) the red velvet violin case lying open on the grass at the right becomes blue; (4) the brown acorn on the ground near the metronome becomes yellow; (5) the wooden metronome on the right becomes red; (6) the red strawberry at the bottom center becomes white; (7) the small purple butterfly at the right edge becomes yellow.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_29 - 책장 속 도서관
+
+원본 그림: public/assets/theme1_29_bookshelf_library.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_29.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 책상 위 초록 스탠드: 초록 갓 → 빨간 갓  (위치: 가로 74%, 세로 82% 근처)
+2. 오른쪽 의자: 자주색 의자 → 파란 의자  (위치: 가로 88%, 세로 62% 근처)
+3. 위쪽 등불: 노란 불빛 → 파란 불빛  (위치: 가로 41%, 세로 12% 근처)
+4. 왼쪽 위 날개 달린 책: 초록 책 → 빨간 책  (위치: 가로 9%, 세로 4% 근처)
+5. 찻잔: 하얀 찻잔 → 분홍 찻잔  (위치: 가로 22%, 세로 66% 근처)
+6. 오른쪽 위 초록 수정: 초록 수정 → 보라 수정  (위치: 가로 97%, 세로 6% 근처)
+7. 왼쪽 아래 책벌레 넥타이: 초록 넥타이 → 빨간 넥타이  (위치: 가로 11%, 세로 86% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the green shade of the desk lamp on the lower right desk becomes red; (2) the magenta armchair in the reading nook on the right becomes blue; (3) the small lantern on the top shelf railing glows blue instead of yellow; (4) the small green flying book with white wings at the top left becomes red; (5) the white teacup held by the fairy in the armchair on the left becomes pink; (6) the small green crystal on top of the books at the upper right becomes purple; (7) the green tie of the bookworm character at the lower left becomes red.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_30 - 오르골 무도회
+
+원본 그림: public/assets/theme1_30_musicbox_ball.jpg  (크기 1376x768)
+저장 위치: work/edited/theme1_30.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1376x768), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 위 메뚜기 연주자: 초록 메뚜기 → 파란 메뚜기  (위치: 가로 14%, 세로 18% 근처)
+2. 가운데 태엽 손잡이: 금색 태엽 → 은색 태엽  (위치: 가로 49%, 세로 28% 근처)
+3. 왼쪽 위 분홍 장미: 분홍 장미 → 노란 장미  (위치: 가로 4%, 세로 22% 근처)
+4. 가운데 오른쪽 커플 공주 드레스: 분홍 드레스 → 노란 드레스  (위치: 가로 68%, 세로 30% 근처)
+5. 오른쪽 위 가면: 보라 가면 → 초록 가면  (위치: 가로 93%, 세로 19% 근처)
+6. 오른쪽 작은 발레리나 인형: 분홍 치마 → 하늘색 치마  (위치: 가로 82%, 세로 40% 근처)
+7. 왼쪽 아래 요정의 가면: 분홍 가면 → 금색 가면  (위치: 가로 22%, 세로 86% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1376x768), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the green grasshopper violinist in the band at the upper left becomes blue; (2) the big golden wind-up key in the center of the music box becomes silver; (3) the pink rose next to the pitcher at the upper left becomes yellow; (4) the pink dress of the dancing princess on the upper right of the mirror floor becomes yellow; (5) the purple masquerade mask on the girl at the upper right becomes green; (6) the small ballerina figurine on the right pedestal wears a light blue tutu instead of pink; (7) the pink mask on a stick held by the fairy at the lower left becomes gold.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_31 - 비눗방울 이동
+
+원본 그림: public/assets/theme1_31_bubble_travel.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_31.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 거품 속 보라 소파: 보라 소파 → 초록 소파  (위치: 가로 16%, 세로 25% 근처)
+2. 거품 속 쿠션: 노란 쿠션 → 분홍 쿠션  (위치: 가로 24%, 세로 32% 근처)
+3. 초록 옷 요정의 머리: 갈색 머리 → 노란 머리  (위치: 가로 63%, 세로 16% 근처)
+4. 오른쪽 위 망원경: 금색 망원경 → 빨간 망원경  (위치: 가로 81%, 세로 18% 근처)
+5. 오른쪽 아래 노란 꽃: 노란 꽃 → 분홍 꽃  (위치: 가로 95%, 세로 88% 근처)
+6. 왼쪽 나무의 노란 별: 노란 별 → 파란 별  (위치: 가로 10%, 세로 59% 근처)
+7. 오른쪽 나무 옆 작은 얼굴: 분홍 얼굴 → 초록 얼굴  (위치: 가로 92%, 세로 78% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the purple armchair inside the big bubble room at the upper left becomes green; (2) the yellow cushion on the floor inside the bubble room becomes pink; (3) the brown hair of the waving fairy in the green dress inside the top bubble becomes blonde; (4) the golden telescope held by the fairy in the upper right bubble becomes red; (5) the big yellow flower at the lower right becomes pink; (6) the small yellow star hanging on the tree at the left becomes blue; (7) the small pink round creature peeking near the tree at the right becomes green.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_32 - 과일 빙수 산맥
+
+원본 그림: public/assets/theme1_32_bingsu_mountain.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_32.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 위 빨간 곰젤리: 빨간 곰젤리 → 초록 곰젤리  (위치: 가로 20%, 세로 25% 근처)
+2. 오른쪽 위 노란 텐트: 노란 텐트 → 파란 텐트  (위치: 가로 94%, 세로 27% 근처)
+3. 가운데 초록 곰젤리: 초록 곰젤리 → 빨간 곰젤리  (위치: 가로 53%, 세로 40% 근처)
+4. 오른쪽 위 딸기: 빨간 딸기 → 노란 레몬  (위치: 가로 96%, 세로 8% 근처)
+5. 오른쪽 노란 별 사탕: 노란 별 → 분홍 별  (위치: 가로 96%, 세로 52% 근처)
+6. 키위 옆 빨간 곰젤리: 빨간 곰젤리 → 파란 곰젤리  (위치: 가로 42%, 세로 56% 근처)
+7. 왼쪽 갈색 장화: 갈색 장화 → 빨간 장화  (위치: 가로 13%, 세로 37% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the big red gummy bear at the upper left becomes green; (2) the small yellow tent at the upper right becomes blue; (3) the small green gummy bear on the ice in the middle becomes red; (4) the red strawberry on top of the chocolate mountain at the upper right becomes a yellow lemon; (5) the yellow star candy on the right becomes pink; (6) the red gummy bear sitting near the kiwi slices becomes blue; (7) the pair of brown boots on the grass at the left becomes red.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_33 - 물감 팔레트 공장
+
+원본 그림: public/assets/theme1_33_paint_palette.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_33.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 위 열기구: 무지개 열기구 → 빨간 열기구  (위치: 가로 14%, 세로 10% 근처)
+2. 하늘의 노란 나비: 노란 나비 → 파란 나비  (위치: 가로 28%, 세로 24% 근처)
+3. 보라 베레모 요정: 보라 베레모 → 빨간 베레모  (위치: 가로 73%, 세로 61% 근처)
+4. 오른쪽 고양이: 주황 고양이 → 회색 고양이  (위치: 가로 96%, 세로 52% 근처)
+5. 위쪽 작은 그림: 꽃 그림 → 하트 그림  (위치: 가로 73%, 세로 12% 근처)
+6. 오른쪽 위 노란 별: 노란 별 → 초록 별  (위치: 가로 80%, 세로 4% 근처)
+7. 오른쪽 아래 하얀 고양이: 하얀 고양이 → 검은 고양이  (위치: 가로 96%, 세로 80% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the rainbow striped hot air balloon at the upper left becomes plain red; (2) the small yellow butterfly flying near the window at the left becomes blue; (3) the purple beret of the fairy standing near the paint machine on the right becomes red; (4) the orange cat sitting on the right shelf becomes grey; (5) the small flower painting on the easel at the top center shows a red heart instead; (6) the small yellow star at the top right becomes green; (7) the small white cat at the lower right edge becomes black.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_34 - 조약돌 징검다리
+
+원본 그림: public/assets/theme1_34_pebble_stepping_stones.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_34.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 위쪽 배의 빨간 깃발: 빨간 깃발 → 파란 깃발  (위치: 가로 36%, 세로 21% 근처)
+2. 빨간 징검돌: 빨간 돌 → 보라 돌  (위치: 가로 37%, 세로 45% 근처)
+3. 주황 징검돌: 주황 돌 → 초록 돌  (위치: 가로 53%, 세로 55% 근처)
+4. 아래쪽 무지개 물고기: 무지개 물고기 → 금색 물고기  (위치: 가로 36%, 세로 86% 근처)
+5. 오른쪽 개구리 왕관: 금색 왕관 → 분홍 왕관  (위치: 가로 73%, 세로 64% 근처)
+6. 왼쪽 빨간 버섯: 빨간 버섯 → 노란 버섯  (위치: 가로 3%, 세로 27% 근처)
+7. 왼쪽 위 열쇠: 금색 열쇠 → 은색 열쇠  (위치: 가로 4%, 세로 10% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the small red flag on the mast of the sailboat at the top center becomes blue; (2) the red glowing stepping stone in the middle of the pond becomes purple; (3) the orange glowing stepping stone becomes green; (4) the rainbow scaled fish swimming at the bottom left becomes plain golden; (5) the golden crown on the big frog at the right becomes pink; (6) the red spotted mushroom at the far left becomes yellow; (7) the small golden key hanging at the top left becomes silver.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_35 - 모래성 궁전
+
+원본 그림: public/assets/theme1_35_sandcastle_palace.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_35.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 바다 위 돛단배: 빨간 돛대 → 하얀 돛대  (위치: 가로 14%, 세로 18% 근처)
+2. 아래쪽 파라솔: 무지개 파라솔 → 빨간 파라솔  (위치: 가로 66%, 세로 76% 근처)
+3. 아래쪽 빨간 불가사리: 빨간 불가사리 → 파란 불가사리  (위치: 가로 78%, 세로 85% 근처)
+4. 오른쪽 아래 튜브: 무지개 튜브 → 빨간 튜브  (위치: 가로 87%, 세로 92% 근처)
+5. 왼쪽 해마: 분홍 해마 → 노란 해마  (위치: 가로 20%, 세로 52% 근처)
+6. 오른쪽 초록 거북: 초록 거북 → 파란 거북  (위치: 가로 86%, 세로 52% 근처)
+7. 아래쪽 비치볼: 알록달록 비치볼 → 하얀 공  (위치: 가로 61%, 세로 91% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the small sailboat with a red hull on the sea at the upper left gets a blue hull; (2) the rainbow beach umbrella at the bottom center becomes plain red; (3) the red starfish on the sand at the lower right becomes blue; (4) the rainbow swim ring floating in the water at the lower right becomes plain red; (5) the pink seahorse in the water at the left becomes yellow; (6) the small green turtle near the right side of the castle becomes blue; (7) the colorful beach ball at the bottom center becomes plain white.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_36 - 아이스크림 협곡
+
+원본 그림: public/assets/theme1_36_icecream_canyon.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_36.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 위 체리: 빨간 체리 → 노란 체리  (위치: 가로 85%, 세로 26% 근처)
+2. 북극곰: 하얀 북극곰 → 갈색 곰  (위치: 가로 60%, 세로 38% 근처)
+3. 왼쪽 젤리 사탕: 알록달록 젤리 → 모두 파란 젤리  (위치: 가로 6%, 세로 36% 근처)
+4. 아래쪽 장난감 기차: 빨간 기차 → 파란 기차  (위치: 가로 66%, 세로 89% 근처)
+5. 오른쪽 아래 수정: 하늘색 수정 → 분홍 수정  (위치: 가로 97%, 세로 89% 근처)
+6. 아래쪽 작은 북극곰: 하얀 곰 → 분홍 곰  (위치: 가로 32%, 세로 88% 근처)
+7. 오른쪽 초록 젤리: 초록 젤리 → 빨간 젤리  (위치: 가로 95%, 세로 76% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the big red cherry at the upper right becomes yellow; (2) the white polar bear standing on the ice at the upper middle becomes a brown bear; (3) the three colorful gumdrops on the scaffold at the left all become blue; (4) the red toy steam engine on the tracks at the bottom becomes blue; (5) the light blue crystal cluster at the lower right corner becomes pink; (6) the small white polar bear at the bottom becomes pink; (7) the small green gumdrop at the right becomes red.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_37 - 별가루 청소부
+
+원본 그림: public/assets/theme1_37_stardust_sweeper.jpg  (크기 1024x1024)
+저장 위치: work/edited/theme1_37.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1024x1024), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 위 토성: 보라 토성 → 주황 토성  (위치: 가로 6%, 세로 6% 근처)
+2. 하늘의 작은 행성: 분홍 행성 → 초록 행성  (위치: 가로 41%, 세로 25% 근처)
+3. 오른쪽 보석 자루 위 보라 보석: 보라 보석 → 초록 보석  (위치: 가로 97%, 세로 44% 근처)
+4. 왼쪽 하얀 고양이: 하얀 고양이 → 노란 고양이  (위치: 가로 4%, 세로 71% 근처)
+5. 가운데 보라 깃발: 보라 깃발 → 빨간 깃발  (위치: 가로 49%, 세로 27% 근처)
+6. 아래쪽 토성: 보라 토성 → 초록 토성  (위치: 가로 64%, 세로 95% 근처)
+7. 다리 밑 톱니바퀴: 금색 톱니 → 은색 톱니  (위치: 가로 61%, 세로 54% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1024x1024), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the small purple ringed planet at the top left becomes orange; (2) the tiny pink planet floating in the sky near the center becomes green; (3) the purple crystals sticking out of the GEMS sack on the right become green; (4) the small white cat sitting at the left edge becomes yellow; (5) the purple star banner hanging under the middle lamp post becomes red; (6) the purple ringed planet at the bottom becomes green; (7) the golden gear under the bridge in the middle becomes silver.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_38 - 시계탑 내부
+
+원본 그림: public/assets/theme1_38_clocktower_interior.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_38.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 위 새: 파랑새 → 빨간 새  (위치: 가로 11%, 세로 14% 근처)
+2. 오른쪽 위 새: 파랑새 → 노랑새  (위치: 가로 88%, 세로 16% 근처)
+3. 오른쪽 초록 유리관: 초록 빛 → 분홍 빛  (위치: 가로 78%, 세로 47% 근처)
+4. 요정의 기름통: 금색 기름통 → 빨간 기름통  (위치: 가로 36%, 세로 65% 근처)
+5. 벽의 작은 스위치: 갈색 → 빨간색  (위치: 가로 72%, 세로 20% 근처)
+6. 위쪽 회중시계: 금색 시계 → 은색 시계  (위치: 가로 54%, 세로 8% 근처)
+7. 오른쪽 위 회색 관: 회색 관 → 빨간 관  (위치: 가로 97%, 세로 3% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the small blue bird in the cuckoo clock window at the upper left becomes red; (2) the blue bird perched on the right door frame becomes yellow; (3) the glowing green glass tube on the right becomes pink; (4) the golden oil can held by the fairy walking on the wire becomes red; (5) the small switch plate on the wall at the upper right becomes red; (6) the golden pocket watch hanging at the top center becomes silver; (7) the grey pipe at the top right corner becomes red.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_39 - 풍선껌 열기구
+
+원본 그림: public/assets/theme1_39_bubblegum_hotairballoon.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_39.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 하늘의 작은 빨간 별: 분홍 별 → 노란 별  (위치: 가로 67%, 세로 11% 근처)
+2. 하늘을 나는 하얀 다람쥐: 하얀 날다람쥐 → 갈색 날다람쥐  (위치: 가로 74%, 세로 8% 근처)
+3. 왼쪽 섬의 빨간 사탕: 빨간 막대사탕 → 파란 막대사탕  (위치: 가로 6%, 세로 40% 근처)
+4. 오른쪽 날아가는 무당벌레: 빨간 무당벌레 → 초록 무당벌레  (위치: 가로 94%, 세로 42% 근처)
+5. 아래쪽 작은 초록 풍선: 초록 열기구 → 빨간 열기구  (위치: 가로 66%, 세로 82% 근처)
+6. 아래쪽 막대사탕: 분홍 사탕 → 초록 사탕  (위치: 가로 61%, 세로 95% 근처)
+7. 바구니 옆 빨간 망원경: 파란 망원경 → 빨간 망원경  (위치: 가로 81%, 세로 72% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the small pink star floating at the upper middle becomes yellow; (2) the white flying squirrel carrying a pilot at the top becomes brown; (3) the small red lollipop on top of the floating cake island at the left becomes blue; (4) the red flying ladybug at the right becomes green; (5) the tiny green hot air balloon at the bottom becomes red; (6) the pink lollipop at the bottom center becomes green; (7) the blue spyglass hanging on the right basket becomes red.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_40 - 마법의 거울 방
+
+원본 그림: public/assets/theme1_40_magic_mirror_room.jpg  (크기 1376x768)
+저장 위치: work/edited/theme1_40.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1376x768), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 바닷속 거울의 인어: 초록 꼬리 → 분홍 꼬리  (위치: 가로 61%, 세로 25% 근처)
+2. 바닷속 거울의 노란 물고기: 노란 물고기 → 빨간 물고기  (위치: 가로 57%, 세로 28% 근처)
+3. 노란 요정의 가면 깃털: 분홍 깃털 → 파란 깃털  (위치: 가로 67%, 세로 56% 근처)
+4. 오른쪽 손거울: 금색 거울 → 은색 거울  (위치: 가로 87%, 세로 68% 근처)
+5. 파란 요정의 왕관: 파란 왕관 → 금색 왕관  (위치: 가로 28%, 세로 60% 근처)
+6. 오른쪽 거울 속 보라 집 지붕: 보라 지붕 → 빨간 지붕  (위치: 가로 84%, 세로 46% 근처)
+7. 탁자 위 동그란 보석함: 은색 뚜껑 → 분홍 뚜껑  (위치: 가로 58%, 세로 50% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1376x768), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the little mermaid inside the underwater mirror has a pink tail instead of green; (2) the yellow fish inside the underwater mirror becomes red; (3) the pink feather on the mask of the yellow-haired fairy becomes blue; (4) the small round golden hand mirror on the right of the table becomes silver; (5) the blue tiara of the blue-haired fairy becomes gold; (6) the purple roof of the small house at the lower left inside the autumn forest mirror on the right becomes red; (7) the silver lid of the round jewel box on the table becomes pink.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_41 - 꽃잎 침대
+
+원본 그림: public/assets/theme1_41_flower_petal_bed.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_41.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 버섯 위 무당벌레: 빨간 무당벌레 → 노란 무당벌레  (위치: 가로 40%, 세로 32% 근처)
+2. 왼쪽 아래 무당벌레: 빨간 무당벌레 → 파란 무당벌레  (위치: 가로 8%, 세로 74% 근처)
+3. 위쪽 작은 집: 파란 지붕 → 빨간 지붕  (위치: 가로 53%, 세로 13% 근처)
+4. 위쪽 다람쥐: 갈색 다람쥐 → 하얀 다람쥐  (위치: 가로 64%, 세로 4% 근처)
+5. 오른쪽 시계: 은색 시계 → 금색 시계  (위치: 가로 87%, 세로 42% 근처)
+6. 오른쪽 찻잔: 주황 차 → 초록 차  (위치: 가로 73%, 세로 64% 근처)
+7. 위쪽 파란 꽃: 하늘색 꽃 → 노란 꽃  (위치: 가로 36%, 세로 2% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the red ladybug sitting on the mushroom table at the upper left becomes yellow; (2) the red ladybug on the small stump at the lower left becomes blue; (3) the blue roof of the tiny house at the top center becomes red; (4) the small brown squirrel at the top becomes white; (5) the silver alarm clock on the right becomes gold; (6) the orange tea in the cup on the red mushroom table on the right becomes green tea; (7) the light blue bell flower at the very top becomes yellow.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_42 - 종이배 경주
+
+원본 그림: public/assets/theme1_42_paper_boat_race.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_42.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 배 돛의 단풍잎: 빨간 단풍잎 → 노란 별  (위치: 가로 41%, 세로 52% 근처)
+2. 위쪽 빨간 버섯: 빨간 버섯 → 보라 버섯  (위치: 가로 48%, 세로 14% 근처)
+3. 오른쪽 보라 단추: 보라 단추 → 빨간 단추  (위치: 가로 95%, 세로 63% 근처)
+4. 뗏목 위 아이의 보라 옷: 보라 옷 → 초록 옷  (위치: 가로 24%, 세로 59% 근처)
+5. 가운데 체크 깃발: 체크 깃발 → 빨간 깃발  (위치: 가로 62%, 세로 63% 근처)
+6. 왼쪽 빨간 꽃: 빨간 꽃 → 노란 꽃  (위치: 가로 5%, 세로 29% 근처)
+7. 왼쪽 위 노란 단추: 노란 단추 → 파란 단추  (위치: 가로 39%, 세로 21% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the red maple leaf printed on the pink sail of the blue boat becomes a yellow star; (2) the big red spotted mushroom at the top becomes purple spotted; (3) the purple button on the right bank becomes red; (4) the purple shirt of the child sitting on the pinecone raft at the left becomes green; (5) the black and white checkered flag on the water strider in the middle becomes plain red; (6) the red flower at the far left becomes yellow; (7) the yellow button lying on the grass at the upper left becomes blue.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_43 - 젤리빈 광산
+
+원본 그림: public/assets/theme1_43_jellybean_mine.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_43.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 등불: 노란 불빛 → 파란 불빛  (위치: 가로 40%, 세로 22% 근처)
+2. 초록 손수레: 초록 수레 → 빨간 수레  (위치: 가로 53%, 세로 56% 근처)
+3. 아래쪽 두더지: 갈색 두더지 → 회색 두더지  (위치: 가로 48%, 세로 86% 근처)
+4. 오른쪽 위 등불: 노란 불빛 → 분홍 불빛  (위치: 가로 93%, 세로 18% 근처)
+5. 왼쪽 위 보라 수정: 보라 수정 → 초록 수정  (위치: 가로 5%, 세로 6% 근처)
+6. 오른쪽 위 자루: 갈색 자루 → 빨간 자루  (위치: 가로 82%, 세로 16% 근처)
+7. 갱도 안 노란 헬멧 요정: 노란 헬멧 → 빨간 헬멧  (위치: 가로 59%, 세로 46% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the glowing yellow lantern hanging at the upper left of the mine glows blue; (2) the green wheelbarrow full of jellybeans in the middle becomes red; (3) the small brown mole next to the wheelbarrow at the bottom becomes grey; (4) the glowing lantern hanging at the upper right glows pink instead of yellow; (5) the purple crystal at the top left corner becomes green; (6) the small brown sack hanging at the upper right becomes red; (7) the yellow helmet of the little fairy inside the dark tunnel becomes red.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_44 - 호박 마차 대기소
+
+원본 그림: public/assets/theme1_44_pumpkin_carriage_depot.jpg  (크기 1376x768)
+저장 위치: work/edited/theme1_44.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1376x768), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 하늘의 초승달: 초승달 → 보름달  (위치: 가로 76%, 세로 5% 근처)
+2. 가운데 파란 모자: 파란 모자 → 빨간 모자  (위치: 가로 48%, 세로 48% 근처)
+3. 왼쪽 쥐의 초록 모자: 초록 모자 → 보라 모자  (위치: 가로 28%, 세로 56% 근처)
+4. 게시판 위 시계: 금색 시계 → 은색 시계  (위치: 가로 62%, 세로 52% 근처)
+5. 오른쪽 쥐의 파란 옷: 파란 옷 → 빨간 옷  (위치: 가로 75%, 세로 44% 근처)
+6. 왼쪽 위 보라 나비: 보라 나비 → 노란 나비  (위치: 가로 4%, 세로 4% 근처)
+7. 오른쪽 아래 보라 꽃: 보라 꽃 → 분홍 꽃  (위치: 가로 97%, 세로 82% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1376x768), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the crescent moon in the evening sky at the top becomes a round full moon; (2) the blue top hat on the white pony in the middle becomes red; (3) the green top hat of the mouse at the left becomes purple; (4) the small golden clock on top of the departure board becomes silver; (5) the blue coat of the small mouse standing by the DEPARTURES arch becomes red; (6) the small purple butterfly at the top left corner becomes yellow; (7) the purple flowers at the lower right edge become pink.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_45 - 솜털 구름 공장
+
+원본 그림: public/assets/theme1_45_fluffy_cloud_factory.jpg  (크기 1376x768)
+저장 위치: work/edited/theme1_45.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1376x768), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 하늘의 분홍 하트 구름: 분홍 하트 → 노란 하트  (위치: 가로 36%, 세로 9% 근처)
+2. 하늘의 노란 별: 노란 별 → 분홍 별  (위치: 가로 47%, 세로 10% 근처)
+3. 하늘을 나는 토끼: 하얀 토끼 → 갈색 토끼  (위치: 가로 54%, 세로 14% 근처)
+4. 하늘의 하얀 새: 하얀 새 → 파랑새  (위치: 가로 63%, 세로 6% 근처)
+5. 왼쪽 위 찻잔: 하얀 찻잔 → 노란 찻잔  (위치: 가로 6%, 세로 23% 근처)
+6. 왼쪽 위 작은 새: 파란 새 → 빨간 새  (위치: 가로 22%, 세로 9% 근처)
+7. 오른쪽 위 수정: 하늘색 수정 → 보라 수정  (위치: 가로 97%, 세로 4% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1376x768), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the pink heart-shaped cloud in the sky becomes yellow; (2) the big yellow star in the sky becomes pink; (3) the white bunny floating in the sky becomes brown; (4) the white dove flying at the top becomes a blue bird; (5) the white teacup on the upper left shelf becomes yellow; (6) the tiny blue bird perched at the upper left becomes red; (7) the light blue crystal at the top right corner becomes purple.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_46 - 나비 택시
+
+원본 그림: public/assets/theme1_46_butterfly_taxi.jpg  (크기 1024x1024)
+저장 위치: work/edited/theme1_46.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1024x1024), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 위쪽 분홍 나비: 분홍 나비 → 노란 나비  (위치: 가로 64%, 세로 17% 근처)
+2. 나무집 망원경: 금색 망원경 → 은색 망원경  (위치: 가로 78%, 세로 21% 근처)
+3. 오른쪽 벽시계: 금색 시계 → 은색 시계  (위치: 가로 93%, 세로 68% 근처)
+4. 분홍 옷 요정의 가방: 파란 가방 → 빨간 가방  (위치: 가로 72%, 세로 84% 근처)
+5. 왼쪽 등불: 노란 불빛 → 파란 불빛  (위치: 가로 5%, 세로 61% 근처)
+6. 오른쪽 화분: 주황 화분 → 파란 화분  (위치: 가로 96%, 세로 52% 근처)
+7. 오른쪽 아래 빨간 상자: 빨간 상자 → 초록 상자  (위치: 가로 92%, 세로 80% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1024x1024), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the pink and black butterfly at the top center becomes yellow and black; (2) the golden telescope in the acorn treehouse becomes silver; (3) the round golden clock on the post at the right becomes silver; (4) the blue suitcase carried by the fairy in pink at the bottom becomes red; (5) the small lantern at the left edge glows blue instead of yellow; (6) the orange terracotta flower pot at the right becomes blue; (7) the small red case at the lower right near the fairy in purple becomes green.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_47 - 수정 구슬 속 겨울
+
+원본 그림: public/assets/theme1_47_snowglobe_winter.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_47.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 집 굴뚝: 빨간 벽돌 굴뚝 → 파란 굴뚝  (위치: 가로 33%, 세로 18% 근처)
+2. 선물 상자: 빨강·초록 선물 → 파란 선물  (위치: 가로 61%, 세로 51% 근처)
+3. 눈사람의 목도리: 파란 목도리 → 빨간 목도리  (위치: 가로 35%, 세로 41% 근처)
+4. 썰매를 끄는 하얀 동물: 하얀 동물 → 갈색 동물  (위치: 가로 52%, 세로 63% 근처)
+5. 보석함 위 초록 보석: 초록 보석 → 빨간 보석  (위치: 가로 29%, 세로 81% 근처)
+6. 오른쪽 선물 상자: 분홍 상자 → 초록 상자  (위치: 가로 96%, 세로 68% 근처)
+7. 아래쪽 별 쿠키: 별 쿠키 → 하트 쿠키  (위치: 가로 73%, 세로 94% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the red brick chimney on the left gingerbread house becomes blue; (2) the small red and green gift boxes in the snow become blue; (3) the blue scarf of the snowman in the middle left becomes red; (4) the white animal pulling the sleigh at the front becomes brown; (5) the green gem on the front of the music box base becomes red; (6) the pink gift box with a silver bow on the right becomes green; (7) the star-shaped gingerbread cookie at the bottom becomes heart-shaped.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_48 - 딸기잼 폭포
+
+원본 그림: public/assets/theme1_48_strawberry_jam_waterfall.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_48.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 꿀벌: 노란 꿀벌 → 파란 꿀벌  (위치: 가로 94%, 세로 22% 근처)
+2. 오른쪽 위 버섯집: 분홍 지붕 → 파란 지붕  (위치: 가로 88%, 세로 10% 근처)
+3. 위쪽 등불: 노란 등불 → 초록 등불  (위치: 가로 71%, 세로 12% 근처)
+4. 딸기 바구니: 빨간 딸기 → 블루베리  (위치: 가로 56%, 세로 14% 근처)
+5. 금색 주전자: 금색 → 은색  (위치: 가로 26%, 세로 67% 근처)
+6. 강물 위 초록 잎: 초록 잎 → 빨간 딸기  (위치: 가로 57%, 세로 74% 근처)
+7. 아래쪽 지도: 종이 지도 → 빨간 책  (위치: 가로 19%, 세로 91% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the yellow and black bee flying at the right of the sign becomes blue and black; (2) the pink roof of the mushroom house in the distance at the upper right becomes blue; (3) the hanging lantern at the top center glows green instead of yellow; (4) the basket of red strawberries on the machine at the top becomes a basket of blueberries; (5) the golden kettle next to the fairy at the left becomes silver; (6) the green mint leaf floating on the jam river becomes a strawberry; (7) the paper map lying at the bottom left becomes a red book.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_49 - 동화책 속 탈출
+
+원본 그림: public/assets/theme1_49_fairytale_book_escape.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_49.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 성 옆 초록 용: 초록 용 → 보라 용  (위치: 가로 30%, 세로 42% 근처)
+2. 오른쪽 분홍 용: 분홍 용 → 초록 용  (위치: 가로 74%, 세로 51% 근처)
+3. 책 위 집 지붕: 빨간 지붕 → 파란 지붕  (위치: 가로 60%, 세로 60% 근처)
+4. 왼쪽 위 보라 머리 인형: 보라 머리 → 분홍 머리  (위치: 가로 10%, 세로 24% 근처)
+5. 오른쪽 위 분홍 머리 인형: 분홍 머리 → 노란 머리  (위치: 가로 89%, 세로 18% 근처)
+6. 편지 위 빨간 밀랍: 빨간 밀랍 → 초록 밀랍  (위치: 가로 22%, 세로 34% 근처)
+7. 오른쪽 잉크병: 남색 잉크병 → 빨간 잉크병  (위치: 가로 87%, 세로 69% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the small green dragon next to the castle on the open book becomes purple; (2) the pink dragon on the right page of the book becomes green; (3) the red tiled roof of the little house on the book page becomes blue; (4) the purple-haired doll on the top left shelf has pink hair; (5) the pink-haired doll on the top right shelf has blonde hair; (6) the red wax seal on the stack of letters at the upper left becomes green; (7) the dark blue ink bottle at the right becomes red.
+
+==========
+
+[틀린그림 짝 만들기 요청] theme1_50 - 야광 버섯 정원
+
+원본 그림: public/assets/theme1_50_bioluminescent_mushroom_garden.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_50.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 하늘의 초승달: 초승달 → 보름달  (위치: 가로 35%, 세로 6% 근처)
+2. 왼쪽 달팽이: 초록 달팽이 → 분홍 달팽이  (위치: 가로 36%, 세로 46% 근처)
+3. 하늘색 토끼: 하늘색 토끼 → 분홍 토끼  (위치: 가로 33%, 세로 70% 근처)
+4. 왼쪽 아래 가게: 보라 지붕 → 초록 지붕  (위치: 가로 13%, 세로 69% 근처)
+5. 오른쪽 보라 딱정벌레: 보라 딱정벌레 → 초록 딱정벌레  (위치: 가로 84%, 세로 53% 근처)
+6. 오른쪽 아래 노란 꽃: 노란 꽃 → 분홍 꽃  (위치: 가로 96%, 세로 91% 근처)
+7. 왼쪽 위 반딧불이: 노란 반딧불이 → 파란 반딧불이  (위치: 가로 4%, 세로 13% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the crescent moon in the night sky at the top becomes a round full moon; (2) the glowing green snail on the branch in the middle left becomes pink; (3) the light blue bunny near the tree door becomes pink; (4) the purple roof of the little shop at the lower left becomes green; (5) the purple beetle on the right side becomes green; (6) the glowing yellow flower at the lower right becomes pink; (7) the small yellow firefly at the top left glows blue.

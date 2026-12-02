@@ -1,0 +1,18 @@
+{
+  "id": "theme1_10",
+  "theme": "teenieping",
+  "title": "초승달 낚시터",
+  "stage": 2,
+  "source": "assets/theme1_10_crescent_fishing.jpg",
+  "edited": "work/edited/theme1_10.png",
+  "imageA": "assets/pairs/theme1_10_a.jpg",
+  "imageB": "assets/pairs/theme1_10_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 86.5, "y": 16, "w": 9.5, "h": 15.5 }, "target": "오른쪽 위 부엉이", "change": "베이지 부엉이 → 회색 부엉이", "en": "the cream colored owl sitting on the book at the top right becomes grey", "recolor": { "from": "cream", "to": "grey" } },
+    { "box": { "x": 74.5, "y": 32.5, "w": 6, "h": 8.5 }, "target": "담요 위 머그컵", "change": "분홍 컵 → 파란 컵", "en": "the pink steaming mug on the blanket becomes blue", "recolor": { "from": "pink", "to": "blue" } },
+    { "box": { "x": 53.5, "y": 53.5, "w": 8, "h": 12 }, "target": "별이 담긴 양동이", "change": "은색 양동이 → 빨간 양동이", "en": "the silver bucket full of stars in the middle becomes red", "recolor": { "from": "silver", "to": "red" } },
+    { "box": { "x": 7.5, "y": 56.5, "w": 5.5, "h": 7.5 }, "target": "왼쪽 낚싯줄 끝 별", "change": "노란 별 → 분홍 별", "en": "the glowing yellow star caught on the fishing line at the left becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 55.5, "y": 84.5, "w": 10, "h": 10 }, "target": "아래쪽 하얀 물고기", "change": "하얀 물고기 → 주황 금붕어", "en": "the white glowing fish swimming at the bottom becomes an orange goldfish", "recolor": { "from": "white", "to": "orange" } }
+  ]
+}

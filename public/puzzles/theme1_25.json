@@ -1,0 +1,18 @@
+{
+  "id": "theme1_25",
+  "theme": "teenieping",
+  "title": "우산 속 피난처",
+  "stage": 5,
+  "source": "assets/theme1_25_umbrella_shelter.jpg",
+  "edited": "work/edited/theme1_25.png",
+  "imageA": "assets/pairs/theme1_25_a.jpg",
+  "imageB": "assets/pairs/theme1_25_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 21, "y": 48.5, "w": 10.5, "h": 13 }, "target": "옷걸이의 노란 비옷", "change": "노란 비옷 → 분홍 비옷", "en": "the two yellow raincoats hanging on the clothes rack become pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 21.5, "y": 62, "w": 6, "h": 7.5 }, "target": "빨간 장화", "change": "빨간 장화 → 초록 장화", "en": "the red rain boots under the clothes rack become green", "recolor": { "from": "red", "to": "green" } },
+    { "box": { "x": 50.5, "y": 55.5, "w": 8, "h": 13 }, "target": "가운데 개구리", "change": "초록 개구리 → 파란 개구리", "en": "the green frog sitting next to the fairies becomes blue", "recolor": { "from": "green", "to": "blue" } },
+    { "box": { "x": 60.5, "y": 47, "w": 7, "h": 7.5 }, "target": "난로 위 주전자", "change": "구리 주전자 → 파란 주전자", "en": "the copper kettle on top of the wood stove becomes blue", "recolor": { "from": "orange", "to": "blue" } },
+    { "box": { "x": 76, "y": 86.5, "w": 4, "h": 5 }, "target": "오른쪽 아래 달팽이", "change": "갈색 달팽이 → 파란 달팽이", "en": "the small brown snail at the lower right becomes blue", "recolor": { "from": "brown", "to": "blue" } }
+  ]
+}

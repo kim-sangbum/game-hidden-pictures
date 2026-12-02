@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_29 - 책장 속 도서관
+
+원본 그림: public/assets/theme1_29_bookshelf_library.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_29.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 책상 위 초록 스탠드: 초록 갓 → 빨간 갓  (위치: 가로 74%, 세로 82% 근처)
+2. 오른쪽 의자: 자주색 의자 → 파란 의자  (위치: 가로 88%, 세로 62% 근처)
+3. 위쪽 등불: 노란 불빛 → 파란 불빛  (위치: 가로 41%, 세로 12% 근처)
+4. 왼쪽 위 날개 달린 책: 초록 책 → 빨간 책  (위치: 가로 9%, 세로 4% 근처)
+5. 찻잔: 하얀 찻잔 → 분홍 찻잔  (위치: 가로 22%, 세로 66% 근처)
+6. 오른쪽 위 초록 수정: 초록 수정 → 보라 수정  (위치: 가로 97%, 세로 6% 근처)
+7. 왼쪽 아래 책벌레 넥타이: 초록 넥타이 → 빨간 넥타이  (위치: 가로 11%, 세로 86% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the green shade of the desk lamp on the lower right desk becomes red; (2) the magenta armchair in the reading nook on the right becomes blue; (3) the small lantern on the top shelf railing glows blue instead of yellow; (4) the small green flying book with white wings at the top left becomes red; (5) the white teacup held by the fairy in the armchair on the left becomes pink; (6) the small green crystal on top of the books at the upper right becomes purple; (7) the green tie of the bookworm character at the lower left becomes red.

@@ -1,0 +1,21 @@
+[틀린그림 짝 만들기 요청] theme1_11 - 마법의 빵집
+
+원본 그림: public/assets/theme1_11_magic_bakery.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_11.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 큰 식빵 위 버터: 노란 버터 → 초콜릿 조각  (위치: 가로 66%, 세로 43% 근처)
+2. 오른쪽 위 구리 냄비: 구리색 냄비 → 파란 냄비  (위치: 가로 78%, 세로 24% 근처)
+3. 화덕 위 파랑새: 파랑새 → 노랑새  (위치: 가로 22%, 세로 16% 근처)
+4. 아래쪽 요리사 쥐: 회색 쥐 → 하얀 쥐  (위치: 가로 58%, 세로 78% 근처)
+5. 왼쪽 잼 병 뚜껑: 빨간 뚜껑 → 초록 뚜껑  (위치: 가로 22%, 세로 65% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the yellow butter pat on top of the giant loaf becomes a brown chocolate piece; (2) the copper pot on the shelf at the upper right becomes blue; (3) the little blue bird sitting on top of the oven becomes yellow; (4) the grey chef mouse holding a pretzel at the bottom becomes white; (5) the red checkered lid of the jam jar on the left counter becomes green.

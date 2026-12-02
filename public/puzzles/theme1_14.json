@@ -1,0 +1,18 @@
+{
+  "id": "theme1_14",
+  "theme": "teenieping",
+  "title": "숲속 음악회",
+  "stage": 3,
+  "source": "assets/theme1_14_forest_concert.jpg",
+  "edited": "work/edited/theme1_14.png",
+  "imageA": "assets/pairs/theme1_14_a.jpg",
+  "imageB": "assets/pairs/theme1_14_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 72.5, "y": 60, "w": 10, "h": 17 }, "target": "오른쪽 부엉이", "change": "갈색 눈·무늬 → 파란 눈·무늬", "en": "the brown eyes and markings of the owl on the right become blue", "recolor": { "from": "brown", "to": "blue" } },
+    { "box": { "x": 55, "y": 83.5, "w": 7.5, "h": 7.5 }, "target": "새가 앉은 파란 버섯", "change": "파란 버섯 → 노란 버섯", "en": "the blue spotted mushroom under the second robin becomes yellow spotted", "recolor": { "from": "blue", "to": "yellow" } },
+    { "box": { "x": 91.5, "y": 20, "w": 7, "h": 19 }, "target": "오른쪽 보라 꽃", "change": "분홍 꽃 → 노란 꽃", "en": "the tall pink foxglove flower at the upper right becomes yellow", "recolor": { "from": "pink", "to": "yellow" } },
+    { "box": { "x": 34.5, "y": 72.5, "w": 6, "h": 10 }, "target": "고슴도치 조끼", "change": "주황 조끼 → 파란 조끼", "en": "the orange plaid vest of the hedgehog becomes blue plaid", "recolor": { "from": "orange", "to": "blue" } },
+    { "box": { "x": 11.5, "y": 75, "w": 7.5, "h": 6.5 }, "target": "왼쪽 아래 열쇠", "change": "금색 열쇠 → 빨간 열쇠", "en": "the golden key lying on the ground at the lower left becomes red", "recolor": { "from": "gold", "to": "red" } }
+  ]
+}

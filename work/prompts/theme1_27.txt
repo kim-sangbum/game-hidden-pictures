@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_27 - 반딧불이 랜턴 축제
+
+원본 그림: public/assets/theme1_27_firefly_festival.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_27.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 하늘의 초승달: 초승달 → 보름달  (위치: 가로 50%, 세로 6% 근처)
+2. 왼쪽 하늘색 별 등불: 하늘색 별 → 분홍 별  (위치: 가로 21%, 세로 19% 근처)
+3. 오른쪽 아래 잠자는 여우: 주황 여우 → 하얀 여우  (위치: 가로 73%, 세로 83% 근처)
+4. 바닥의 찻잔: 하얀 찻잔 → 노란 찻잔  (위치: 가로 67%, 세로 94% 근처)
+5. 오른쪽 빨간 책: 빨간 책 → 파란 책  (위치: 가로 90%, 세로 55% 근처)
+6. 오른쪽 깃발 줄: 알록달록 깃발 → 노란 깃발  (위치: 가로 85%, 세로 24% 근처)
+7. 왼쪽 바람개비: 빨강·초록 바람개비 → 보라 바람개비  (위치: 가로 4%, 세로 71% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the yellow crescent moon in the night sky becomes a round full moon; (2) the light blue star lantern hanging at the upper left becomes pink; (3) the sleeping orange fox in the burrow at the lower right becomes white; (4) the tiny white teacup on the ground at the bottom becomes yellow; (5) the small red book on the mossy tree at the right becomes blue; (6) the colorful bunting flags near the MAGIC CROWNS stand all become yellow; (7) the red and green pinwheel at the far left becomes purple.

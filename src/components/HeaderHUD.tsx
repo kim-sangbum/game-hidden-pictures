@@ -20,6 +20,11 @@ interface HeaderHUDProps {
   activeUser: UserAccount | null;
   onSwitchUser: () => void;
   onOpenStageSelect: () => void;
+  // 힌트 버튼 ("N개 남음" 옆)
+  hintsLeft: number;
+  hintsMax: number;
+  hintDisabled: boolean;
+  onHint: () => void;
 }
 
 export const HeaderHUD: React.FC<HeaderHUDProps> = ({
@@ -40,6 +45,10 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
   activeUser,
   onSwitchUser,
   onOpenStageSelect,
+  hintsLeft,
+  hintsMax,
+  hintDisabled,
+  onHint,
 }) => {
   const minutes = Math.floor(timeLeft / 60);
   const seconds = timeLeft % 60;
@@ -48,15 +57,15 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
   const isTimeUrgent = timeLeft <= 20;
 
   return (
-    <header className="w-full max-w-5xl mx-auto flex flex-col gap-2 mb-3 px-2">
+    <header className="w-full max-w-5xl mx-auto flex flex-col gap-1.5 md:gap-2 mb-1.5 md:mb-2 short:mb-1 short:gap-1 px-1 md:px-2 shrink-0">
       {/* Top Main Navigation / User Profile Row */}
-      <div className="flex flex-wrap items-center justify-between gap-2 bg-white/90 backdrop-blur-md p-2.5 md:p-3 rounded-2xl shadow-md border-2 border-amber-200">
+      <div className="flex flex-wrap items-center justify-between gap-1.5 md:gap-2 bg-white/90 backdrop-blur-md p-1.5 md:p-2.5 short:p-1 rounded-2xl shadow-md border-2 border-amber-200">
         {/* User Info & Switch User */}
         <div className="flex items-center gap-2">
           {activeUser ? (
             <div className="flex items-center gap-2 bg-amber-50 px-3 py-1 rounded-xl border border-amber-300">
-              <span className="text-2xl">{activeUser.avatar}</span>
-              <div>
+              <span className="text-xl md:text-2xl">{activeUser.avatar}</span>
+              <div className="hidden sm:block short:hidden">
                 <span className="font-black text-gray-800 text-xs md:text-sm block leading-tight">
                   {activeUser.nickname}
                 </span>
@@ -92,7 +101,7 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
                   : 'text-gray-600 hover:text-gray-900'
               }`}
             >
-              💖 티니핑
+              💖<span className="hidden sm:inline short:hidden"> 티니핑</span>
             </button>
             <button
               onClick={() => onChangeTheme('heroes')}
@@ -102,7 +111,7 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
                   : 'text-gray-600 hover:text-gray-900'
               }`}
             >
-              🇰🇷 100인 위인
+              🇰🇷<span className="hidden sm:inline short:hidden"> 100인 위인</span>
             </button>
             <button
               onClick={() => onChangeTheme('cute_animals')}
@@ -112,7 +121,7 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
                   : 'text-gray-600 hover:text-gray-900'
               }`}
             >
-              🧁 동물·디저트
+              🧁<span className="hidden sm:inline short:hidden"> 동물·디저트</span>
             </button>
           </div>
         </div>
@@ -129,7 +138,7 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
             className="flex items-center gap-1 bg-gradient-to-r from-pink-400 to-rose-400 hover:from-pink-500 text-white font-bold px-3 py-1.5 rounded-xl shadow-md transition-all active:scale-95 text-xs md:text-sm"
           >
             <ShoppingBag className="w-4 h-4" />
-            <span>마트 🛒</span>
+            <span className="hidden sm:inline short:hidden">마트 🛒</span>
           </button>
 
           <button
@@ -143,7 +152,7 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
       </div>
 
       {/* Second Row: Stage, Stamps, Hearts, Timer */}
-      <div className="flex flex-wrap items-center justify-between gap-2 bg-white/90 backdrop-blur-md p-2.5 md:p-3 rounded-2xl shadow-sm border border-amber-200">
+      <div className="flex flex-wrap items-center justify-between gap-1.5 md:gap-2 bg-white/90 backdrop-blur-md p-1.5 md:p-2.5 short:p-1 rounded-2xl shadow-sm border border-amber-200">
         {/* Stage & Stamps */}
         <div className="flex items-center gap-2">
           <button
@@ -157,8 +166,8 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
             </span>
           </button>
 
-          <div className="flex items-center gap-1 bg-amber-50 px-2 py-1 rounded-xl border border-amber-200">
-            <span className="text-[11px] text-amber-800 font-bold mr-0.5">도장:</span>
+          <div className="flex items-center gap-1 bg-amber-50 px-2 py-1 rounded-xl border border-amber-200 short:hidden">
+            <span className="text-[11px] text-amber-800 font-bold mr-0.5 hidden sm:inline">도장:</span>
             {[...Array(5)].map((_, i) => (
               <span
                 key={i}
@@ -178,7 +187,7 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
           {[...Array(maxHearts)].map((_, i) => (
             <Heart
               key={i}
-              className={`w-5 h-5 md:w-6 md:h-6 transition-all duration-300 ${
+              className={`w-4 h-4 md:w-6 md:h-6 transition-all duration-300 ${
                 i < hearts
                   ? 'fill-rose-500 text-rose-600 scale-100 drop-shadow'
                   : 'fill-gray-200 text-gray-300 scale-90'
@@ -188,7 +197,7 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
         </div>
 
         {/* Timer Bar */}
-        <div className="flex items-center gap-2 min-w-[150px]">
+        <div className="flex items-center gap-2 min-w-[120px] md:min-w-[150px] flex-1 sm:flex-none">
           <Clock className={`w-4 h-4 md:w-5 md:h-5 ${isTimeUrgent ? 'text-rose-500 animate-spin' : 'text-amber-600'}`} />
           <div className="flex-1 bg-gray-200 h-2.5 md:h-3 rounded-full overflow-hidden border border-gray-300 min-w-[70px]">
             <div
@@ -203,10 +212,19 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
           </span>
         </div>
 
-        {/* Differences count badge */}
-        <div className="flex items-center gap-1 bg-rose-500 text-white px-2.5 py-0.5 rounded-full text-xs md:text-sm font-black shadow-sm animate-pulse-fast">
-          <Sparkles className="w-3.5 h-3.5 text-yellow-300" />
-          <span>{differencesLeft}개 남음</span>
+        {/* Differences count badge + 힌트 버튼 */}
+        <div className="flex items-center gap-1.5">
+          <div className="flex items-center gap-1 bg-rose-500 text-white px-2.5 py-0.5 rounded-full text-xs md:text-sm font-black shadow-sm animate-pulse-fast">
+            <Sparkles className="w-3.5 h-3.5 text-yellow-300" />
+            <span>{differencesLeft}개 남음</span>
+          </div>
+          <button
+            onClick={onHint}
+            disabled={hintDisabled}
+            className="px-2.5 py-0.5 rounded-full font-black text-xs md:text-sm shadow-sm border-2 transition active:scale-95 bg-sky-400 border-sky-500 text-white hover:bg-sky-500 disabled:bg-gray-200 disabled:border-gray-300 disabled:text-gray-400 disabled:shadow-none whitespace-nowrap"
+          >
+            💡 힌트 {hintsLeft}/{hintsMax}
+          </button>
         </div>
       </div>
     </header>

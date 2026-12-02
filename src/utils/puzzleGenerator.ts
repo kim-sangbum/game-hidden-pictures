@@ -1,5 +1,64 @@
 import { CharacterItem, Difference, DiffType, GameTheme, PlacedSticker, PuzzleData } from '../types';
 import { getCharactersByTheme } from './characterCatalog';
+import pairPuzzles from '../data/pairPuzzles.json';
+import { getStageConcept } from './stagesData';
+
+// 합성으로 만든 짝 그림 퍼즐 (npm run export-pairs 로 public/puzzles 에서 만든다)
+interface PairPuzzleDef {
+  id: string;
+  theme: string;
+  overallRound: number;
+  title: string;
+  imageA: string;
+  imageB: string;
+  width: number;
+  height: number;
+  differences: Array<{ x: number; y: number; w: number; h: number; description: string }>;
+}
+
+const PAIR_PUZZLES = pairPuzzles as PairPuzzleDef[];
+
+function findPairPuzzle(theme: GameTheme, stage: number, round: number): PairPuzzleDef | undefined {
+  const overallRound = (stage - 1) * 5 + round;
+  return PAIR_PUZZLES.find(p => p.theme === theme && p.overallRound === overallRound);
+}
+
+function buildPairPuzzle(def: PairPuzzleDef, theme: GameTheme, stage: number, round: number): PuzzleData {
+  // 제목·부제는 목차 화면과 같은 stagesData 에서 가져온다
+  const concept = theme === 'teenieping' || theme === 'heroes' ? getStageConcept(theme, stage, round) : null;
+  return {
+    theme,
+    themeName: concept?.title ?? def.title,
+    subtitle: concept?.description,
+    bgGradient: THEME_VISUALS[theme].bgGradient,
+    illustrationMode: true,
+    originalImage: def.imageA,
+    diffImage: def.imageB,
+    aspectRatio: def.width / def.height,
+    stickers: [],
+    differences: def.differences.map((d, idx) => {
+      const cx = d.x + d.w / 2;
+      const cy = d.y + d.h / 2;
+      const radius = Math.max(d.w, d.h) / 2;
+      return {
+        id: `${def.id}_diff_${idx}`,
+        stickerUniqueId: `${def.id}_item_${idx}`,
+        diffType: 'color',
+        found: false,
+        description: d.description,
+        leftX: cx,
+        leftY: cy,
+        leftSize: 65,
+        leftRadius: radius,
+        rightX: cx,
+        rightY: cy,
+        rightSize: 65,
+        rightRadius: radius,
+        box: { x: d.x, y: d.y, w: d.w, h: d.h },
+      };
+    }),
+  };
+}
 
 interface ThemeVisuals {
   name: string;
@@ -202,6 +261,10 @@ const AI_ILLUSTRATION_PUZZLES: Record<string, IllustrationPuzzleDef> = {
 
 // Generates a collision-free puzzle with exact difference count guarantee
 export function generatePuzzle(stage: number, round: number, theme: GameTheme = 'teenieping'): PuzzleData {
+  // 이 라운드의 짝 그림이 있으면 그것을 먼저 쓴다
+  const pair = findPairPuzzle(theme, stage, round);
+  if (pair) return buildPairPuzzle(pair, theme, stage, round);
+
   // Check if an AI Storybook Illustration is available for this theme & round
   const specificKey = `${theme}_${stage}_${round}`;
   const defaultKey = `${theme}_1_1`;

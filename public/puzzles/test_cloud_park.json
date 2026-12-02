@@ -1,0 +1,17 @@
+{
+  "id": "test_cloud_park",
+  "theme": "teenieping",
+  "title": "(시험) 구름 위 놀이공원 - 기존 짝 그림",
+  "source": "assets/cloud_park_original.jpg",
+  "edited": "public/assets/cloud_park_diff.jpg",
+  "imageA": "assets/pairs/test_cloud_park_a.jpg",
+  "imageB": "assets/pairs/test_cloud_park_b.jpg",
+  "status": "composed",
+  "changes": [
+    { "box": { "x": 20, "y": 29, "w": 10, "h": 15 }, "target": "관람차 맨 아래 탑승칸", "change": "노란색 → 하늘색 별무늬", "en": "the yellow ferris wheel cabin becomes light blue with a star" },
+    { "box": { "x": 29, "y": 50, "w": 24, "h": 27 }, "target": "공주 요정", "change": "노란 리본 → 보라 리본, 윙크", "en": "the princess fairy's yellow ribbon becomes purple and she winks" },
+    { "box": { "x": 62.3, "y": 4.4, "w": 16, "h": 16.3 }, "target": "회전목마 꼭대기 장식", "change": "황금 깃발 → 무지개 롤리팝", "en": "the golden flag on top becomes a rainbow lollipop" },
+    { "box": { "x": 48.3, "y": 36.5, "w": 8.7, "h": 11.8 }, "target": "가게 옆 풍선", "change": "분홍 하트 → 노란 별 풍선", "en": "the pink heart balloon becomes a yellow star balloon" },
+    { "box": { "x": 5.7, "y": 74, "w": 13.3, "h": 19.9 }, "target": "바닥의 디저트", "change": "보라 컵케이크 → 핑크 마카롱", "en": "the purple cupcake becomes a pink macaron" }
+  ]
+}

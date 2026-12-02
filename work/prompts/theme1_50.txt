@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_50 - 야광 버섯 정원
+
+원본 그림: public/assets/theme1_50_bioluminescent_mushroom_garden.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_50.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 하늘의 초승달: 초승달 → 보름달  (위치: 가로 35%, 세로 6% 근처)
+2. 왼쪽 달팽이: 초록 달팽이 → 분홍 달팽이  (위치: 가로 36%, 세로 46% 근처)
+3. 하늘색 토끼: 하늘색 토끼 → 분홍 토끼  (위치: 가로 33%, 세로 70% 근처)
+4. 왼쪽 아래 가게: 보라 지붕 → 초록 지붕  (위치: 가로 13%, 세로 69% 근처)
+5. 오른쪽 보라 딱정벌레: 보라 딱정벌레 → 초록 딱정벌레  (위치: 가로 84%, 세로 53% 근처)
+6. 오른쪽 아래 노란 꽃: 노란 꽃 → 분홍 꽃  (위치: 가로 96%, 세로 91% 근처)
+7. 왼쪽 위 반딧불이: 노란 반딧불이 → 파란 반딧불이  (위치: 가로 4%, 세로 13% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the crescent moon in the night sky at the top becomes a round full moon; (2) the glowing green snail on the branch in the middle left becomes pink; (3) the light blue bunny near the tree door becomes pink; (4) the purple roof of the little shop at the lower left becomes green; (5) the purple beetle on the right side becomes green; (6) the glowing yellow flower at the lower right becomes pink; (7) the small yellow firefly at the top left glows blue.

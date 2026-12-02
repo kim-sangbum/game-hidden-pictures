@@ -1,0 +1,20 @@
+{
+  "id": "theme1_44",
+  "theme": "teenieping",
+  "title": "호박 마차 대기소",
+  "stage": 9,
+  "source": "assets/theme1_44_pumpkin_carriage_depot.jpg",
+  "edited": "work/edited/theme1_44.png",
+  "imageA": "assets/pairs/theme1_44_a.jpg",
+  "imageB": "assets/pairs/theme1_44_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 74, "y": 2, "w": 4.5, "h": 5.5 }, "target": "하늘의 초승달", "change": "노란 초승달 → 하늘색 초승달", "en": "the yellow crescent moon in the evening sky becomes light blue", "recolor": { "from": "yellow", "to": "lightblue" } },
+    { "box": { "x": 46.5, "y": 44.5, "w": 4, "h": 6.5 }, "target": "가운데 파란 모자", "change": "파란 모자 → 빨간 모자", "en": "the blue top hat on the white pony in the middle becomes red", "recolor": { "from": "blue", "to": "red" } },
+    { "box": { "x": 24.5, "y": 52, "w": 6, "h": 7.5 }, "target": "왼쪽 쥐의 초록 모자", "change": "초록 모자 → 보라 모자", "en": "the green top hat of the mouse at the left becomes purple", "recolor": { "from": "green", "to": "purple" } },
+    { "box": { "x": 60, "y": 49, "w": 4.5, "h": 5.5 }, "target": "게시판 위 시계", "change": "금색 시계 → 은색 시계", "en": "the small golden clock on top of the departure board becomes silver", "recolor": { "from": "gold", "to": "silver" } },
+    { "box": { "x": 72.5, "y": 40, "w": 4.5, "h": 8 }, "target": "오른쪽 쥐의 파란 옷", "change": "파란 옷 → 빨간 옷", "en": "the blue coat of the small mouse standing by the DEPARTURES arch becomes red", "recolor": { "from": "blue", "to": "red" } },
+    { "box": { "x": 1, "y": 1, "w": 5, "h": 5.5 }, "target": "왼쪽 위 보라 나비", "change": "보라 나비 → 노란 나비", "en": "the small purple butterfly at the top left corner becomes yellow", "recolor": { "from": "purple", "to": "yellow" } },
+    { "box": { "x": 94.5, "y": 79, "w": 4.5, "h": 7 }, "target": "오른쪽 아래 잼 병", "change": "빨간 잼 → 보라 잼", "en": "the red jam in the small jar at the lower right becomes purple", "recolor": { "from": "red", "to": "purple" } }
+  ]
+}

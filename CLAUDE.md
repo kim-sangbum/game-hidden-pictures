@@ -43,7 +43,15 @@ React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이�
   - `characterCatalog.ts`, `stickers.tsx` — 스티커 퍼즐용 캐릭터 목록·SVG
   - `auth.ts` — localStorage 기반 계정(닉네임 + 4자리 PIN)
   - `sound.ts` — 효과음
-- `public/assets/` — 그림 파일(jpg). `*_original.jpg` / `*_diff.jpg`가 한 쌍의 퍼즐
+- `public/assets/` — 그림 파일(jpg). `*_original.jpg` / `*_diff.jpg`가 한 쌍의 퍼즐(예전 방식)
+- `public/puzzles/` — 틀린 그림 짝 작업 파일(`<ID>.json`)과 검사 결과(`<ID>.check.json`), 목록(`index.json`)
+- `public/assets/pairs/` — 합성으로 만든 짝 그림(`<ID>_a.jpg`, `<ID>_b.jpg`)
+- `tools/make-pair.ps1` — 짝 그림 합성·검사 도구 (`npm run pair -- <ID> <모드>`)
+- `tools/recolor.ps1` — 색 바꾸기로 고친 그림 만들기 (`npm run recolor -- <ID>`). 테마1 짝 그림은 이 방식으로 만든다
+- 이미지 생성 사용량이 부족해서 제미나이는 테마2 원본 그림만 만든다. 안티그래비티에 줄 일은 `.handoff/to-antigravity.md`에 적는다
+- `tools/review.html` — 짝 그림 확인 화면 (개발 서버에서 `/tools/review.html`)
+- `work/edited/` — 제미나이가 만든 고친 그림, `work/prompts/` — 제미나이 요청문
+- 짝 그림 작업 순서는 `docs/PAIR_WORKFLOW.md`를 따른다
 
 ## 게임 규칙 (App.tsx 상수)
 - 테마: `teenieping`, `heroes`(한국 위인), `cute_animals`
@@ -64,14 +72,16 @@ React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이�
   (`hr_1` → `sejong_library_original.jpg`, `hr_3` → `stage2_original.jpg`).
 
 ## 퍼즐 데이터의 현재 상태
-- 정답 좌표까지 있는 일러스트 퍼즐은 `puzzleGenerator.ts`의 **4개뿐**이다
-  (`teenieping_1_1`, `teenieping_1_2`, `heroes_1_1`, `heroes_1_2`).
-  다른 라운드는 이 4개를 홀수/짝수 라운드로 번갈아 재사용한다.
-- 50장 그림은 아직 원본만 있다. 틀린 그림(diff)과 정답 좌표가 없어서 목차 화면에만 나오고 실제 게임에는 연결되지 않았다.
+- **테마1 50라운드는 짝 그림이 게임에 연결되어 있다** (2026-12-02).
+  - 데이터: `src/data/pairPuzzles.json`. `npm run export-pairs`가 `public/puzzles/`에서 만든다. 짝 그림을 고치면 다시 실행한다.
+  - 단계 s, 라운드 r → `theme1_{(s-1)*5+r}`. 정답은 상자(`Difference.box`)로 판정한다. 그림판은 그림 비율(`PuzzleData.aspectRatio`)에 맞춘다.
+- 테마2는 아직 짝 그림이 없다. 예전 일러스트 퍼즐 2개(`heroes_1_1`, `heroes_1_2`)를 홀수/짝수 라운드로 번갈아 쓴다.
 - `cute_animals` 테마는 일러스트 없이 스티커 무작위 퍼즐을 쓴다.
 - 정답 좌표는 그림 크기에 대한 **퍼센트(0~100)** 값이고, `radius`도 퍼센트다.
 
 ## 주의할 점
+- `tools/*.ps1`은 **BOM이 있는 UTF-8**로 저장해야 한다. Windows PowerShell 5.1은 BOM이 없으면 한글을 깨뜨린다.
+- 개발 서버(Vite)는 없는 파일을 요청해도 404 대신 `index.html`을 돌려준다. fetch로 JSON을 읽을 때는 content-type을 확인한다.
 - 계정 PIN이 localStorage에 평문으로 저장된다. 가족용 로컬 게임이라 현재는 허용하지만 온라인화하면 바꿔야 한다.
 - 이미지 경로는 `/assets/...` 절대 경로다. GitHub Pages처럼 하위 경로로 배포하면 깨지므로 그때 함께 고쳐야 한다.
 - 프로젝트가 OneDrive 폴더 안에 있다. `node_modules` 동기화로 느려지거나 파일이 잠길 수 있다.

@@ -1,0 +1,18 @@
+{
+  "id": "theme1_06",
+  "theme": "teenieping",
+  "title": "찻잔 목욕탕",
+  "stage": 2,
+  "source": "assets/theme1_06_teacup_bath.jpg",
+  "edited": "work/edited/theme1_06.png",
+  "imageA": "assets/pairs/theme1_06_a.jpg",
+  "imageB": "assets/pairs/theme1_06_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 46.5, "y": 33.5, "w": 7, "h": 7.5 }, "target": "왼쪽 고무 오리", "change": "노란 오리 → 파란 오리", "en": "the yellow rubber duck on the left in the bath becomes blue", "recolor": { "from": "yellow", "to": "blue" } },
+    { "box": { "x": 35.5, "y": 78.5, "w": 7.5, "h": 7.5 }, "target": "조개 접시 위 비누", "change": "분홍 비누 → 하늘색 비누", "en": "the pink soap bar on the shell dish at the bottom becomes light blue", "recolor": { "from": "pink", "to": "lightblue" } },
+    { "box": { "x": 58.5, "y": 76.5, "w": 8, "h": 10 }, "target": "바닥의 노란 스펀지", "change": "노란 스펀지 → 초록 스펀지", "en": "the yellow sponge on the floor below the cup becomes green", "recolor": { "from": "yellow", "to": "green" } },
+    { "box": { "x": 73, "y": 65, "w": 11, "h": 20 }, "target": "오른쪽 아래 요정 옷", "change": "노란 원피스 → 보라 원피스", "en": "the yellow dress of the fairy at the bottom right becomes purple", "recolor": { "from": "yellow", "to": "purple" } },
+    { "box": { "x": 48, "y": 51.5, "w": 6, "h": 6 }, "target": "거품 속 딸기 조각", "change": "빨간 딸기 → 노란 딸기", "en": "the red strawberry half floating in the foam becomes yellow", "recolor": { "from": "red", "to": "yellow" } }
+  ]
+}

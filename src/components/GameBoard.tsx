@@ -1,9 +1,10 @@
-import React, { useRef, useState } from 'react';
-import { Difference, PuzzleData } from '../types';
+import React, { useLayoutEffect, useRef, useState } from 'react';
+import { Difference, HintArea, PuzzleData } from '../types';
 import { CharacterRenderer } from './CharacterRenderer';
 
 interface GameBoardProps {
   puzzle: PuzzleData;
+  hint?: HintArea | null;
   isAnswerMode?: boolean;
   onDifferenceFound: (diff: Difference) => void;
   onMissClick: (x: number, y: number) => void;
@@ -16,8 +17,56 @@ interface ClickFeedback {
   isCorrect: boolean;
 }
 
+// 그림 두 장 사이 간격과 그림 위 이름표 높이(px)
+const BOARD_GAP = 12;
+const LABEL_H = 26;
+
+// 정답 상자 둘레로 조금 벗어나 눌러도 정답으로 본다 (퍼센트). 어린이 손가락을 생각한 여유
+const BOX_PAD = 2;
+// 아주 작은 상자도 최소 이만큼(반지름, 퍼센트)은 눌러지게 한다
+const MIN_HALF = 3.5;
+
+function hitsDifference(diff: Difference, x: number, y: number): boolean {
+  if (diff.box) {
+    const b = diff.box;
+    const halfW = Math.max(b.w / 2 + BOX_PAD, MIN_HALF);
+    const halfH = Math.max(b.h / 2 + BOX_PAD, MIN_HALF);
+    return Math.abs(x - (b.x + b.w / 2)) <= halfW && Math.abs(y - (b.y + b.h / 2)) <= halfH;
+  }
+  // 예전 퍼즐: 왼쪽·오른쪽 원 중 하나에 들어오면 정답 (오른쪽에서 위치가 옮겨진 경우 포함)
+  const distL = Math.hypot(x - diff.leftX, y - diff.leftY);
+  const distR = Math.hypot(x - diff.rightX, y - diff.rightY);
+  return distL <= diff.leftRadius || distR <= diff.rightRadius;
+}
+
+// 찾은 곳·정답 표시 동그라미의 크기 (그림판에 대한 퍼센트)
+function markerSize(diff: Difference, isRightBoard: boolean, scale: number): { width: string; height: string } {
+  if (diff.box) {
+    return {
+      width: `${Math.max(diff.box.w * 1.3, 6)}%`,
+      height: `${Math.max(diff.box.h * 1.3, 6)}%`,
+    };
+  }
+  const r = isRightBoard ? diff.rightRadius : diff.leftRadius;
+  return { width: `${r * scale}%`, height: `${r * scale}%` };
+}
+
+// 힌트 동그라미: 대략적인 위치를 잠깐 보여준다
+const HintMarker: React.FC<{ hint: HintArea }> = ({ hint }) => (
+  <div
+    // 동그라미 바깥을 어둡게 해서(손전등처럼) 어느 그림에서도 잘 보이게 한다
+    className="absolute pointer-events-none -translate-x-1/2 -translate-y-1/2 rounded-full border-4 border-dashed border-white shadow-[0_0_0_9999px_rgba(0,0,0,0.45),0_0_20px_6px_rgba(56,189,248,0.9)] flex items-start justify-center"
+    style={{ left: `${hint.x}%`, top: `${hint.y}%`, width: `${hint.rx * 2}%`, height: `${hint.ry * 2}%` }}
+  >
+    <span className="mt-1 bg-sky-500 text-white text-xs md:text-sm font-black px-2 py-0.5 rounded-full shadow-md whitespace-nowrap">
+      💡 이 근처를 찾아봐!
+    </span>
+  </div>
+);
+
 export const GameBoard: React.FC<GameBoardProps> = ({
   puzzle,
+  hint = null,
   isAnswerMode = false,
   onDifferenceFound,
   onMissClick,
@@ -26,6 +75,32 @@ export const GameBoard: React.FC<GameBoardProps> = ({
   const rightBoardRef = useRef<HTMLDivElement>(null);
   const [feedbacks, setFeedbacks] = useState<ClickFeedback[]>([]);
   const [shake, setShake] = useState(false);
+
+  // 화면을 내리지 않아도 두 그림이 다 보이게, 남은 공간을 재서 그림 크기를 정한다
+  const areaRef = useRef<HTMLDivElement>(null);
+  const [area, setArea] = useState({ w: 0, h: 0 });
+  useLayoutEffect(() => {
+    const el = areaRef.current;
+    if (!el) return;
+    const measure = () => setArea({ w: el.clientWidth, h: el.clientHeight });
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+  const aspect = puzzle.aspectRatio ?? 4 / 3;
+  // 나란히 놓을 때와 위아래로 놓을 때 중 그림이 더 크게 보이는 쪽을 고른다
+  // 공간이 아주 낮으면(휴대폰 가로) 그림 위 이름표를 빼서 그림을 키운다
+  const labelH = area.h >= 320 ? LABEL_H : 0;
+  const sideW = Math.min((area.w - BOARD_GAP) / 2, (area.h - labelH) * aspect);
+  const stackW = Math.min(area.w, ((area.h - BOARD_GAP) / 2 - labelH) * aspect);
+  const stacked = stackW > sideW;
+  const boardW = Math.max(0, Math.floor(stacked ? stackW : sideW));
+
+  // 짝 그림 퍼즐은 그림판을 그림 비율에 맞춰 그림이 잘리지 않게 한다. 예전 퍼즐은 4:3 틀에 꽉 채운다
+  const boardStyle = puzzle.aspectRatio ? { aspectRatio: String(puzzle.aspectRatio) } : undefined;
+  const boardAspectClass = puzzle.aspectRatio ? '' : 'aspect-[4/3]';
+  const imageFitClass = puzzle.aspectRatio ? 'object-fill' : 'object-cover';
 
   // Click & Touch handler for either board
   const handleBoardInteraction = (
@@ -54,43 +129,8 @@ export const GameBoard: React.FC<GameBoardProps> = ({
 
     // Check hit test against unfound differences
     // Requirement 3: Allow clicking on Left or Right picture interchangeably
-    let hitDiff: Difference | null = null;
-
-    for (const diff of puzzle.differences) {
-      if (diff.found) continue;
-
-      if (isRightBoard) {
-        // Check primary right coordinates
-        const dxR = clickX - diff.rightX;
-        const dyR = clickY - diff.rightY;
-        const distR = Math.sqrt(dxR * dxR + dyR * dyR);
-
-        // Also check left coordinates (in case user clicked where the missing item used to be)
-        const dxL = clickX - diff.leftX;
-        const dyL = clickY - diff.leftY;
-        const distL = Math.sqrt(dxL * dxL + dyL * dyL);
-
-        if (distR <= diff.rightRadius || distL <= diff.leftRadius) {
-          hitDiff = diff;
-          break;
-        }
-      } else {
-        // Check primary left coordinates
-        const dxL = clickX - diff.leftX;
-        const dyL = clickY - diff.leftY;
-        const distL = Math.sqrt(dxL * dxL + dyL * dyL);
-
-        // Also check right coordinates in case shifted
-        const dxR = clickX - diff.rightX;
-        const dyR = clickY - diff.rightY;
-        const distR = Math.sqrt(dxR * dxR + dyR * dyR);
-
-        if (distL <= diff.leftRadius || distR <= diff.rightRadius) {
-          hitDiff = diff;
-          break;
-        }
-      }
-    }
+    const hitDiff: Difference | null =
+      puzzle.differences.find(diff => !diff.found && hitsDifference(diff, clickX, clickY)) ?? null;
 
     const feedbackId = Date.now() + Math.random();
 
@@ -112,14 +152,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
       onDifferenceFound(hitDiff);
     } else {
       // Check if user clicked an already found difference (do not penalize)
-      const clickedAlreadyFound = puzzle.differences.some(d => {
-        if (!d.found) return false;
-        const targetX = isRightBoard ? d.rightX : d.leftX;
-        const targetY = isRightBoard ? d.rightY : d.leftY;
-        const dx = clickX - targetX;
-        const dy = clickY - targetY;
-        return Math.sqrt(dx * dx + dy * dy) <= (isRightBoard ? d.rightRadius : d.leftRadius);
-      });
+      const clickedAlreadyFound = puzzle.differences.some(d => d.found && hitsDifference(d, clickX, clickY));
 
       if (clickedAlreadyFound) return;
 
@@ -137,21 +170,26 @@ export const GameBoard: React.FC<GameBoardProps> = ({
   };
 
   return (
-    <div className={`w-full max-w-5xl mx-auto flex flex-col md:flex-row gap-4 justify-center items-center select-none ${shake ? 'animate-wiggle' : ''}`}>
+    <div
+      ref={areaRef}
+      className={`w-full h-full flex select-none ${stacked ? 'justify-start items-center' : 'justify-center items-start'} ${shake ? 'animate-wiggle' : ''}`}
+      style={{ flexDirection: stacked ? 'column' : 'row', gap: BOARD_GAP }}
+    >
       {/* ================= LEFT BOARD (Reference) ================= */}
-      <div className="flex-1 w-full flex flex-col items-center">
-        <div className="bg-amber-100 text-amber-900 px-4 py-1 rounded-full text-xs md:text-sm font-bold mb-2 shadow-sm border border-amber-300 flex items-center gap-1.5">
+      <div className="flex flex-col items-center shrink-0" style={{ width: boardW }}>
+        <div className={`bg-amber-100 text-amber-900 px-3 h-[22px] rounded-full text-xs font-bold mb-1 shadow-sm border border-amber-300 items-center gap-1.5 whitespace-nowrap ${labelH ? 'flex' : 'hidden'}`}>
           <span>👀 왼쪽 그림</span>
-          <span className="text-[10px] bg-amber-200/80 px-2 py-0.5 rounded-md font-normal">
+          <span className={`text-[10px] bg-amber-200/80 px-2 py-0.5 rounded-md font-normal ${boardW >= 300 ? '' : 'hidden'}`}>
             여기를 눌러도 정답!
           </span>
         </div>
 
         <div
           ref={leftBoardRef}
+          style={boardStyle}
           onClick={(e) => handleBoardInteraction(e, false)}
           onTouchStart={(e) => handleBoardInteraction(e, false)}
-          className={`relative w-full aspect-[4/3] rounded-3xl bg-gradient-to-br ${puzzle.bgGradient} shadow-xl border-4 ${
+          className={`relative w-full ${boardAspectClass} rounded-3xl bg-gradient-to-br ${puzzle.bgGradient} shadow-xl border-4 ${
             isAnswerMode ? 'border-amber-400' : 'border-amber-200'
           } overflow-hidden cursor-pointer touch-none`}
         >
@@ -168,7 +206,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
             <img
               src={puzzle.originalImage}
               alt="원본 동화 일러스트"
-              className="w-full h-full object-cover pointer-events-none select-none"
+              className={`w-full h-full ${imageFitClass} pointer-events-none select-none`}
             />
           ) : (
             puzzle.stickers.map(sticker => (
@@ -194,8 +232,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
               style={{
                 left: `${d.leftX}%`,
                 top: `${d.leftY}%`,
-                width: `${d.leftRadius * 2.3}%`,
-                height: `${d.leftRadius * 2.3}%`,
+                ...markerSize(d, false, 2.3),
               }}
             >
               <span className="text-xl md:text-2xl font-black text-emerald-600 drop-shadow">⭕</span>
@@ -210,8 +247,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
               style={{
                 left: `${d.leftX}%`,
                 top: `${d.leftY}%`,
-                width: `${d.leftRadius * 2.4}%`,
-                height: `${d.leftRadius * 2.4}%`,
+                ...markerSize(d, false, 2.4),
               }}
             >
               <span className="text-xl font-black text-amber-600 drop-shadow">🌟</span>
@@ -220,6 +256,8 @@ export const GameBoard: React.FC<GameBoardProps> = ({
               </span>
             </div>
           ))}
+
+          {hint && <HintMarker hint={hint} />}
 
           {/* Click Feedbacks */}
           {feedbacks.map(f => (
@@ -237,19 +275,20 @@ export const GameBoard: React.FC<GameBoardProps> = ({
       </div>
 
       {/* ================= RIGHT BOARD (Spot Differences) ================= */}
-      <div className="flex-1 w-full flex flex-col items-center">
-        <div className="bg-rose-100 text-rose-900 px-4 py-1 rounded-full text-xs md:text-sm font-bold mb-2 shadow-sm border border-rose-300 flex items-center gap-1.5">
+      <div className="flex flex-col items-center shrink-0" style={{ width: boardW }}>
+        <div className={`bg-rose-100 text-rose-900 px-3 h-[22px] rounded-full text-xs font-bold mb-1 shadow-sm border border-rose-300 items-center gap-1.5 whitespace-nowrap ${labelH ? 'flex' : 'hidden'}`}>
           <span>🔍 오른쪽 그림</span>
-          <span className="text-[10px] bg-rose-200/80 px-2 py-0.5 rounded-md font-normal">
+          <span className={`text-[10px] bg-rose-200/80 px-2 py-0.5 rounded-md font-normal ${boardW >= 300 ? '' : 'hidden'}`}>
             여기를 눌러도 정답!
           </span>
         </div>
 
         <div
           ref={rightBoardRef}
+          style={boardStyle}
           onClick={(e) => handleBoardInteraction(e, true)}
           onTouchStart={(e) => handleBoardInteraction(e, true)}
-          className={`relative w-full aspect-[4/3] rounded-3xl bg-gradient-to-br ${puzzle.bgGradient} shadow-xl border-4 ${
+          className={`relative w-full ${boardAspectClass} rounded-3xl bg-gradient-to-br ${puzzle.bgGradient} shadow-xl border-4 ${
             isAnswerMode ? 'border-amber-400' : 'border-rose-200'
           } overflow-hidden cursor-pointer touch-none`}
         >
@@ -266,7 +305,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
             <img
               src={puzzle.diffImage}
               alt="틀린 그림 찾기 일러스트"
-              className="w-full h-full object-cover pointer-events-none select-none"
+              className={`w-full h-full ${imageFitClass} pointer-events-none select-none`}
             />
           ) : (
             puzzle.stickers.map(sticker => (
@@ -292,8 +331,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
               style={{
                 left: `${d.rightX}%`,
                 top: `${d.rightY}%`,
-                width: `${d.rightRadius * 2.3}%`,
-                height: `${d.rightRadius * 2.3}%`,
+                ...markerSize(d, true, 2.3),
               }}
             >
               <span className="text-xl md:text-2xl font-black text-rose-600 drop-shadow">⭕</span>
@@ -308,8 +346,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
               style={{
                 left: `${d.rightX}%`,
                 top: `${d.rightY}%`,
-                width: `${d.rightRadius * 2.4}%`,
-                height: `${d.rightRadius * 2.4}%`,
+                ...markerSize(d, true, 2.4),
               }}
             >
               <span className="text-xl font-black text-amber-600 drop-shadow">🌟</span>
@@ -318,6 +355,8 @@ export const GameBoard: React.FC<GameBoardProps> = ({
               </span>
             </div>
           ))}
+
+          {hint && <HintMarker hint={hint} />}
 
           {/* Click Feedbacks */}
           {feedbacks.map(f => (

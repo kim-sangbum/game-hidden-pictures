@@ -1,0 +1,20 @@
+{
+  "id": "theme1_43",
+  "theme": "teenieping",
+  "title": "젤리빈 광산",
+  "stage": 9,
+  "source": "assets/theme1_43_jellybean_mine.jpg",
+  "edited": "work/edited/theme1_43.png",
+  "imageA": "assets/pairs/theme1_43_a.jpg",
+  "imageB": "assets/pairs/theme1_43_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 37, "y": 18, "w": 6, "h": 8.5 }, "target": "왼쪽 등불", "change": "노란 불빛 → 파란 불빛", "en": "the glowing yellow lantern hanging at the upper left of the mine glows blue", "recolor": { "from": "yellow", "to": "blue" } },
+    { "box": { "x": 49.5, "y": 52, "w": 6.5, "h": 7.5 }, "target": "초록 손수레", "change": "초록 수레 → 빨간 수레", "en": "the green wheelbarrow full of jellybeans in the middle becomes red", "recolor": { "from": "green", "to": "red" } },
+    { "box": { "x": 43, "y": 82, "w": 9, "h": 9 }, "target": "아래쪽 두더지", "change": "갈색 두더지 → 회색 두더지", "en": "the small brown mole next to the wheelbarrow at the bottom becomes grey", "recolor": { "from": "brown", "to": "grey" } },
+    { "box": { "x": 90, "y": 17.5, "w": 6, "h": 8 }, "target": "오른쪽 위 등불", "change": "노란 불빛 → 분홍 불빛", "en": "the glowing lantern hanging at the upper right glows pink instead of yellow", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 2.5, "y": 2, "w": 5.5, "h": 8 }, "target": "왼쪽 위 보라 수정", "change": "보라 수정 → 초록 수정", "en": "the purple crystal at the top left corner becomes green", "recolor": { "from": "purple", "to": "green" } },
+    { "box": { "x": 80, "y": 13.5, "w": 5, "h": 5.5 }, "target": "오른쪽 위 자루", "change": "갈색 자루 → 빨간 자루", "en": "the small brown sack hanging at the upper right becomes red", "recolor": { "from": "brown", "to": "red" } },
+    { "box": { "x": 56.5, "y": 43, "w": 5.5, "h": 6.5 }, "target": "갱도 안 노란 헬멧 요정", "change": "노란 헬멧 → 빨간 헬멧", "en": "the yellow helmet of the little fairy inside the dark tunnel becomes red", "recolor": { "from": "yellow", "to": "red" } }
+  ]
+}

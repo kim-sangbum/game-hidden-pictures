@@ -1,0 +1,18 @@
+{
+  "id": "theme1_09",
+  "theme": "teenieping",
+  "title": "민들레 비행",
+  "stage": 2,
+  "source": "assets/theme1_09_dandelion_flight.jpg",
+  "edited": "work/edited/theme1_09.png",
+  "imageA": "assets/pairs/theme1_09_a.jpg",
+  "imageB": "assets/pairs/theme1_09_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 71.5, "y": 36.5, "w": 9, "h": 10.5 }, "target": "오른쪽 무지개 연", "change": "무지개 연 → 빨간 연", "en": "the rainbow colored kite on the right becomes plain red", "recolor": { "from": "any", "to": "red" } },
+    { "box": { "x": 38.5, "y": 5, "w": 10, "h": 7 }, "target": "위쪽 줄무늬 바람자루", "change": "줄무늬 → 노란색", "en": "the striped windsock at the top center becomes solid yellow", "recolor": { "from": "any", "to": "yellow" } },
+    { "box": { "x": 91.5, "y": 23.5, "w": 5.5, "h": 17 }, "target": "오른쪽 등대", "change": "빨강·흰 줄무늬 → 파랑·흰 줄무늬", "en": "the red and white striped lighthouse on the right becomes blue and white striped", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 50, "y": 23.5, "w": 7.5, "h": 8.5 }, "target": "나뭇잎 비행기에 매달린 나침반", "change": "금색 나침반 → 파란 나침반", "en": "the golden compass hanging under the leaf glider becomes blue", "recolor": { "from": "orange", "to": "blue" } },
+    { "box": { "x": 12.5, "y": 32, "w": 5, "h": 5.5 }, "target": "왼쪽 별 모양 과자", "change": "노란 별 과자 → 분홍 별 과자", "en": "the star-shaped cookie floating on the left becomes pink", "recolor": { "from": "yellow", "to": "pink" } }
+  ]
+}

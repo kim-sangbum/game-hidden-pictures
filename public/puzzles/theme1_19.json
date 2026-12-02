@@ -1,0 +1,18 @@
+{
+  "id": "theme1_19",
+  "theme": "teenieping",
+  "title": "버섯 하우스 마을",
+  "stage": 4,
+  "source": "assets/theme1_19_mushroom_village.jpg",
+  "edited": "work/edited/theme1_19.png",
+  "imageA": "assets/pairs/theme1_19_a.jpg",
+  "imageB": "assets/pairs/theme1_19_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 59, "y": 39.5, "w": 4.5, "h": 12 }, "target": "보라 버섯집 문", "change": "청록 문 → 빨간 문", "en": "the teal front door of the purple starry mushroom house becomes red", "recolor": { "from": "teal", "to": "red" } },
+    { "box": { "x": 62.5, "y": 51, "w": 7, "h": 7 }, "target": "가게 줄무늬 차양", "change": "분홍 줄무늬 → 초록 줄무늬", "en": "the pink and blue striped awning of the little market stall becomes green and white striped", "recolor": { "from": "pink", "to": "green" } },
+    { "box": { "x": 2.5, "y": 26.5, "w": 5, "h": 6 }, "target": "왼쪽 위 무당벌레", "change": "빨간 무당벌레 → 파란 무당벌레", "en": "the red ladybug on the clover at the upper left becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 44, "y": 69.5, "w": 5, "h": 9 }, "target": "수레를 끄는 달팽이", "change": "노란 달팽이 → 분홍 달팽이", "en": "the yellow snail pulling the little carriage becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 82, "y": 5, "w": 4.5, "h": 7 }, "target": "오른쪽 위 별 등불", "change": "노란 별 → 분홍 별", "en": "the glowing yellow star lantern hanging at the upper right becomes pink", "recolor": { "from": "yellow", "to": "pink" } }
+  ]
+}

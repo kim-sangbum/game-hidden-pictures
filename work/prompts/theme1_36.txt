@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_36 - 아이스크림 협곡
+
+원본 그림: public/assets/theme1_36_icecream_canyon.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_36.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 오른쪽 위 체리: 빨간 체리 → 노란 체리  (위치: 가로 85%, 세로 26% 근처)
+2. 북극곰: 하얀 북극곰 → 갈색 곰  (위치: 가로 60%, 세로 38% 근처)
+3. 왼쪽 젤리 사탕: 알록달록 젤리 → 모두 파란 젤리  (위치: 가로 6%, 세로 36% 근처)
+4. 아래쪽 장난감 기차: 빨간 기차 → 파란 기차  (위치: 가로 66%, 세로 89% 근처)
+5. 오른쪽 아래 수정: 하늘색 수정 → 분홍 수정  (위치: 가로 97%, 세로 89% 근처)
+6. 아래쪽 작은 북극곰: 하얀 곰 → 분홍 곰  (위치: 가로 32%, 세로 88% 근처)
+7. 오른쪽 초록 젤리: 초록 젤리 → 빨간 젤리  (위치: 가로 95%, 세로 76% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the big red cherry at the upper right becomes yellow; (2) the white polar bear standing on the ice at the upper middle becomes a brown bear; (3) the three colorful gumdrops on the scaffold at the left all become blue; (4) the red toy steam engine on the tracks at the bottom becomes blue; (5) the light blue crystal cluster at the lower right corner becomes pink; (6) the small white polar bear at the bottom becomes pink; (7) the small green gumdrop at the right becomes red.

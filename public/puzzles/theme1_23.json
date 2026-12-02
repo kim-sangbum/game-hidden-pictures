@@ -1,0 +1,18 @@
+{
+  "id": "theme1_23",
+  "theme": "teenieping",
+  "title": "거대 피자 놀이터",
+  "stage": 5,
+  "source": "assets/theme1_23_pizza_playground.jpg",
+  "edited": "work/edited/theme1_23.png",
+  "imageA": "assets/pairs/theme1_23_a.jpg",
+  "imageB": "assets/pairs/theme1_23_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 51.5, "y": 17, "w": 7.5, "h": 9.5 }, "target": "가운데 타이어 그네", "change": "검은 타이어 → 빨간 타이어", "en": "the black tire swing hanging in the middle becomes red", "recolor": { "from": "black", "to": "red" } },
+    { "box": { "x": 22.5, "y": 1.5, "w": 4, "h": 5 }, "target": "위쪽 빨간 별", "change": "빨간 별 → 노란 별", "en": "the small red star shape floating at the top becomes yellow", "recolor": { "from": "red", "to": "yellow" } },
+    { "box": { "x": 63, "y": 44.5, "w": 6.5, "h": 6 }, "target": "파란 헬멧 요정", "change": "파란 헬멧 → 노란 헬멧", "en": "the blue helmet of the fairy skating on the right side of the pizza becomes yellow", "recolor": { "from": "blue", "to": "yellow" } },
+    { "box": { "x": 79, "y": 76, "w": 12, "h": 9.5 }, "target": "오른쪽 소풍 식탁보", "change": "빨간 체크 → 파란 체크", "en": "the red checkered tablecloth on the picnic table at the lower right becomes blue checkered", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 0, "y": 79, "w": 7.5, "h": 8.5 }, "target": "왼쪽 아래 토마토", "change": "빨간 토마토 → 노란 토마토", "en": "the big red tomato at the lower left edge becomes yellow", "recolor": { "from": "red", "to": "yellow" } }
+  ]
+}

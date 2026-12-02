@@ -1,0 +1,20 @@
+{
+  "id": "theme1_41",
+  "theme": "teenieping",
+  "title": "꽃잎 침대",
+  "stage": 9,
+  "source": "assets/theme1_41_flower_petal_bed.jpg",
+  "edited": "work/edited/theme1_41.png",
+  "imageA": "assets/pairs/theme1_41_a.jpg",
+  "imageB": "assets/pairs/theme1_41_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 37, "y": 29, "w": 6, "h": 5.5 }, "target": "버섯 위 무당벌레", "change": "빨간 무당벌레 → 노란 무당벌레", "en": "the red ladybug sitting on the mushroom table at the upper left becomes yellow", "recolor": { "from": "red", "to": "yellow" } },
+    { "box": { "x": 5.5, "y": 71, "w": 5.5, "h": 6.5 }, "target": "왼쪽 아래 무당벌레", "change": "빨간 무당벌레 → 파란 무당벌레", "en": "the red ladybug on the small stump at the lower left becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 91.5, "y": 29.5, "w": 4.5, "h": 8 }, "target": "오른쪽 등불", "change": "노란 불빛 → 파란 불빛", "en": "the glowing lantern on the right glows blue", "recolor": { "from": "yellow", "to": "blue" } },
+    { "box": { "x": 62.5, "y": 1, "w": 4, "h": 5 }, "target": "위쪽 다람쥐", "change": "갈색 다람쥐 → 하얀 다람쥐", "en": "the small brown squirrel at the top becomes white", "recolor": { "from": "brown", "to": "white" } },
+    { "box": { "x": 84, "y": 38, "w": 6.5, "h": 9 }, "target": "오른쪽 시계", "change": "은색 시계 → 금색 시계", "en": "the silver alarm clock on the right becomes gold", "recolor": { "from": "silver", "to": "gold" } },
+    { "box": { "x": 69.5, "y": 61, "w": 6.5, "h": 6.5 }, "target": "오른쪽 찻잔", "change": "주황 차 → 초록 차", "en": "the orange tea in the cup on the red mushroom table on the right becomes green tea", "recolor": { "from": "orange", "to": "green" } },
+    { "box": { "x": 33.5, "y": 0, "w": 4.5, "h": 4.5 }, "target": "위쪽 주황 꽃", "change": "주황 꽃 → 파란 꽃", "en": "the small orange flower at the very top becomes blue", "recolor": { "from": "orange", "to": "blue" } }
+  ]
+}

@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_30 - 오르골 무도회
+
+원본 그림: public/assets/theme1_30_musicbox_ball.jpg  (크기 1376x768)
+저장 위치: work/edited/theme1_30.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1376x768), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 위 메뚜기 연주자: 초록 메뚜기 → 파란 메뚜기  (위치: 가로 14%, 세로 18% 근처)
+2. 가운데 태엽 손잡이: 금색 태엽 → 은색 태엽  (위치: 가로 49%, 세로 28% 근처)
+3. 왼쪽 위 분홍 장미: 분홍 장미 → 노란 장미  (위치: 가로 4%, 세로 22% 근처)
+4. 가운데 오른쪽 커플 공주 드레스: 분홍 드레스 → 노란 드레스  (위치: 가로 68%, 세로 30% 근처)
+5. 오른쪽 위 가면: 보라 가면 → 초록 가면  (위치: 가로 93%, 세로 19% 근처)
+6. 오른쪽 작은 발레리나 인형: 분홍 치마 → 하늘색 치마  (위치: 가로 82%, 세로 40% 근처)
+7. 왼쪽 아래 요정의 가면: 분홍 가면 → 금색 가면  (위치: 가로 22%, 세로 86% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1376x768), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the green grasshopper violinist in the band at the upper left becomes blue; (2) the big golden wind-up key in the center of the music box becomes silver; (3) the pink rose next to the pitcher at the upper left becomes yellow; (4) the pink dress of the dancing princess on the upper right of the mirror floor becomes yellow; (5) the purple masquerade mask on the girl at the upper right becomes green; (6) the small ballerina figurine on the right pedestal wears a light blue tutu instead of pink; (7) the pink mask on a stick held by the fairy at the lower left becomes gold.

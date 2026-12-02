@@ -1,0 +1,21 @@
+[틀린그림 짝 만들기 요청] theme1_08 - 해바라기 미로 정원
+
+원본 그림: public/assets/theme1_08_sunflower_maze.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_08.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 아래 물뿌리개: 금색 물뿌리개 → 파란 물뿌리개  (위치: 가로 28%, 세로 92% 근처)
+2. 잎 위의 무당벌레: 빨간 무당벌레 → 노란 무당벌레  (위치: 가로 17%, 세로 55% 근처)
+3. 나무에 걸린 등불: 켜진 등불 → 파란 불빛 등불  (위치: 가로 90%, 세로 38% 근처)
+4. 꽃밭 수레: 빨간 수레 → 초록 수레  (위치: 가로 30%, 세로 51% 근처)
+5. 오른쪽 분홍 나비: 분홍 나비 → 주황 나비  (위치: 가로 90%, 세로 53% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the golden watering can at the bottom left becomes blue; (2) the red ladybug on the big leaf at the left becomes yellow with black dots; (3) the lantern hanging on the tree at the right glows blue instead of warm yellow; (4) the red wheelbarrow full of soil on the left path becomes green; (5) the pink butterfly on the right becomes orange.

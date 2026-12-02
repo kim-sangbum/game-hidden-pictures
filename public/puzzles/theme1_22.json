@@ -1,0 +1,18 @@
+{
+  "id": "theme1_22",
+  "theme": "teenieping",
+  "title": "크리스마스 트리하우스",
+  "stage": 5,
+  "source": "assets/theme1_22_christmas_treehouse.jpg",
+  "edited": "work/edited/theme1_22.png",
+  "imageA": "assets/pairs/theme1_22_a.jpg",
+  "imageB": "assets/pairs/theme1_22_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 92.5, "y": 21.5, "w": 6, "h": 10 }, "target": "오른쪽 진저브레드 쿠키", "change": "갈색 쿠키 → 분홍 쿠키", "en": "the brown gingerbread man hanging at the upper right becomes pink", "recolor": { "from": "brown", "to": "pink" } },
+    { "box": { "x": 94.5, "y": 42.5, "w": 5, "h": 14 }, "target": "오른쪽 끝 호두까기 병정", "change": "빨간 옷 → 파란 옷", "en": "the nutcracker soldier at the right edge wears a blue coat instead of red", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 70.5, "y": 1.5, "w": 6, "h": 10 }, "target": "위쪽 등불", "change": "노란 불빛 → 파란 불빛", "en": "the lantern hanging at the top right of the star glows blue instead of yellow", "recolor": { "from": "yellow", "to": "blue" } },
+    { "box": { "x": 35.5, "y": 81.5, "w": 11, "h": 11 }, "target": "아래쪽 장난감 기차", "change": "빨간 기차 → 파란 기차", "en": "the red toy train engine on the track at the bottom becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 7.5, "y": 41.5, "w": 4, "h": 8 }, "target": "왼쪽 양말", "change": "빨간 양말 → 초록 양말", "en": "the red christmas stocking hanging at the left becomes green", "recolor": { "from": "red", "to": "green" } }
+  ]
+}

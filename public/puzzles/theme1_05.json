@@ -1,0 +1,18 @@
+{
+  "id": "theme1_05",
+  "theme": "teenieping",
+  "title": "무지개 미끄럼틀",
+  "stage": 1,
+  "source": "assets/theme1_05_rainbow_slide.jpg",
+  "edited": "work/edited/theme1_05.png",
+  "imageA": "assets/pairs/theme1_05_a.jpg",
+  "imageB": "assets/pairs/theme1_05_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 91, "y": 23.5, "w": 9, "h": 11 }, "target": "오른쪽 위 버섯집", "change": "빨간 지붕 → 파란 지붕", "en": "the red spotted cap of the mushroom house at the upper right becomes blue spotted", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 71.5, "y": 49, "w": 7, "h": 9 }, "target": "오른쪽 노란 오리 튜브", "change": "노란 오리 → 분홍 오리", "en": "the yellow duck swim ring on the right slide becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
+    { "box": { "x": 0.1, "y": 65.9, "w": 9.6, "h": 12.3 }, "target": "왼쪽 화분의 큰 노란 별", "change": "노란 별 → 빨간 별", "en": "the big yellow star flower on the plant at the left becomes red", "recolor": { "from": "yellow", "to": "red" } },
+    { "box": { "x": 89.5, "y": 73.5, "w": 7, "h": 10 }, "target": "오른쪽 보물상자", "change": "금화 → 은화", "en": "the gold coins in the open treasure chest on the right become silver", "recolor": { "from": "gold", "to": "silver" } },
+    { "box": { "x": 32, "y": 81.5, "w": 5, "h": 7.5 }, "target": "물웅덩이 위 빨간 풍선", "change": "빨간 풍선 → 파란 풍선", "en": "the red balloon above the pool at the bottom becomes blue", "recolor": { "from": "red", "to": "blue" } }
+  ]
+}

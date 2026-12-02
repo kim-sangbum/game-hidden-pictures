@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "pair": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/make-pair.ps1",
+    "recolor": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/recolor.ps1",
+    "export-pairs": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/export-pairs.ps1"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",

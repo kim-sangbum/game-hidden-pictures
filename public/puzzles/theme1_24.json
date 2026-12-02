@@ -1,0 +1,18 @@
+{
+  "id": "theme1_24",
+  "theme": "teenieping",
+  "title": "은빛 얼음 호수",
+  "stage": 5,
+  "source": "assets/theme1_24_silver_ice_lake.jpg",
+  "edited": "work/edited/theme1_24.png",
+  "imageA": "assets/pairs/theme1_24_a.jpg",
+  "imageB": "assets/pairs/theme1_24_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 17, "y": 35.5, "w": 4, "h": 6 }, "target": "과자집 문의 화환", "change": "초록 화환 → 빨간 화환", "en": "the green wreath on the door of the gingerbread house becomes red", "recolor": { "from": "green", "to": "red" } },
+    { "box": { "x": 90.5, "y": 52, "w": 5, "h": 5.5 }, "target": "오른쪽 눈사람 모자", "change": "보라 → 초록", "en": "the purple part of the 오른쪽 눈사람 모자 becomes green", "recolor": { "from": "purple", "to": "green" } },
+    { "box": { "x": 12.5, "y": 86, "w": 4.5, "h": 8 }, "target": "왼쪽 아래 노란 등불", "change": "노란 등불 → 초록 등불", "en": "the yellow paper lantern on the string at the lower left becomes green", "recolor": { "from": "yellow", "to": "green" } },
+    { "box": { "x": 34.5, "y": 34.5, "w": 4.5, "h": 5 }, "target": "왼쪽 빨간 버섯", "change": "빨간 버섯 → 파란 버섯", "en": "the red white-spotted mushroom near the left fire pit becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 75, "y": 82.5, "w": 4.5, "h": 5 }, "target": "아래쪽 파랑새", "change": "파랑새 → 빨간 새", "en": "the little blue bird perched on the rope at the bottom becomes a red cardinal", "recolor": { "from": "blue", "to": "red" } }
+  ]
+}

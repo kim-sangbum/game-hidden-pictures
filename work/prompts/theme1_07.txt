@@ -1,0 +1,21 @@
+[틀린그림 짝 만들기 요청] theme1_07 - 크리스탈 동굴 탐험
+
+원본 그림: public/assets/theme1_07_crystal_cave.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_07.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 커다란 분홍 수정: 분홍 수정 → 하늘색 수정  (위치: 가로 26%, 세로 31% 근처)
+2. 보라색 자수정 돌: 보라색 → 주황색  (위치: 가로 40%, 세로 41% 근처)
+3. 왼쪽 위 박쥐: 주황 박쥐 → 보라 박쥐  (위치: 가로 21%, 세로 14% 근처)
+4. 파란 머리 요정이 든 지도: 지도 → 빨간 책  (위치: 가로 44%, 세로 66% 근처)
+5. 왼쪽 요정의 등불: 노란 불빛 → 초록 불빛  (위치: 가로 25%, 세로 62% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the huge pink crystal cluster on the left becomes light blue; (2) the purple amethyst geode in the middle becomes orange inside; (3) the orange bat flying at the upper left becomes purple; (4) the paper map held by the blue-haired fairy on the bridge becomes a red book; (5) the lantern carried by the girl on the left glows green instead of yellow.

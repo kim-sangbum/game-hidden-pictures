@@ -1,0 +1,18 @@
+{
+  "id": "theme1_21",
+  "theme": "teenieping",
+  "title": "팝콘 화산",
+  "stage": 5,
+  "source": "assets/theme1_21_popcorn_volcano.jpg",
+  "edited": "work/edited/theme1_21.png",
+  "imageA": "assets/pairs/theme1_21_a.jpg",
+  "imageB": "assets/pairs/theme1_21_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 86.5, "y": 11.5, "w": 7.5, "h": 6.5 }, "target": "오른쪽 위 깃발", "change": "빨간 깃발 → 파란 깃발", "en": "the red pennant flag on the pole at the upper right becomes blue", "recolor": { "from": "red", "to": "blue" } },
+    { "box": { "x": 79.5, "y": 66.5, "w": 11, "h": 9 }, "target": "SWEET TREATS 가게 지붕", "change": "파란 지붕 → 분홍 지붕", "en": "the blue roof of the SWEET TREATS stand at the lower right becomes pink", "recolor": { "from": "blue", "to": "pink" } },
+    { "box": { "x": 28.5, "y": 45.5, "w": 8, "h": 11 }, "target": "왼쪽 물레방아", "change": "갈색 물레방아 → 빨간 물레방아", "en": "the brown water wheel on the left side of the volcano becomes red", "recolor": { "from": "brown", "to": "red" } },
+    { "box": { "x": 2.5, "y": 40.5, "w": 3.5, "h": 5 }, "target": "왼쪽 아이스크림 위 체리", "change": "빨간 체리 → 초록 체리", "en": "the red cherry on top of the ice cream mountain at the left becomes green", "recolor": { "from": "red", "to": "green" } },
+    { "box": { "x": 2.5, "y": 63.5, "w": 4.5, "h": 6 }, "target": "왼쪽 가게 지붕 위 하늘색 장식", "change": "하늘색 → 분홍색", "en": "the light blue decoration on top of the red shop at the left becomes pink", "recolor": { "from": "lightblue", "to": "pink" } }
+  ]
+}

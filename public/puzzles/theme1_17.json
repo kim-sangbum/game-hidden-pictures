@@ -1,0 +1,18 @@
+{
+  "id": "theme1_17",
+  "theme": "teenieping",
+  "title": "눈꽃 요새",
+  "stage": 4,
+  "source": "assets/theme1_17_snow_fortress.jpg",
+  "edited": "work/edited/theme1_17.png",
+  "imageA": "assets/pairs/theme1_17_a.jpg",
+  "imageB": "assets/pairs/theme1_17_b.jpg",
+  "status": "approved",
+  "changes": [
+    { "box": { "x": 1.5, "y": 59.5, "w": 5.5, "h": 5.5 }, "target": "왼쪽 눈사람 모자", "change": "주황 → 파란", "en": "the orange part of the 왼쪽 눈사람 모자 becomes blue", "recolor": { "from": "orange", "to": "blue" } },
+    { "box": { "x": 41.5, "y": 86, "w": 9, "h": 11 }, "target": "아래쪽 코코아 컵", "change": "분홍 컵 → 파란 컵", "en": "the pink hot cocoa mug at the bottom becomes blue", "recolor": { "from": "pink", "to": "blue" } },
+    { "box": { "x": 92.5, "y": 65, "w": 7, "h": 11 }, "target": "오른쪽 다람쥐 목도리", "change": "파란 목도리 → 빨간 목도리", "en": "the blue scarf of the squirrel at the right edge becomes red", "recolor": { "from": "blue", "to": "red" } },
+    { "box": { "x": 72, "y": 70, "w": 5.5, "h": 10 }, "target": "흰 토끼 목도리", "change": "분홍 목도리 → 초록 목도리", "en": "the pink scarf of the white bunny near the igloo becomes green", "recolor": { "from": "pink", "to": "green" } },
+    { "box": { "x": 90, "y": 52.5, "w": 10, "h": 9 }, "target": "오른쪽 큰 장식 구슬", "change": "보라 구슬 → 금색 구슬", "en": "the big purple christmas ornament ball on the right becomes gold", "recolor": { "from": "purple", "to": "gold" } }
+  ]
+}

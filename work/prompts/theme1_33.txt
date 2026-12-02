@@ -1,0 +1,23 @@
+[틀린그림 짝 만들기 요청] theme1_33 - 물감 팔레트 공장
+
+원본 그림: public/assets/theme1_33_paint_palette.jpg  (크기 1200x896)
+저장 위치: work/edited/theme1_33.png
+
+규칙
+1. 원본 그림을 '편집'하세요. 새로 그리지 마세요.
+2. 크기(1200x896), 구도, 물건 위치, 색감, 화풍을 원본과 똑같이 유지하세요.
+3. 아래 목록의 물건만 바꾸고, 다른 곳은 절대 손대지 마세요.
+4. 바꾼 물건은 원래 물건과 같은 자리에 비슷한 크기로 그리세요. 원래 자리 밖으로 넘치지 않게 하세요.
+5. 그림 1장만 만들어 저장 위치에 저장하고, 다른 파일(stagesData.ts 등)은 고치지 마세요.
+
+바꿀 곳
+1. 왼쪽 위 열기구: 무지개 열기구 → 빨간 열기구  (위치: 가로 14%, 세로 10% 근처)
+2. 하늘의 노란 나비: 노란 나비 → 파란 나비  (위치: 가로 28%, 세로 24% 근처)
+3. 보라 베레모 요정: 보라 베레모 → 빨간 베레모  (위치: 가로 73%, 세로 61% 근처)
+4. 오른쪽 고양이: 주황 고양이 → 회색 고양이  (위치: 가로 96%, 세로 52% 근처)
+5. 위쪽 작은 그림: 꽃 그림 → 하트 그림  (위치: 가로 73%, 세로 12% 근처)
+6. 오른쪽 위 노란 별: 노란 별 → 초록 별  (위치: 가로 80%, 세로 4% 근처)
+7. 오른쪽 아래 하얀 고양이: 하얀 고양이 → 검은 고양이  (위치: 가로 96%, 세로 80% 근처)
+
+이미지 생성 프롬프트 (영어)
+Edit the provided image. Keep the exact same canvas size (1200x896), framing, composition, object positions, colors and art style. Change ONLY these items, each in its original place and at a similar size, and leave every other pixel unchanged: (1) the rainbow striped hot air balloon at the upper left becomes plain red; (2) the small yellow butterfly flying near the window at the left becomes blue; (3) the purple beret of the fairy standing near the paint machine on the right becomes red; (4) the orange cat sitting on the right shelf becomes grey; (5) the small flower painting on the easel at the top center shows a red heart instead; (6) the small yellow star at the top right becomes green; (7) the small white cat at the lower right edge becomes black.
