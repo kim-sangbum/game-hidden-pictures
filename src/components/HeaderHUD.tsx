@@ -1,6 +1,6 @@
 import React from 'react';
 import { Heart, Clock, Coins, Volume2, VolumeX, ShoppingBag, Sparkles, LogOut, User } from 'lucide-react';
-import { GameTheme, UserAccount } from '../types';
+import { GameTheme, PlayMode, UserAccount } from '../types';
 
 interface HeaderHUDProps {
   stage: number;
@@ -17,6 +17,8 @@ interface HeaderHUDProps {
   differencesLeft: number;
   currentTheme: GameTheme;
   onChangeTheme: (theme: GameTheme) => void;
+  playMode: PlayMode;
+  onChangeMode: (mode: PlayMode) => void;
   activeUser: UserAccount | null;
   onSwitchUser: () => void;
   onOpenStageSelect: () => void;
@@ -42,6 +44,8 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
   differencesLeft,
   currentTheme,
   onChangeTheme,
+  playMode,
+  onChangeMode,
   activeUser,
   onSwitchUser,
   onOpenStageSelect,
@@ -55,6 +59,39 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
   const timeFormatted = `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
   const timeRatio = Math.max(0, Math.min(1, timeLeft / totalTime));
   const isTimeUrgent = timeLeft <= 20;
+  // 틀린색찾기 그림은 티니핑 테마에만 있다. 다른 테마는 늘 틀린그림찾기다
+  const hasColorMode = currentTheme === 'teenieping';
+  const shownMode: PlayMode = hasColorMode ? playMode : 'picture';
+
+  // 놀이 종류 버튼: 틀린색찾기 / 틀린그림찾기
+  const modeToggle = (
+    <div className="flex items-center gap-1 bg-gray-100 p-1 rounded-xl">
+      <button
+        onClick={() => onChangeMode('color')}
+        disabled={!hasColorMode}
+        title="틀린색찾기"
+        aria-label="틀린색찾기"
+        aria-pressed={shownMode === 'color'}
+        className={`px-2 py-1 rounded-lg text-xs font-black transition-all whitespace-nowrap ${
+          shownMode === 'color' ? 'bg-violet-500 text-white shadow-sm' : 'text-gray-600 hover:text-gray-900 disabled:opacity-40'
+        }`}
+      >
+        🎨 <span className="lg:hidden">색</span><span className="hidden lg:inline">틀린색찾기</span>
+      </button>
+      <button
+        onClick={() => onChangeMode('picture')}
+        disabled={!hasColorMode}
+        title="틀린그림찾기"
+        aria-label="틀린그림찾기"
+        aria-pressed={shownMode === 'picture'}
+        className={`px-2 py-1 rounded-lg text-xs font-black transition-all whitespace-nowrap ${
+          shownMode === 'picture' ? 'bg-sky-500 text-white shadow-sm' : 'text-gray-600 hover:text-gray-900 disabled:opacity-40'
+        }`}
+      >
+        🔍 <span className="lg:hidden">그림</span><span className="hidden lg:inline">틀린그림찾기</span>
+      </button>
+    </div>
+  );
 
   return (
     <header className="w-full max-w-5xl mx-auto flex flex-col gap-1.5 md:gap-2 mb-1.5 md:mb-2 short:mb-1 short:gap-1 px-1 md:px-2 shrink-0">
@@ -125,6 +162,9 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
             </button>
           </div>
         </div>
+
+        {/* 놀이 종류: 넓은 화면에서는 윗줄에 둔다 */}
+        <div className="hidden lg:block short:block">{modeToggle}</div>
 
         {/* Coins & Shop Button */}
         <div className="flex items-center gap-2">
@@ -226,6 +266,9 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
             💡 힌트 {hintsLeft}/{hintsMax}
           </button>
         </div>
+
+        {/* 휴대폰·태블릿에서는 자리가 남는 이 줄에 놀이 종류를 둔다 */}
+        <div className="lg:hidden short:hidden">{modeToggle}</div>
       </div>
     </header>
   );

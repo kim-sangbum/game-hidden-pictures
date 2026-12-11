@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import confetti from 'canvas-confetti';
-import { Difference, GameTheme, HintArea, PuzzleData, ShopItem, UserAccount } from './types';
+import { Difference, GameTheme, HintArea, PlayMode, PuzzleData, ShopItem, UserAccount } from './types';
 import { generatePuzzle } from './utils/puzzleGenerator';
 import { sound } from './utils/sound';
 import {
@@ -65,6 +65,9 @@ export const App: React.FC = () => {
   // 2. Active Theme ('teenieping' default)
   const [currentTheme, setCurrentTheme] = useState<GameTheme>('teenieping');
 
+  // 놀이 종류 (틀린색찾기 / 틀린그림찾기). 틀린색찾기는 티니핑 테마에만 있다
+  const [playMode, setPlayMode] = useState<PlayMode>('color');
+
   // 3. Game Progression State
   const [stage, setStage] = useState(1);
   const [round, setRound] = useState(1);
@@ -112,15 +115,15 @@ export const App: React.FC = () => {
   }, []);
 
   // Load new puzzle
-  const loadPuzzle = useCallback((newStage: number, newRound: number, theme: GameTheme) => {
-    const newPuzzle = generatePuzzle(newStage, newRound, theme);
+  const loadPuzzle = useCallback((newStage: number, newRound: number, theme: GameTheme, mode: PlayMode = playMode) => {
+    const newPuzzle = generatePuzzle(newStage, newRound, theme, mode);
     setPuzzle(newPuzzle);
     setTimeLeft(getStageTime(newStage));
     setIsTimerRunning(true);
     setIsAnswerMode(false);
     setHintsLeft(HINTS_PER_ROUND);
     clearHint();
-  }, [clearHint]);
+  }, [clearHint, playMode]);
 
   // 힌트 버튼: 대략적인 위치를 잠깐 보여준다
   const handleHint = () => {
@@ -178,6 +181,14 @@ export const App: React.FC = () => {
     loadPuzzle(stage, round, theme);
   };
 
+  // 놀이 종류 바꾸기: 같은 라운드를 하트 5개로 새로 시작한다
+  const handleChangeMode = (mode: PlayMode) => {
+    if (mode === playMode) return;
+    setPlayMode(mode);
+    setHearts(MAX_HEARTS);
+    loadPuzzle(stage, round, currentTheme, mode);
+  };
+
   // Miss Click Penalty (Decrements heart; if 0 -> Answer Key mode!)
   const handleMissClick = () => {
     if (isAnswerMode) return;
@@ -198,30 +209,23 @@ export const App: React.FC = () => {
     if (isAnswerMode) return;
     sound.playCorrect();
 
-    setPuzzle(prev => {
-      const nextDiffs = prev.differences.map(d =>
-        d.id === foundDiff.id ? { ...d, found: true } : d
-      );
+    const nextDiffs = puzzle.differences.map(d =>
+      d.id === foundDiff.id ? { ...d, found: true } : d
+    );
+    setPuzzle({ ...puzzle, differences: nextDiffs });
 
-      const allFound = nextDiffs.every(d => d.found);
-      if (allFound) {
-        setIsTimerRunning(false);
-        fireConfetti();
-
-        setTimeout(() => {
-          if (round >= ROUNDS_PER_STAGE) {
-            handleStageClear();
-          } else {
-            handleRoundClear();
-          }
-        }, 600);
-      }
-
-      return {
-        ...prev,
-        differences: nextDiffs,
-      };
-    });
+    // setPuzzle 안에서 처리하면 개발 모드에서 두 번 실행되어 도장이 2개씩 찍힌다
+    if (nextDiffs.every(d => d.found)) {
+      setIsTimerRunning(false);
+      fireConfetti();
+      setTimeout(() => {
+        if (round >= ROUNDS_PER_STAGE) {
+          handleStageClear();
+        } else {
+          handleRoundClear();
+        }
+      }, 600);
+    }
   };
 
   // Round Clear
@@ -348,6 +352,8 @@ export const App: React.FC = () => {
         differencesLeft={differencesLeft}
         currentTheme={currentTheme}
         onChangeTheme={handleChangeTheme}
+        playMode={playMode}
+        onChangeMode={handleChangeMode}
         activeUser={activeUser}
         onSwitchUser={handleSwitchUser}
         onOpenStageSelect={() => setShowStageSelect(true)}

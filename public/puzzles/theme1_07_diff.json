@@ -1,0 +1,38 @@
+{
+  "id": "theme1_07_diff",
+  "theme": "teenieping",
+  "title": "크리스탈 동굴 탐험",
+  "stage": 2,
+  "source": "assets/theme1_07_crystal_cave.jpg",
+  "edited": "public/assets/theme1_07_crystal_cave_diff.jpg",
+  "imageA": "assets/pairs/theme1_07_a.jpg",
+  "imageB": "assets/pairs/theme1_07_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 1, "y": 9, "w": 24.5, "h": 27 },
+      "target": "왼쪽 위 사다리 앞에 초록색 아기 박쥐가 나타났어요!",
+      "change": "왼쪽 위 사다리 앞에 초록색 아기 박쥐가 나타났어요!"
+    },
+    {
+      "box": { "x": 32.5, "y": 11.8, "w": 15.7, "h": 26 },
+      "target": "가운데 파란 수정이 황금빛 노란색으로 변했어요!",
+      "change": "가운데 파란 수정이 황금빛 노란색으로 변했어요!"
+    },
+    {
+      "box": { "x": 67.8, "y": 18.5, "w": 7.1, "h": 11.7 },
+      "target": "보물상자 옆 요정의 탐험 모자가 분홍색으로 바뀌었어요!",
+      "change": "보물상자 옆 요정의 탐험 모자가 분홍색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 17.5, "y": 52.4, "w": 15.1, "h": 21.5 },
+      "target": "맨 앞 요정이 든 지팡이 랜턴 불빛이 하늘색으로 변했어요!",
+      "change": "맨 앞 요정이 든 지팡이 랜턴 불빛이 하늘색으로 변했어요!"
+    },
+    {
+      "box": { "x": 47.5, "y": 84.6, "w": 18.1, "h": 15.4 },
+      "target": "아래쪽 물 위의 작은 수정 섬이 사라지고 물결만 남았어요!",
+      "change": "아래쪽 물 위의 작은 수정 섬이 사라지고 물결만 남았어요!"
+    }
+  ]
+}

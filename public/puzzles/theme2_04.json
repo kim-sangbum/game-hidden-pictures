@@ -1,0 +1,38 @@
+{
+  "id": "theme2_04",
+  "theme": "heroes",
+  "title": "신사임당의 살아있는 화폭",
+  "stage": 1,
+  "source": "assets/theme2_04_shinsaimdang_garden.jpg",
+  "edited": "work/edited/theme2_04.png",
+  "imageA": "assets/pairs/theme2_04_a.jpg",
+  "imageB": "assets/pairs/theme2_04_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 33.5, "y": 20, "w": 6, "h": 8 },
+      "target": "위쪽 나무 탁자 위 흰색·파랑 무늬 도자기",
+      "change": "무늬는 그대로 두고 도자기 색을 노란색으로"
+    },
+    {
+      "box": { "x": 10, "y": 27, "w": 8, "h": 8 },
+      "target": "왼쪽 돌 석등 꼭대기",
+      "change": "석등 위에 작은 빨간 새가 앉았어요!"
+    },
+    {
+      "box": { "x": 25, "y": 46.5, "w": 8.5, "h": 10.5 },
+      "target": "가운데 왼쪽에 떠 있는 큰 둥근 수박",
+      "change": "같은 크기의 노란 참외(흰 줄무늬)로"
+    },
+    {
+      "box": { "x": 85, "y": 36.5, "w": 7.5, "h": 6 },
+      "target": "오른쪽 방 안 선반 위 초록 찻주전자",
+      "change": "찻주전자만 없애고 뒤의 선반과 벽을 자연스럽게 채우기 (옆의 작은 찻잔은 그대로)"
+    },
+    {
+      "box": { "x": 81.5, "y": 93, "w": 6, "h": 6.5 },
+      "target": "오른쪽 아래 연못의 흰 연꽃 하나",
+      "change": "분홍 연꽃으로"
+    }
+  ]
+}

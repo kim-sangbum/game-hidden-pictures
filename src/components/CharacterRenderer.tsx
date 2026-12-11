@@ -1,6 +1,7 @@
 import React from 'react';
 import { CharacterItem } from '../types';
 import { StickerRenderer } from '../utils/stickers';
+import { assetUrl } from '../utils/assetUrl';
 
 interface CharacterRendererProps {
   character: CharacterItem;
@@ -42,7 +43,7 @@ export const CharacterRenderer: React.FC<CharacterRendererProps> = ({
         <div
           className="w-full h-full rounded-2xl shadow-md border-2 border-white/90 bg-white/40 overflow-hidden transform hover:scale-105 transition-transform"
           style={{
-            backgroundImage: `url(${character.spriteSheet})`,
+            backgroundImage: `url(${assetUrl(character.spriteSheet)})`,
             backgroundPosition: character.cropStyle.backgroundPosition,
             backgroundSize: character.cropStyle.backgroundSize,
             backgroundRepeat: 'no-repeat',

@@ -1,0 +1,38 @@
+{
+  "id": "theme2_17",
+  "theme": "heroes",
+  "title": "정약용의 거중기 건설 현장",
+  "stage": 4,
+  "source": "assets/theme2_17_jeongyangyong_geojunggi.jpg",
+  "edited": "work/edited/theme2_17.png",
+  "imageA": "assets/pairs/theme2_17_a.jpg",
+  "imageB": "assets/pairs/theme2_17_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 31.1, "y": 5.7, "w": 11.1, "h": 16.7 },
+      "target": "왼쪽 위 망치를 든 요정",
+      "change": "요정만 없애고 뒤의 성벽과 하늘을 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 89.2, "y": 19.2, "w": 10, "h": 22.3 },
+      "target": "오른쪽 위 파란 깃발",
+      "change": "초록 깃발로 (무늬는 그대로)"
+    },
+    {
+      "box": { "x": 0, "y": 57.8, "w": 9.3, "h": 20.4 },
+      "target": "왼쪽 아래 나무 항아리",
+      "change": "초록 항아리로"
+    },
+    {
+      "box": { "x": 34.3, "y": 63.5, "w": 10.3, "h": 14.1 },
+      "target": "왼쪽 수레 위 빨간 벽돌 더미",
+      "change": "파란 벽돌로"
+    },
+    {
+      "box": { "x": 47.9, "y": 79.1, "w": 12.3, "h": 20.4 },
+      "target": "아래쪽 앞의 흰 소",
+      "change": "갈색 소로"
+    }
+  ]
+}

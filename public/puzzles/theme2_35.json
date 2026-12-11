@@ -1,0 +1,48 @@
+{
+  "id": "theme2_35",
+  "theme": "heroes",
+  "title": "전봉준의 대나무 숲",
+  "stage": 7,
+  "source": "assets/theme2_35_jeonbongjun_golden_bamboo.jpg",
+  "edited": "work/edited/theme2_35.png",
+  "imageA": "assets/pairs/theme2_35_a.jpg",
+  "imageB": "assets/pairs/theme2_35_b.jpg",
+  "status": "proposed",
+  "changes": [
+    {
+      "box": { "x": 2, "y": 38, "w": 11, "h": 15 },
+      "target": "왼쪽 위 대나무 숲의 꿩",
+      "change": "꿩만 없애기"
+    },
+    {
+      "box": { "x": 40.5, "y": 23.5, "w": 3.5, "h": 8 },
+      "target": "위쪽 가운데 작은 돌탑",
+      "change": "돌탑만 없애기"
+    },
+    {
+      "box": { "x": 4, "y": 63, "w": 4.5, "h": 10 },
+      "target": "왼쪽 아래 토끼",
+      "change": "토끼만 없애기"
+    },
+    {
+      "box": { "x": 13.5, "y": 58.5, "w": 6, "h": 15 },
+      "target": "왼쪽 돌무더기 위 등 두 개",
+      "change": "등 불빛을 파란색으로"
+    },
+    {
+      "box": { "x": 61, "y": 72, "w": 5.5, "h": 10 },
+      "target": "가운데 아래 초록 잎 요정",
+      "change": "요정만 없애기"
+    },
+    {
+      "box": { "x": 63.5, "y": 62, "w": 7, "h": 9 },
+      "target": "오른쪽 풍물패의 북",
+      "change": "초록 북으로"
+    },
+    {
+      "box": { "x": 77, "y": 66.5, "w": 6.5, "h": 17 },
+      "target": "오른쪽 볏단 하나",
+      "change": "그 볏단만 없애기"
+    }
+  ]
+}

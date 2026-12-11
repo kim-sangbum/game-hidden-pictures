@@ -1,0 +1,38 @@
+{
+  "id": "theme2_22",
+  "theme": "heroes",
+  "title": "방정환의 선물 공장",
+  "stage": 5,
+  "source": "assets/theme2_22_bangjeonghwan_toy_airship.jpg",
+  "edited": "work/edited/theme2_22_합침.png",
+  "imageA": "assets/pairs/theme2_22_a.jpg",
+  "imageB": "assets/pairs/theme2_22_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 4.5, "y": 3.8, "w": 6.4, "h": 10.3 },
+      "target": "왼쪽 위 빨간 풍선",
+      "change": "파란 풍선으로"
+    },
+    {
+      "box": { "x": 54.5, "y": 22, "w": 6.5, "h": 9.5 },
+      "target": "비행선 갑판 위 선물 더미의 맨 위 초록 상자",
+      "change": "상자 색을 노란색으로 (분홍 리본은 그대로)"
+    },
+    {
+      "box": { "x": 83.5, "y": 58.7, "w": 12.4, "h": 12.1 },
+      "target": "오른쪽 구름 위 금색 나팔",
+      "change": "나팔만 없애기"
+    },
+    {
+      "box": { "x": 50.8, "y": 70.7, "w": 10.7, "h": 16.1 },
+      "target": "가운데 아래 흔들목마 호랑이 장난감",
+      "change": "흰 호랑이로 (검은 줄무늬는 그대로)"
+    },
+    {
+      "box": { "x": 87.5, "y": 71.2, "w": 10.7, "h": 19.3 },
+      "target": "오른쪽 아래 빨간 리본 선물 상자",
+      "change": "리본을 초록색으로"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "theme2_25",
+  "theme": "heroes",
+  "title": "문무대왕의 해저 릉",
+  "stage": 5,
+  "source": "assets/theme2_25_munmu_underwater_palace.jpg",
+  "edited": "work/edited/theme2_25.png",
+  "imageA": "assets/pairs/theme2_25_a.jpg",
+  "imageB": "assets/pairs/theme2_25_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 16.5, "y": 21.8, "w": 10.2, "h": 12.1 },
+      "target": "왼쪽 위 왕관 쓴 바다거북",
+      "change": "거북만 없애고 바닷물을 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 67.1, "y": 30.2, "w": 8.2, "h": 15.2 },
+      "target": "오른쪽 용이 쥔 금색 구슬",
+      "change": "빨간 구슬로"
+    },
+    {
+      "box": { "x": 86, "y": 15.5, "w": 6.2, "h": 16 },
+      "target": "오른쪽 위 분홍 해파리",
+      "change": "초록 해파리로"
+    },
+    {
+      "box": { "x": 52, "y": 70.8, "w": 7, "h": 8.4 },
+      "target": "가운데 아래 초록 물고기",
+      "change": "보라색 물고기로 바뀌었어요"
+    },
+    {
+      "box": { "x": 3.7, "y": 74.4, "w": 10.5, "h": 19.9 },
+      "target": "왼쪽 아래 왕관이 든 보물 상자",
+      "change": "상자 나무 색을 빨간색으로"
+    }
+  ]
+}

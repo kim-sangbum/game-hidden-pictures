@@ -1,0 +1,48 @@
+{
+  "id": "theme2_29",
+  "theme": "heroes",
+  "title": "강감찬의 별똥별 마법",
+  "stage": 6,
+  "source": "assets/theme2_29_ganggamchan_meteor_fortress.jpg",
+  "edited": "work/edited/theme2_29.png",
+  "imageA": "assets/pairs/theme2_29_a.jpg",
+  "imageB": "assets/pairs/theme2_29_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 12.5, "y": 7.8, "w": 12, "h": 10.8 },
+      "target": "왼쪽 위 달 그림 파란 깃발",
+      "change": "빨간 깃발로 (달 그림은 그대로)"
+    },
+    {
+      "box": { "x": 25.1, "y": 13.6, "w": 6.7, "h": 7.7 },
+      "target": "왼쪽 위 하늘을 나는 흰 비둘기",
+      "change": "비둘기만 없애기"
+    },
+    {
+      "box": { "x": 62.8, "y": 15.8, "w": 6.7, "h": 9.5 },
+      "target": "하늘의 큰 노란 별똥별 머리",
+      "change": "빨간 별로"
+    },
+    {
+      "box": { "x": 61.1, "y": 45.7, "w": 5.7, "h": 7.2 },
+      "target": "멀리 들판의 빨간 천막",
+      "change": "초록 천막으로"
+    },
+    {
+      "box": { "x": 79.1, "y": 42.6, "w": 7.7, "h": 12.1 },
+      "target": "오른쪽 성벽 위 횃불",
+      "change": "횃불 불꽃을 파란색으로"
+    },
+    {
+      "box": { "x": 15, "y": 81, "w": 5.9, "h": 8.5 },
+      "target": "왼쪽 아래 병사의 둥근 별 방패",
+      "change": "빨간 방패로 (별은 그대로)"
+    },
+    {
+      "box": { "x": 27.8, "y": 85.5, "w": 6.4, "h": 9.4 },
+      "target": "아래 가운데 화살이 꽂힌 나무통",
+      "change": "파란 통으로"
+    }
+  ]
+}

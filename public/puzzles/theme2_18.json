@@ -1,0 +1,38 @@
+{
+  "id": "theme2_18",
+  "theme": "heroes",
+  "title": "황진이의 물결 가야금",
+  "stage": 4,
+  "source": "assets/theme2_18_hwangjini_gayageum_pavilion.jpg",
+  "edited": "work/edited/theme2_18.png",
+  "imageA": "assets/pairs/theme2_18_a.jpg",
+  "imageB": "assets/pairs/theme2_18_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 16, "y": 0, "w": 8.8, "h": 14 },
+      "target": "왼쪽 위 하늘의 초승달",
+      "change": "둥근 보름달로"
+    },
+    {
+      "box": { "x": 16, "y": 53.6, "w": 7.9, "h": 18.3 },
+      "target": "왼쪽에서 뛰어오르는 주황 잉어",
+      "change": "파란 잉어로"
+    },
+    {
+      "box": { "x": 6.1, "y": 64.6, "w": 8.5, "h": 20.9 },
+      "target": "왼쪽 아래 나무 등",
+      "change": "등의 불빛을 파란색으로"
+    },
+    {
+      "box": { "x": 75.5, "y": 60.9, "w": 6.2, "h": 8.9 },
+      "target": "오른쪽 물 위의 분홍 연꽃 하나",
+      "change": "노란 연꽃으로"
+    },
+    {
+      "box": { "x": 82.2, "y": 87.5, "w": 16.6, "h": 12 },
+      "target": "오른쪽 아래 펼친 부채",
+      "change": "초록 부채로"
+    }
+  ]
+}

@@ -90,3 +90,21 @@ npm run pair -- <ID> compose   # 합성 + 검사
 `npm run pair -- <ID> prompt`로 만든 `work/prompts/<ID>.txt`의 내용을 안티그래비티에 그대로 붙여 넣는다.
 요청문에는 "원본을 편집하고, 크기와 구도를 유지하고, 목록에 있는 것만 바꾸라"는 규칙이 들어 있다.
 제미나이가 다른 곳까지 바꿔도 합성 단계에서 버려진다.
+
+## 테마2: Gemini 웹/앱으로 만들기 (2026-12-06~)
+
+테마2는 색 바꾸기 대신 **사람이 Gemini 웹/앱에서 부분 편집**을 받아 온다. 물건 더하기·없애기·모양 바꾸기도 할 수 있다.
+
+```bash
+npm run gemini-grid -- 05          # 원본에 10% 눈금 → work/preview/grid/theme2_05.png (위치 고르기용)
+# tools/gemini-specs.mjs 에 바꿀 곳 적기: [x, y, w, h, 무엇을, 어떻게]
+npm run gemini-plan -- 05,06       # 작업 파일 + 상자 그림 + work/preview/check_05_06.png (상자 확인)
+npm run gemini-pack -- 05 06       # work/gemini/theme2_05/ 에 원본·상자 그림·요청문·사용법
+# 사람: Gemini에 그림 2장 + 요청문 → 결과를 work/edited/theme2_05.png 로 저장
+npm run pair -- theme2_05 compose  # 합성 + 검사
+```
+
+- 바꿀 곳 개수: 1~25번 5곳, 26~50번 7곳. 사람 얼굴·태극기는 바꾸지 않는다.
+- 결과 그림이 원본의 정확히 2배 크기여도 합성할 때 줄여 맞추므로 괜찮다.
+- **그림 전체를 다시 그려 오면 쓸 수 없다.** `detect`에서 바뀐 덩어리가 그림 전체(0,0,100,100) 하나로 나오면 다시 받아 온다.
+  원본과 상자 그림을 함께 주고 "부분 편집만"을 강조하면 구도가 맞게 온다 (theme2_02에서 확인).

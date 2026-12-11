@@ -1,0 +1,38 @@
+{
+  "id": "theme1_09_diff",
+  "theme": "teenieping",
+  "title": "민들레 비행",
+  "stage": 2,
+  "source": "assets/theme1_09_dandelion_flight.jpg",
+  "edited": "public/assets/theme1_09_dandelion_flight_diff.jpg",
+  "imageA": "assets/pairs/theme1_09_a.jpg",
+  "imageB": "assets/pairs/theme1_09_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 19.5, "y": 14, "w": 8.1, "h": 13 },
+      "target": "왼쪽 위 구름 위에 있던 돛단배가 사라졌어요!",
+      "change": "왼쪽 위 구름 위에 있던 돛단배가 사라졌어요!"
+    },
+    {
+      "box": { "x": 81.5, "y": 1.5, "w": 5.7, "h": 13 },
+      "target": "오른쪽 위 등대의 빨간 줄무늬와 지붕이 하늘색으로 바뀌었어요!",
+      "change": "오른쪽 위 등대의 빨간 줄무늬와 지붕이 하늘색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 37.8, "y": 49.7, "w": 5.4, "h": 8.1 },
+      "target": "가운데 하늘을 날던 작은 나비가 사라졌어요!",
+      "change": "가운데 하늘을 날던 작은 나비가 사라졌어요!"
+    },
+    {
+      "box": { "x": 17.1, "y": 65.8, "w": 11.1, "h": 17 },
+      "target": "왼쪽 아래 큰 나뭇잎 위에 앉은 요정의 초록색 모자와 원피스가 분홍색으로 바뀌었어요!",
+      "change": "왼쪽 아래 큰 나뭇잎 위에 앉은 요정의 초록색 모자와 원피스가 분홍색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 77.1, "y": 74.3, "w": 9.7, "h": 7.7 },
+      "target": "오른쪽 아래 민들레 열기구를 탄 요정의 목도리가 빨간색에서 보라색으로 바뀌었어요!",
+      "change": "오른쪽 아래 민들레 열기구를 탄 요정의 목도리가 빨간색에서 보라색으로 바뀌었어요!"
+    }
+  ]
+}

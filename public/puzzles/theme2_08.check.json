@@ -1,0 +1,19 @@
+{
+  "size": "1376x768",
+  "editedSize": "2752x1536",
+  "outsideChangedPixels": 0,
+  "editedNoise": 35.79,
+  "boxes": [
+    { "index": 0, "changedRatio": 0.4, "spill": 45.89 },
+    { "index": 1, "changedRatio": 0.64, "spill": 103.51 },
+    { "index": 2, "changedRatio": 0.46, "spill": 39.15 },
+    { "index": 3, "changedRatio": 0.34, "spill": 47.26 },
+    { "index": 4, "changedRatio": 0.23, "spill": 28.65 }
+  ],
+  "warnings": [
+    "제미나이 그림 크기(2752x1536)가 원본(1376x768)과 달라서 맞춰 늘렸어요. 위치가 어긋났는지 확인하세요.",
+    "제미나이 그림이 원본과 전체적으로 많이 달라요(평균 차이 35.79). 구도가 밀렸을 수 있어요.",
+    "2번: 바뀐 부분이 상자 밖으로 넘친 것 같아요(경계 차이 103.51). 상자를 키워 보세요."
+  ],
+  "checkedAt": "2026-12-07T21:58:11"
+}

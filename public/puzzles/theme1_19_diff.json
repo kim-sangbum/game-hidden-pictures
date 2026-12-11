@@ -1,0 +1,38 @@
+{
+  "id": "theme1_19_diff",
+  "theme": "teenieping",
+  "title": "버섯 하우스 마을",
+  "stage": 4,
+  "source": "assets/theme1_19_mushroom_village.jpg",
+  "edited": "public/assets/theme1_19_mushroom_village_diff.jpg",
+  "imageA": "assets/pairs/theme1_19_a.jpg",
+  "imageB": "assets/pairs/theme1_19_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 15.7, "y": 2.6, "w": 9.4, "h": 12 },
+      "target": "왼쪽 위 나무에 매달린 큰 노란 별들이 사라졌어요!",
+      "change": "왼쪽 위 나무에 매달린 큰 노란 별들이 사라졌어요!"
+    },
+    {
+      "box": { "x": 1.1, "y": 88.5, "w": 7.1, "h": 9.4 },
+      "target": "왼쪽 아래 네잎클로버 위 오른쪽 무당벌레가 사라졌어요!",
+      "change": "왼쪽 아래 네잎클로버 위 오른쪽 무당벌레가 사라졌어요!"
+    },
+    {
+      "box": { "x": 40.7, "y": 80.7, "w": 9.1, "h": 13.6 },
+      "target": "아래쪽 가운데 작은 버섯의 보라색 갓이 노란색으로 바뀌었어요!",
+      "change": "아래쪽 가운데 작은 버섯의 보라색 갓이 노란색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 58.7, "y": 39, "w": 5.3, "h": 14.1 },
+      "target": "보라색 버섯집의 청록색 문이 빨간색으로 바뀌었어요!",
+      "change": "보라색 버섯집의 청록색 문이 빨간색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 89.5, "y": 42.5, "w": 5.5, "h": 7.5 },
+      "target": "오른쪽 개울 연잎 위의 분홍 연꽃이 사라졌어요!",
+      "change": "오른쪽 개울 연잎 위의 분홍 연꽃이 사라졌어요!"
+    }
+  ]
+}

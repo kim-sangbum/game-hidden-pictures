@@ -1,0 +1,38 @@
+{
+  "id": "theme1_01_diff",
+  "theme": "teenieping",
+  "title": "구름 위 놀이공원",
+  "stage": 1,
+  "source": "assets/theme1_01_cloud_amusement_park.jpg",
+  "edited": "public/assets/theme1_01_cloud_amusement_park_diff.jpg",
+  "imageA": "assets/pairs/theme1_01_a.jpg",
+  "imageB": "assets/pairs/theme1_01_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 11.1, "y": 21.6, "w": 7.4, "h": 9.9 },
+      "target": "왼쪽 구름 나무 위 별 풍선 색깔이 달라요! (노란색 ➔ 하늘색)",
+      "change": "왼쪽 구름 나무 위 별 풍선 색깔이 달라요! (노란색 ➔ 하늘색)"
+    },
+    {
+      "box": { "x": 67.5, "y": 14, "w": 7.7, "h": 13 },
+      "target": "관람차 오른쪽 위 칸 색깔이 달라요! (분홍색 ➔ 노란색)",
+      "change": "관람차 오른쪽 위 칸 색깔이 달라요! (분홍색 ➔ 노란색)"
+    },
+    {
+      "box": { "x": 58.8, "y": 68, "w": 5.4, "h": 6.8 },
+      "target": "회전목마 옆 버섯 색깔이 달라요! (파란색 ➔ 빨간색)",
+      "change": "회전목마 옆 버섯 색깔이 달라요! (파란색 ➔ 빨간색)"
+    },
+    {
+      "box": { "x": 24.8, "y": 78.8, "w": 14.4, "h": 12.1 },
+      "target": "아래쪽 젤리 곰돌이 색깔이 달라요! (초록·빨강 ➔ 보라색)",
+      "change": "아래쪽 젤리 곰돌이 색깔이 달라요! (초록·빨강 ➔ 보라색)"
+    },
+    {
+      "box": { "x": 91.8, "y": 62.7, "w": 6.4, "h": 8.1 },
+      "target": "오른쪽 구름 위 젤리빈 색깔이 달라요! (빨간색 ➔ 연두색)",
+      "change": "오른쪽 구름 위 젤리빈 색깔이 달라요! (빨간색 ➔ 연두색)"
+    }
+  ]
+}

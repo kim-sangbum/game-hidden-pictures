@@ -9,7 +9,10 @@
     "preview": "vite preview",
     "pair": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/make-pair.ps1",
     "recolor": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/recolor.ps1",
-    "export-pairs": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/export-pairs.ps1"
+    "export-pairs": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/export-pairs.ps1",
+    "gemini-grid": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/gemini-grid.ps1",
+    "gemini-plan": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/gemini-plan.ps1",
+    "gemini-pack": "node tools/gemini-pack.mjs"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",

@@ -1,0 +1,48 @@
+{
+  "id": "theme2_39",
+  "theme": "heroes",
+  "title": "정몽주의 선죽교",
+  "stage": 8,
+  "source": "assets/theme2_39_jeongmongju_seonjukgyo.jpg",
+  "edited": "work/edited/theme2_39.png",
+  "imageA": "assets/pairs/theme2_39_a.jpg",
+  "imageB": "assets/pairs/theme2_39_b.jpg",
+  "status": "proposed",
+  "changes": [
+    {
+      "box": { "x": 80.5, "y": 20.5, "w": 4.5, "h": 9.5 },
+      "target": "오른쪽 위 지붕 위의 흰 왜가리",
+      "change": "왜가리만 없애기"
+    },
+    {
+      "box": { "x": 5.5, "y": 57.5, "w": 4, "h": 9 },
+      "target": "왼쪽 책 더미 옆 파란 꽃병",
+      "change": "빨간 꽃병으로"
+    },
+    {
+      "box": { "x": 69.5, "y": 40, "w": 9.5, "h": 18 },
+      "target": "오른쪽 언덕의 분홍 매화 나무",
+      "change": "꽃을 흰색으로"
+    },
+    {
+      "box": { "x": 79.5, "y": 61.5, "w": 4, "h": 6 },
+      "target": "오른쪽 풀밭의 갈색 가방",
+      "change": "빨간 가방으로"
+    },
+    {
+      "box": { "x": 85, "y": 56.5, "w": 7.5, "h": 14 },
+      "target": "오른쪽 아래 큰 흰 왜가리",
+      "change": "회색 왜가리로 (옆의 꽃병은 그대로)"
+    },
+    {
+      "box": { "x": 34.5, "y": 86, "w": 3.5, "h": 6 },
+      "target": "아래 가운데 작은 흰 토끼",
+      "change": "토끼만 없애기"
+    },
+    {
+      "box": { "x": 66.5, "y": 85.5, "w": 4, "h": 8 },
+      "target": "오른쪽 아래 물 위의 큰 노란 등",
+      "change": "빨간 등으로"
+    }
+  ]
+}

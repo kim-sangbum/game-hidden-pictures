@@ -1,0 +1,48 @@
+{
+  "id": "theme2_31",
+  "theme": "heroes",
+  "title": "서희의 외교 담판",
+  "stage": 7,
+  "source": "assets/theme2_31_seohui_dragon_diplomacy.jpg",
+  "edited": "work/edited/theme2_31.png",
+  "imageA": "assets/pairs/theme2_31_a.jpg",
+  "imageB": "assets/pairs/theme2_31_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 15.1, "y": 6.9, "w": 6.4, "h": 6.8 },
+      "target": "왼쪽 위 하늘의 해",
+      "change": "해만 없애고 하늘을 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 23.1, "y": 34.6, "w": 9.7, "h": 11.7 },
+      "target": "왼쪽 난간 위를 나는 흰 비둘기 중 가운데 비둘기",
+      "change": "그 비둘기만 없애기"
+    },
+    {
+      "box": { "x": 77.1, "y": 20.3, "w": 5.4, "h": 9 },
+      "target": "오른쪽 처마에 매달린 초록 등",
+      "change": "빨간 등으로"
+    },
+    {
+      "box": { "x": 27.5, "y": 60.5, "w": 10, "h": 8.6 },
+      "target": "왼쪽 상 위 약과 접시",
+      "change": "약과를 초록 떡으로"
+    },
+    {
+      "box": { "x": 63.8, "y": 68, "w": 15.1, "h": 13.5 },
+      "target": "오른쪽 바닥의 초록 바둑판",
+      "change": "갈색 바둑판으로 (돌은 그대로)"
+    },
+    {
+      "box": { "x": 50, "y": 78.3, "w": 8.6, "h": 17.5 },
+      "target": "아래 가운데 난간의 수달",
+      "change": "수달만 없애기"
+    },
+    {
+      "box": { "x": 70.1, "y": 84.6, "w": 9.1, "h": 15.4 },
+      "target": "아래쪽 청자 꽃병",
+      "change": "흰 꽃병으로"
+    }
+  ]
+}

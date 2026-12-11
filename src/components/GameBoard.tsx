@@ -1,6 +1,7 @@
 import React, { useLayoutEffect, useRef, useState } from 'react';
 import { Difference, HintArea, PuzzleData } from '../types';
 import { CharacterRenderer } from './CharacterRenderer';
+import { assetUrl } from '../utils/assetUrl';
 
 interface GameBoardProps {
   puzzle: PuzzleData;
@@ -102,30 +103,20 @@ export const GameBoard: React.FC<GameBoardProps> = ({
   const boardAspectClass = puzzle.aspectRatio ? '' : 'aspect-[4/3]';
   const imageFitClass = puzzle.aspectRatio ? 'object-fill' : 'object-cover';
 
-  // Click & Touch handler for either board
+  // 마우스와 터치를 포인터 이벤트 하나로 받는다. 터치와 클릭을 따로 받으면 한 번 틀려도 하트가 2개 줄어든다
   const handleBoardInteraction = (
-    e: React.MouseEvent<HTMLDivElement> | React.TouchEvent<HTMLDivElement>,
+    e: React.PointerEvent<HTMLDivElement>,
     isRightBoard: boolean
   ) => {
     if (isAnswerMode) return; // In answer mode, board is view-only
+    if (!e.isPrimary || e.button !== 0) return; // 두 번째 손가락, 오른쪽 버튼은 무시
 
     const targetRef = isRightBoard ? rightBoardRef : leftBoardRef;
     if (!targetRef.current) return;
     const rect = targetRef.current.getBoundingClientRect();
 
-    let clientX = 0;
-    let clientY = 0;
-    if ('touches' in e) {
-      if (e.touches.length === 0) return;
-      clientX = e.touches[0].clientX;
-      clientY = e.touches[0].clientY;
-    } else {
-      clientX = e.clientX;
-      clientY = e.clientY;
-    }
-
-    const clickX = ((clientX - rect.left) / rect.width) * 100;
-    const clickY = ((clientY - rect.top) / rect.height) * 100;
+    const clickX = ((e.clientX - rect.left) / rect.width) * 100;
+    const clickY = ((e.clientY - rect.top) / rect.height) * 100;
 
     // Check hit test against unfound differences
     // Requirement 3: Allow clicking on Left or Right picture interchangeably
@@ -187,8 +178,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
         <div
           ref={leftBoardRef}
           style={boardStyle}
-          onClick={(e) => handleBoardInteraction(e, false)}
-          onTouchStart={(e) => handleBoardInteraction(e, false)}
+          onPointerDown={(e) => handleBoardInteraction(e, false)}
           className={`relative w-full ${boardAspectClass} rounded-3xl bg-gradient-to-br ${puzzle.bgGradient} shadow-xl border-4 ${
             isAnswerMode ? 'border-amber-400' : 'border-amber-200'
           } overflow-hidden cursor-pointer touch-none`}
@@ -204,7 +194,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
           {/* AI High-Definition Illustration (Left / Original) */}
           {puzzle.illustrationMode && puzzle.originalImage ? (
             <img
-              src={puzzle.originalImage}
+              src={assetUrl(puzzle.originalImage)}
               alt="원본 동화 일러스트"
               className={`w-full h-full ${imageFitClass} pointer-events-none select-none`}
             />
@@ -286,8 +276,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
         <div
           ref={rightBoardRef}
           style={boardStyle}
-          onClick={(e) => handleBoardInteraction(e, true)}
-          onTouchStart={(e) => handleBoardInteraction(e, true)}
+          onPointerDown={(e) => handleBoardInteraction(e, true)}
           className={`relative w-full ${boardAspectClass} rounded-3xl bg-gradient-to-br ${puzzle.bgGradient} shadow-xl border-4 ${
             isAnswerMode ? 'border-amber-400' : 'border-rose-200'
           } overflow-hidden cursor-pointer touch-none`}
@@ -303,7 +292,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
           {/* AI High-Definition Illustration (Right / Spot the Difference) */}
           {puzzle.illustrationMode && puzzle.diffImage ? (
             <img
-              src={puzzle.diffImage}
+              src={assetUrl(puzzle.diffImage)}
               alt="틀린 그림 찾기 일러스트"
               className={`w-full h-full ${imageFitClass} pointer-events-none select-none`}
             />
@@ -350,8 +339,11 @@ export const GameBoard: React.FC<GameBoardProps> = ({
               }}
             >
               <span className="text-xl font-black text-amber-600 drop-shadow">🌟</span>
-              <span className="absolute -bottom-5 bg-rose-500 text-white text-[9px] font-black px-1.5 py-0.5 rounded-full shadow-md whitespace-nowrap">
-                {d.description}
+              {/* 설명이 그림 밖으로 잘리지 않게 가장자리에서는 안쪽으로 붙인다. 작은 그림에서는 짧게 쓴다 */}
+              <span className={`absolute w-max max-w-[8.5rem] bg-rose-500 text-white text-[10px] leading-tight text-center break-keep font-black px-1.5 py-0.5 rounded-lg shadow-md ${
+                d.rightY > 70 ? 'bottom-full mb-0.5' : 'top-full mt-0.5'
+              } ${d.rightX > 80 ? 'right-0' : d.rightX < 20 ? 'left-0' : 'left-1/2 -translate-x-1/2'}`}>
+                {boardW >= 450 ? d.description : '정답!'}
               </span>
             </div>
           ))}

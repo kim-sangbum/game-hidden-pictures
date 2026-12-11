@@ -1,0 +1,48 @@
+{
+  "id": "theme2_40",
+  "theme": "heroes",
+  "title": "한석봉의 마법 붓",
+  "stage": 8,
+  "source": "assets/theme2_40_hanseokbong_magic_brush.jpg",
+  "edited": "work/edited/theme2_40.png",
+  "imageA": "assets/pairs/theme2_40_a.jpg",
+  "imageB": "assets/pairs/theme2_40_b.jpg",
+  "status": "proposed",
+  "changes": [
+    {
+      "box": { "x": 8.5, "y": 23, "w": 7, "h": 13 },
+      "target": "왼쪽 벽에 걸린 흰 등",
+      "change": "등만 없애기"
+    },
+    {
+      "box": { "x": 66, "y": 10, "w": 5, "h": 9 },
+      "target": "위쪽 천장에 매달린 호리병",
+      "change": "초록 호리병으로"
+    },
+    {
+      "box": { "x": 65, "y": 31, "w": 6, "h": 6 },
+      "target": "오른쪽 궤짝 위의 남색 자개 함",
+      "change": "빨간 함으로"
+    },
+    {
+      "box": { "x": 86.5, "y": 22.5, "w": 7, "h": 11 },
+      "target": "오른쪽 위 둥근 종이 등",
+      "change": "등 불빛을 파란색으로"
+    },
+    {
+      "box": { "x": 49, "y": 58.5, "w": 6.5, "h": 15 },
+      "target": "가운데 앉아 있는 주황 고양이",
+      "change": "같은 자세의 검은 고양이로"
+    },
+    {
+      "box": { "x": 30.5, "y": 83, "w": 5.5, "h": 6 },
+      "target": "아래 방석 옆의 떡",
+      "change": "떡만 없애기"
+    },
+    {
+      "box": { "x": 42.5, "y": 89, "w": 6.5, "h": 7.5 },
+      "target": "아래 가운데 초록 그릇",
+      "change": "빨간 그릇으로"
+    }
+  ]
+}

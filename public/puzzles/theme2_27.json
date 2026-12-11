@@ -1,0 +1,48 @@
+{
+  "id": "theme2_27",
+  "theme": "heroes",
+  "title": "의상대사의 부석사",
+  "stage": 6,
+  "source": "assets/theme2_27_uisang_floating_rock_temple.jpg",
+  "edited": "work/edited/theme2_27.png",
+  "imageA": "assets/pairs/theme2_27_a.jpg",
+  "imageB": "assets/pairs/theme2_27_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 41.8, "y": 40.6, "w": 5.9, "h": 10.5 },
+      "target": "왼쪽 종각 안의 초록 종",
+      "change": "금색 종으로"
+    },
+    {
+      "box": { "x": 9, "y": 54.7, "w": 7.3, "h": 18.3 },
+      "target": "왼쪽 돌담 위의 석등",
+      "change": "석등만 없애기"
+    },
+    {
+      "box": { "x": 16, "y": 73.5, "w": 4.5, "h": 6 },
+      "target": "왼쪽 돌담 위의 갈색 항아리",
+      "change": "항아리 색을 초록색으로"
+    },
+    {
+      "box": { "x": 27.3, "y": 85.9, "w": 6.5, "h": 7.4 },
+      "target": "아래 왼쪽 분홍 연꽃 그릇",
+      "change": "노란 연꽃으로"
+    },
+    {
+      "box": { "x": 33.1, "y": 87.5, "w": 9.7, "h": 11 },
+      "target": "아래 상 위의 흰 찻주전자",
+      "change": "빨간 찻주전자로"
+    },
+    {
+      "box": { "x": 54.6, "y": 80, "w": 6.8, "h": 16.4 },
+      "target": "아래 가운데 연기 나는 갈색 향로 항아리",
+      "change": "항아리 색을 파란색으로 (연기는 그대로)"
+    },
+    {
+      "box": { "x": 78.7, "y": 79.1, "w": 8.2, "h": 11.5 },
+      "target": "오른쪽 아래 다람쥐 두 마리 중 작은 다람쥐",
+      "change": "작은 다람쥐만 없애기"
+    }
+  ]
+}

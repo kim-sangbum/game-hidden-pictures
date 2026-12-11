@@ -8,6 +8,7 @@
     boxes    원본 위에 바꿀 곳 상자를 그려서 work/preview/<ID>_boxes.png 로 저장 (제안 확인용)
     prompt   제미나이에게 보낼 요청문을 만들어 work/prompts/<ID>.txt 로 저장
     detect   원본과 제미나이 그림을 비교해 실제로 바뀐 곳을 찾아 출력
+    measure  원본과 고친 그림을 흐리게 만들어 비교해, 상자마다 실제로 바뀐 범위와 그 밖에 바뀐 곳을 출력
     compose  (기본) 정한 상자 부분만 원본에 합성해 짝 그림을 만들고 검사 결과를 저장
 
   입력: public/puzzles/<ID>.json
@@ -15,7 +16,7 @@
 #>
 param(
   [Parameter(Mandatory = $true, Position = 0)][string]$Id,
-  [Parameter(Position = 1)][ValidateSet('compose', 'detect', 'boxes', 'prompt')][string]$Mode = 'compose'
+  [Parameter(Position = 1)][ValidateSet('compose', 'detect', 'measure', 'boxes', 'prompt')][string]$Mode = 'compose'
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
@@ -208,6 +209,66 @@ public static class Pair {
     return sb.ToString();
   }
 
+  // 가는 선이 조금 어긋난 것은 무시하도록 흐리게 만든 값 (반지름 r 평균)
+  static double[] Blur(Px p, int r) {
+    int W = p.W, H = p.H; var o = new double[W * H * 3];
+    for (int c = 0; c < 3; c++) {
+      var I = new long[(W + 1) * (H + 1)];
+      for (int y = 0; y < H; y++) { long row = 0; for (int x = 0; x < W; x++) { row += p.D[(y * W + x) * 3 + c]; I[(y + 1) * (W + 1) + x + 1] = I[y * (W + 1) + x + 1] + row; } }
+      for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) {
+        int x0 = Math.Max(0, x - r), x1 = Math.Min(W, x + r + 1), y0 = Math.Max(0, y - r), y1 = Math.Min(H, y + r + 1);
+        o[(y * W + x) * 3 + c] = (double)(I[y1 * (W + 1) + x1] - I[y0 * (W + 1) + x1] - I[y1 * (W + 1) + x0] + I[y0 * (W + 1) + x0]) / ((x1 - x0) * (y1 - y0));
+      }
+    }
+    return o;
+  }
+
+  // 상자마다 이어진 변화 덩어리 전체를 감싸는 범위를 잰다
+  public static string Measure(string src, string edited, double[] bx, double[] by, double[] bw, double[] bh, double limit) {
+    var S = Px.Load(src, 0, 0); var E = Px.Load(edited, S.W, S.H);
+    var a = Blur(S, 3); var b = Blur(E, 3);
+    const int CS = 4; int gw = S.W / CS, gh = S.H / CS;
+    var m = new bool[gw * gh];
+    for (int gy = 0; gy < gh; gy++) for (int gx = 0; gx < gw; gx++) {
+      int i = ((gy * CS + 2) * S.W + gx * CS + 2) * 3;
+      m[gy * gw + gx] = Math.Abs(a[i] - b[i]) + Math.Abs(a[i + 1] - b[i + 1]) + Math.Abs(a[i + 2] - b[i + 2]) > limit;
+    }
+    var seen = new bool[gw * gh]; var found = new List<double[]>(); int n = bx.Length;
+    var u = new double[n][];
+    for (int s = 0; s < m.Length; s++) {
+      if (!m[s] || seen[s]) continue;
+      var q = new Queue<int>(); q.Enqueue(s); seen[s] = true; int cnt = 0, minx = gw, miny = gh, maxx = 0, maxy = 0; var inBox = new int[n];
+      while (q.Count > 0) {
+        int c = q.Dequeue(), cx = c % gw, cy = c / gw; cnt++;
+        minx = Math.Min(minx, cx); maxx = Math.Max(maxx, cx); miny = Math.Min(miny, cy); maxy = Math.Max(maxy, cy);
+        double px = (cx + 0.5) * CS * 100 / S.W, py = (cy + 0.5) * CS * 100 / S.H;
+        for (int k = 0; k < n; k++) if (px >= bx[k] && px <= bx[k] + bw[k] && py >= by[k] && py <= by[k] + bh[k]) inBox[k]++;
+        for (int dy = -2; dy <= 2; dy++) for (int dx = -2; dx <= 2; dx++) {
+          int nx = cx + dx, ny = cy + dy; if (nx < 0 || ny < 0 || nx >= gw || ny >= gh) continue;
+          int ni = ny * gw + nx; if (m[ni] && !seen[ni]) { seen[ni] = true; q.Enqueue(ni); }
+        }
+      }
+      if (cnt < 5) continue;
+      double x0 = minx * CS * 100.0 / S.W, y0 = miny * CS * 100.0 / S.H, x1 = (maxx + 1) * CS * 100.0 / S.W, y1 = (maxy + 1) * CS * 100.0 / S.H;
+      bool used = false;
+      for (int k = 0; k < n; k++) if (inBox[k] >= 3) {
+        used = true;
+        if (u[k] == null) u[k] = new double[] { x0, y0, x1, y1, cnt };
+        else { u[k][0] = Math.Min(u[k][0], x0); u[k][1] = Math.Min(u[k][1], y0); u[k][2] = Math.Max(u[k][2], x1); u[k][3] = Math.Max(u[k][3], y1); u[k][4] += cnt; }
+      }
+      if (!used && cnt >= 12) found.Add(new double[] { x0, y0, x1, y1, cnt });
+    }
+    var sb = new StringBuilder();
+    for (int k = 0; k < n; k++) {
+      sb.AppendFormat("{0}번 상자 {1},{2},{3},{4} -> ", k + 1, F(bx[k]), F(by[k]), F(bw[k]), F(bh[k]));
+      if (u[k] == null) sb.Append("바뀐 것 없음\n");
+      else sb.AppendFormat("{0},{1},{2},{3} ({4}칸)\n", F(u[k][0]), F(u[k][1]), F(u[k][2] - u[k][0]), F(u[k][3] - u[k][1]), u[k][4]);
+    }
+    found.Sort((p, r) => r[4].CompareTo(p[4]));
+    for (int i = 0; i < Math.Min(14, found.Count); i++) sb.AppendFormat("  상자 밖: {0},{1},{2},{3} ({4}칸)\n", F(found[i][0]), F(found[i][1]), F(found[i][2] - found[i][0]), F(found[i][3] - found[i][1]), found[i][4]);
+    return sb.ToString();
+  }
+
   public static void DrawBoxes(string src, string outPng, double[] bx, double[] by, double[] bw, double[] bh) {
     using (var img = new Bitmap(src))
     using (var bmp = new Bitmap(img.Width, img.Height, PixelFormat.Format24bppRgb))
@@ -296,6 +357,9 @@ switch ($Mode) {
   }
   'detect' {
     Write-Host ([Pair]::Detect($src, (Get-EditedPath)))
+  }
+  'measure' {
+    Write-Host ([Pair]::Measure($src, (Get-EditedPath), $bx, $by, $bw, $bh, 60))
   }
   'compose' {
     $edited = Get-EditedPath

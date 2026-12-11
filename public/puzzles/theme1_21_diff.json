@@ -1,0 +1,38 @@
+{
+  "id": "theme1_21_diff",
+  "theme": "teenieping",
+  "title": "팝콘 화산",
+  "stage": 5,
+  "source": "assets/theme1_21_popcorn_volcano.jpg",
+  "edited": "public/assets/theme1_21_popcorn_volcano_diff.jpg",
+  "imageA": "assets/pairs/theme1_21_a.jpg",
+  "imageB": "assets/pairs/theme1_21_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 12.5, "y": 7.8, "w": 9.4, "h": 17.9 },
+      "target": "분홍색 솜사탕 장식이 주황색으로 바뀌었어요!",
+      "change": "분홍색 솜사탕 장식이 주황색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 86.1, "y": 11.8, "w": 6.1, "h": 5.9 },
+      "target": "오른쪽 하늘의 빨간 깃발이 파란색으로 바뀌었어요!",
+      "change": "오른쪽 하늘의 빨간 깃발이 파란색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 24.8, "y": 36.8, "w": 11.4, "h": 14.8 },
+      "target": "물레방아 위 요정의 노란 옷이 보라색으로 바뀌었어요!",
+      "change": "물레방아 위 요정의 노란 옷이 보라색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 16.5, "y": 85.9, "w": 7.4, "h": 13 },
+      "target": "바닥을 청소하는 요정의 빨간 옷이 초록색으로 바뀌었어요!",
+      "change": "바닥을 청소하는 요정의 빨간 옷이 초록색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 79.8, "y": 66.3, "w": 11.7, "h": 14.4 },
+      "target": "오른쪽 아래 과자 가게 지붕이 하늘색에서 분홍색으로 바뀌었어요!",
+      "change": "오른쪽 아래 과자 가게 지붕이 하늘색에서 분홍색으로 바뀌었어요!"
+    }
+  ]
+}

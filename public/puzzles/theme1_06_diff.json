@@ -1,0 +1,38 @@
+{
+  "id": "theme1_06_diff",
+  "theme": "teenieping",
+  "title": "찻잔 목욕탕",
+  "stage": 2,
+  "source": "assets/theme1_06_teacup_bath.jpg",
+  "edited": "public/assets/theme1_06_teacup_bath_diff.jpg",
+  "imageA": "assets/pairs/theme1_06_a.jpg",
+  "imageB": "assets/pairs/theme1_06_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 20.8, "y": 27, "w": 7.4, "h": 12.1 },
+      "target": "왼쪽 위 요정이 들고 있는 수건 색깔이 민트색으로 바뀌었어요!",
+      "change": "왼쪽 위 요정이 들고 있는 수건 색깔이 민트색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 62.8, "y": 33.7, "w": 7.4, "h": 8.6 },
+      "target": "거품 목욕 중인 오른쪽 아기 오리가 하늘색으로 변했어요!",
+      "change": "거품 목욕 중인 오른쪽 아기 오리가 하늘색으로 변했어요!"
+    },
+    {
+      "box": { "x": 47.8, "y": 50.2, "w": 7.1, "h": 8.1 },
+      "target": "찻잔 앞쪽 거품 위에 있던 딸기 조각 하나가 사라졌어요!",
+      "change": "찻잔 앞쪽 거품 위에 있던 딸기 조각 하나가 사라졌어요!"
+    },
+    {
+      "box": { "x": 35.1, "y": 78.8, "w": 8.4, "h": 9 },
+      "target": "조개껍질 접시 위의 비누가 노란색으로 바뀌었어요!",
+      "change": "조개껍질 접시 위의 비누가 노란색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 73.8, "y": 70.3, "w": 9.4, "h": 13.5 },
+      "target": "오른쪽 아래 작은 병을 든 요정의 원피스가 보라색이 되었어요!",
+      "change": "오른쪽 아래 작은 병을 든 요정의 원피스가 보라색이 되었어요!"
+    }
+  ]
+}

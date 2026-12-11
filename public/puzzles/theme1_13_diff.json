@@ -1,0 +1,38 @@
+{
+  "id": "theme1_13_diff",
+  "theme": "teenieping",
+  "title": "토마토 농장 수확",
+  "stage": 3,
+  "source": "assets/theme1_13_tomato_harvest.jpg",
+  "edited": "public/assets/theme1_13_tomato_harvest_diff.jpg",
+  "imageA": "assets/pairs/theme1_13_a.jpg",
+  "imageB": "assets/pairs/theme1_13_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 0.5, "y": 27.9, "w": 11.1, "h": 14.8 },
+      "target": "왼쪽 덩굴의 노란 토마토가 빨간색으로 변했어요!",
+      "change": "왼쪽 덩굴의 노란 토마토가 빨간색으로 변했어요!"
+    },
+    {
+      "box": { "x": 52.1, "y": 39.9, "w": 8.1, "h": 9.9 },
+      "target": "가운데 팻말 아래 있던 은색 물뿌리개가 사라졌어요!",
+      "change": "가운데 팻말 아래 있던 은색 물뿌리개가 사라졌어요!"
+    },
+    {
+      "box": { "x": 91.1, "y": 51.1, "w": 6.7, "h": 9 },
+      "target": "오른쪽 정원 팻말 위에 앉아 있던 무당벌레가 사라졌어요!",
+      "change": "오른쪽 정원 팻말 위에 앉아 있던 무당벌레가 사라졌어요!"
+    },
+    {
+      "box": { "x": 7.8, "y": 77.9, "w": 9.1, "h": 17.9 },
+      "target": "왼쪽 아래 완두콩 씨앗 봉투 옆 작은 달팽이가 사라졌어요!",
+      "change": "왼쪽 아래 완두콩 씨앗 봉투 옆 작은 달팽이가 사라졌어요!"
+    },
+    {
+      "box": { "x": 70.8, "y": 73.9, "w": 16.1, "h": 16.1 },
+      "target": "오른쪽 아래 빨간 손수레가 하늘색으로 바뀌었어요!",
+      "change": "오른쪽 아래 빨간 손수레가 하늘색으로 바뀌었어요!"
+    }
+  ]
+}

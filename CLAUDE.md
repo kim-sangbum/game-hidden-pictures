@@ -21,6 +21,7 @@
 - `npm run build` — 타입 검사(`tsc`) + 빌드 → `dist/`
 - `npm run preview` — 빌드 결과 미리보기
 - 테스트·린트 도구는 아직 없다.
+- 배포: `main`에 push하면 GitHub Actions(`.github/workflows/pages.yml`)가 GitHub Pages에 올린다. 주소는 https://kim-sangbum.github.io/game-hidden-pictures/
 
 ## 기술 구성
 React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이터는 모두 브라우저 `localStorage`.
@@ -48,7 +49,14 @@ React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이�
 - `public/assets/pairs/` — 합성으로 만든 짝 그림(`<ID>_a.jpg`, `<ID>_b.jpg`)
 - `tools/make-pair.ps1` — 짝 그림 합성·검사 도구 (`npm run pair -- <ID> <모드>`)
 - `tools/recolor.ps1` — 색 바꾸기로 고친 그림 만들기 (`npm run recolor -- <ID>`). 테마1 짝 그림은 이 방식으로 만든다
-- 이미지 생성 사용량이 부족해서 제미나이는 테마2 원본 그림만 만든다. 안티그래비티에 줄 일은 `.handoff/to-antigravity.md`에 적는다
+- 테마2 짝 그림은 사용자가 Gemini 웹/앱에서 직접 만든다 (유료 API는 쓰지 않는다). 도구:
+  - `tools/gemini-specs.mjs` — 번호별 바꿀 곳 목록 (1~25번 5곳, 26~50번 7곳)
+  - `npm run gemini-grid -- 05` — 원본에 10% 눈금을 그린 그림 (`work/preview/grid/`)
+  - `npm run gemini-plan -- 05,06` — 작업 파일 + 상자 그림 + 확인용 그림 (`work/preview/check_*.png`)
+  - `npm run gemini-pack -- 05 06` — Gemini에 올릴 묶음 (`work/gemini/theme2_NN/`)
+- 테마2 원본은 끝났다. 안티그래비티는 테마1 `_diff.jpg`(게임의 "틀린그림찾기" 그림)를 만든다 (2026-12-07). 안티그래비티에 줄 일은 `.handoff/to-antigravity.md`에 적는다
+- `npm run pair -- <ID> measure` — 실제로 바뀐 범위를 잰다. 상자는 이 값에 여유를 더해 잡고, 합성 뒤 확대해서 흔적이 없는지 본다. 테마1 틀린그림찾기 그림 ID는 `theme1_NN_diff`
+- 놀이 종류(틀린색찾기/틀린그림찾기) 기획은 `design/plan.md`에 있다
 - `tools/review.html` — 짝 그림 확인 화면 (개발 서버에서 `/tools/review.html`)
 - `work/edited/` — 제미나이가 만든 고친 그림, `work/prompts/` — 제미나이 요청문
 - 짝 그림 작업 순서는 `docs/PAIR_WORKFLOW.md`를 따른다
@@ -75,7 +83,8 @@ React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이�
 - **테마1 50라운드는 짝 그림이 게임에 연결되어 있다** (2026-12-02).
   - 데이터: `src/data/pairPuzzles.json`. `npm run export-pairs`가 `public/puzzles/`에서 만든다. 짝 그림을 고치면 다시 실행한다.
   - 단계 s, 라운드 r → `theme1_{(s-1)*5+r}`. 정답은 상자(`Difference.box`)로 판정한다. 그림판은 그림 비율(`PuzzleData.aspectRatio`)에 맞춘다.
-- 테마2는 아직 짝 그림이 없다. 예전 일러스트 퍼즐 2개(`heroes_1_1`, `heroes_1_2`)를 홀수/짝수 라운드로 번갈아 쓴다.
+- 테마2는 23라운드(02, 04~21, 23~26)가 연결되어 있다 (2026-12-07). 나머지는 예전 일러스트 퍼즐 2개(`heroes_1_1`, `heroes_1_2`)를 홀수/짝수 라운드로 번갈아 쓴다.
+- 놀이 종류: `kind`가 `color`면 틀린색찾기(테마1 색 변경), `picture`면 틀린그림찾기(테마1 diff, 테마2 전부). 고른 종류가 없는 라운드는 다른 종류로 채운다.
 - `cute_animals` 테마는 일러스트 없이 스티커 무작위 퍼즐을 쓴다.
 - 정답 좌표는 그림 크기에 대한 **퍼센트(0~100)** 값이고, `radius`도 퍼센트다.
 
@@ -83,5 +92,6 @@ React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이�
 - `tools/*.ps1`은 **BOM이 있는 UTF-8**로 저장해야 한다. Windows PowerShell 5.1은 BOM이 없으면 한글을 깨뜨린다.
 - 개발 서버(Vite)는 없는 파일을 요청해도 404 대신 `index.html`을 돌려준다. fetch로 JSON을 읽을 때는 content-type을 확인한다.
 - 계정 PIN이 localStorage에 평문으로 저장된다. 가족용 로컬 게임이라 현재는 허용하지만 온라인화하면 바꿔야 한다.
-- 이미지 경로는 `/assets/...` 절대 경로다. GitHub Pages처럼 하위 경로로 배포하면 깨지므로 그때 함께 고쳐야 한다.
+- 데이터의 그림 경로는 `/assets/...`로 쓰고, 화면에 넣을 때 `assetUrl()`(`src/utils/assetUrl.ts`)로 배포 경로를 붙인다. 새로 그림을 보여 주는 곳도 꼭 `assetUrl()`을 거친다.
+- Git Bash에서 `--base=/...`처럼 `/`로 시작하는 인자를 주면 윈도우 경로로 바뀐다. `MSYS_NO_PATHCONV=1`을 붙인다.
 - 프로젝트가 OneDrive 폴더 안에 있다. `node_modules` 동기화로 느려지거나 파일이 잠길 수 있다.

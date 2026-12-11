@@ -1,0 +1,18 @@
+{
+  "id": "theme2_02",
+  "theme": "heroes",
+  "title": "단군할아버지의 신비한 숲",
+  "stage": 1,
+  "source": "assets/theme2_02_dangun_sacred_forest.jpg",
+  "edited": "work/edited/theme2_02.png",
+  "imageA": "assets/pairs/theme2_02_a.jpg",
+  "imageB": "assets/pairs/theme2_02_b.jpg",
+  "status": "composed",
+  "changes": [
+    { "box": { "x": 9, "y": 18.4, "w": 6, "h": 13 }, "target": "왼쪽 위 나무에 매달린 등", "change": "빨강·파랑 등 → 초록 등", "en": "the red-and-blue hanging lantern on the upper-left tree becomes entirely green" },
+    { "box": { "x": 77.5, "y": 21.5, "w": 3.5, "h": 13 }, "target": "오른쪽 위 두 등 중 왼쪽 등", "change": "등 없애기", "en": "remove the left one of the two red-and-blue hanging lanterns at the upper right, including its string, and fill in the leaves and background behind it" },
+    { "box": { "x": 11, "y": 75.5, "w": 9, "h": 7 }, "target": "왼쪽 아래 연못", "change": "연못에 노란 오리가 새로 생겼어요!", "en": "add one small yellow rubber duck floating on the water of the small pond at the bottom left" },
+    { "box": { "x": 86.5, "y": 35, "w": 9.5, "h": 9 }, "target": "오른쪽 오두막 지붕", "change": "짚색 지붕 → 파란 지붕 (지붕 전체)", "en": "the whole straw roof of the small hut on the right becomes blue" },
+    { "box": { "x": 83.7, "y": 80.2, "w": 7.8, "h": 11.8 }, "target": "오른쪽 아래 호리병", "change": "황토색 → 빨간색", "en": "the brown gourd bottle at the bottom right becomes a clean solid red, only inside its outline" }
+  ]
+}

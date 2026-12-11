@@ -1,0 +1,38 @@
+{
+  "id": "theme2_15",
+  "theme": "heroes",
+  "title": "윤동주의 별 헤는 밤",
+  "stage": 3,
+  "source": "assets/theme2_15_yundongju_counting_stars.jpg",
+  "edited": "work/edited/theme2_15.png",
+  "imageA": "assets/pairs/theme2_15_a.jpg",
+  "imageB": "assets/pairs/theme2_15_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 88.5, "y": 2, "w": 9.7, "h": 12.6 },
+      "target": "오른쪽 위 하늘의 노란 초승달",
+      "change": "둥근 보름달로"
+    },
+    {
+      "box": { "x": 37.1, "y": 21.2, "w": 6.7, "h": 11.7 },
+      "target": "책장 옆의 빨간 불새 장식",
+      "change": "파란 새로"
+    },
+    {
+      "box": { "x": 15.1, "y": 45.3, "w": 7.7, "h": 12.6 },
+      "target": "왼쪽 탁상시계 두 개 중 오른쪽 시계",
+      "change": "오른쪽 시계만 없애기"
+    },
+    {
+      "box": { "x": 11.1, "y": 68.9, "w": 13.1, "h": 13.5 },
+      "target": "왼쪽 아래 이불 위에서 자는 줄무늬 고양이",
+      "change": "같은 자세의 검은 고양이로"
+    },
+    {
+      "box": { "x": 79.8, "y": 86.8, "w": 7.1, "h": 13 },
+      "target": "오른쪽 아래 흰 토끼",
+      "change": "토끼만 없애고 뒤의 바닥을 자연스럽게 채우기"
+    }
+  ]
+}

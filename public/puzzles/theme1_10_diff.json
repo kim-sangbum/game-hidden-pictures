@@ -1,0 +1,38 @@
+{
+  "id": "theme1_10_diff",
+  "theme": "teenieping",
+  "title": "초승달 낚시터",
+  "stage": 2,
+  "source": "assets/theme1_10_crescent_fishing.jpg",
+  "edited": "public/assets/theme1_10_crescent_fishing_diff.jpg",
+  "imageA": "assets/pairs/theme1_10_a.jpg",
+  "imageB": "assets/pairs/theme1_10_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 1.8, "y": 6.4, "w": 16.1, "h": 17.9 },
+      "target": "왼쪽 위 밤하늘의 소용돌이 은하가 사라졌어요!",
+      "change": "왼쪽 위 밤하늘의 소용돌이 은하가 사라졌어요!"
+    },
+    {
+      "box": { "x": 25.5, "y": 12.7, "w": 11.1, "h": 11.2 },
+      "target": "맨 위 요정의 보라색 털모자가 민트색으로 바뀌었어요!",
+      "change": "맨 위 요정의 보라색 털모자가 민트색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 9.5, "y": 82.3, "w": 9.4, "h": 13.9 },
+      "target": "왼쪽 아래 낚싯줄에 걸린 노란 별이 반짝이는 하늘색 별이 되었어요!",
+      "change": "왼쪽 아래 낚싯줄에 걸린 노란 별이 반짝이는 하늘색 별이 되었어요!"
+    },
+    {
+      "box": { "x": 54.8, "y": 57.3, "w": 6.7, "h": 9 },
+      "target": "가운데 별이 담긴 은색 양동이가 주황색 양동이로 바뀌었어요!",
+      "change": "가운데 별이 담긴 은색 양동이가 주황색 양동이로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 87.1, "y": 14.5, "w": 8.4, "h": 9.9 },
+      "target": "오른쪽 위 큰 부엉이의 파란 수면 모자가 빨간색으로 바뀌었어요!",
+      "change": "오른쪽 위 큰 부엉이의 파란 수면 모자가 빨간색으로 바뀌었어요!"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "theme2_13",
+  "theme": "heroes",
+  "title": "김홍도의 마법 씨름판",
+  "stage": 3,
+  "source": "assets/theme2_13_kimhongdo_magic_ssireum.jpg",
+  "edited": "work/edited/theme2_13.png",
+  "imageA": "assets/pairs/theme2_13_a.jpg",
+  "imageB": "assets/pairs/theme2_13_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 73.8, "y": 4.7, "w": 10.8, "h": 13.1 },
+      "target": "오른쪽 위 나뭇가지 위의 주황 여우",
+      "change": "흰 여우로"
+    },
+    {
+      "box": { "x": 11.3, "y": 12.5, "w": 6.2, "h": 10 },
+      "target": "왼쪽 위 나무에 매달린 팽이",
+      "change": "팽이만 없애기"
+    },
+    {
+      "box": { "x": 9.5, "y": 47.5, "w": 10, "h": 10 },
+      "target": "왼쪽 호랑이가 쓴 밀짚모자",
+      "change": "모자만 없애기 (호랑이 머리는 자연스럽게)"
+    },
+    {
+      "box": { "x": 45, "y": 54, "w": 5.5, "h": 7 },
+      "target": "씨름하는 왼쪽 선수의 파란 샅바",
+      "change": "초록 샅바로"
+    },
+    {
+      "box": { "x": 91, "y": 49.5, "w": 8.8, "h": 18 },
+      "target": "오른쪽 나무에 걸린 바구니",
+      "change": "바구니만 없애기"
+    }
+  ]
+}

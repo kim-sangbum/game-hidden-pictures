@@ -1,0 +1,38 @@
+{
+  "id": "theme2_19",
+  "theme": "heroes",
+  "title": "이황(퇴계)의 매화나무 서당",
+  "stage": 4,
+  "source": "assets/theme2_19_yihwang_plum_seodang.jpg",
+  "edited": "work/edited/theme2_19.png",
+  "imageA": "assets/pairs/theme2_19_a.jpg",
+  "imageB": "assets/pairs/theme2_19_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 17.8, "y": 60.5, "w": 6.2, "h": 9 },
+      "target": "왼쪽 개울가의 검은 항아리",
+      "change": "빨간 항아리로"
+    },
+    {
+      "box": { "x": 29.2, "y": 58, "w": 8.7, "h": 16.7 },
+      "target": "왼쪽 앞에 앉은 하늘색 옷 학생",
+      "change": "학생 옷을 빨간색으로 (얼굴은 그대로)"
+    },
+    {
+      "box": { "x": 60.8, "y": 43.7, "w": 13.7, "h": 12.3 },
+      "target": "선생님 앞의 빨간 책상",
+      "change": "검은색 책상으로 (책과 손은 그대로)"
+    },
+    {
+      "box": { "x": 87.4, "y": 48.4, "w": 6.8, "h": 8.9 },
+      "target": "오른쪽 선반 위 주황 찻주전자",
+      "change": "파란 찻주전자로"
+    },
+    {
+      "box": { "x": 72.9, "y": 74.8, "w": 9.1, "h": 18.3 },
+      "target": "오른쪽 아래 두루미",
+      "change": "두루미만 없애고 뒤의 마당을 자연스럽게 채우기"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "theme2_16",
+  "theme": "heroes",
+  "title": "김정호의 살아있는 대동여지도",
+  "stage": 4,
+  "source": "assets/theme2_16_kimjeongho_daedongyeojido.jpg",
+  "edited": "work/edited/theme2_16.png",
+  "imageA": "assets/pairs/theme2_16_a.jpg",
+  "imageB": "assets/pairs/theme2_16_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 58.3, "y": 13, "w": 13, "h": 9 },
+      "target": "위쪽 산꼭대기의 청록색 호수",
+      "change": "빨간 호수로"
+    },
+    {
+      "box": { "x": 45.5, "y": 43.9, "w": 5.7, "h": 9 },
+      "target": "왼쪽 강 위의 작은 돛단배",
+      "change": "배만 없애고 강물을 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 0, "y": 20.3, "w": 8.2, "h": 12.6 },
+      "target": "왼쪽 위 선반 위의 삿갓",
+      "change": "빨간 삿갓으로"
+    },
+    {
+      "box": { "x": 5.5, "y": 56.9, "w": 10.7, "h": 15.7 },
+      "target": "왼쪽 아래 금색 천문 도구",
+      "change": "은색으로"
+    },
+    {
+      "box": { "x": 65, "y": 55.5, "w": 6.7, "h": 11 },
+      "target": "가운데 강 위의 돛단배",
+      "change": "돛단배가 사라졌어요"
+    }
+  ]
+}

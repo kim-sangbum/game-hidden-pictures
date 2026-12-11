@@ -1,0 +1,38 @@
+{
+  "id": "theme2_05",
+  "theme": "heroes",
+  "title": "장영실의 톱니바퀴 공방",
+  "stage": 1,
+  "source": "assets/theme2_05_jangyeongsil_workshop.jpg",
+  "edited": "work/edited/theme2_05.png",
+  "imageA": "assets/pairs/theme2_05_a.jpg",
+  "imageB": "assets/pairs/theme2_05_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 3.5, "y": 5, "w": 14.3, "h": 11.7 },
+      "target": "왼쪽 위 들보에 붙은 나무 새 조각",
+      "change": "새 조각만 없애고 뒤의 나무 들보를 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 19.7, "y": 14, "w": 12.6, "h": 20.9 },
+      "target": "왼쪽 위에 매달린 주황빛 등불",
+      "change": "등불의 불빛을 파란색으로"
+    },
+    {
+      "box": { "x": 38.5, "y": 30, "w": 9.2, "h": 16.4 },
+      "target": "가운데 받침대 위의 작은 파란 지구본",
+      "change": "지구본의 바다 색을 보라색으로"
+    },
+    {
+      "box": { "x": 48.8, "y": 64.6, "w": 8.8, "h": 16.2 },
+      "target": "가운데 아래 주황 줄무늬 고양이",
+      "change": "같은 자세의 검은 고양이로 (옆의 회색 고양이는 그대로)"
+    },
+    {
+      "box": { "x": 88.3, "y": 67.7, "w": 10.3, "h": 15.2 },
+      "target": "오른쪽 아래 둥근 금색 공",
+      "change": "파란색 공으로"
+    }
+  ]
+}

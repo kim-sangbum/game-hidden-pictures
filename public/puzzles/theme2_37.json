@@ -1,0 +1,48 @@
+{
+  "id": "theme2_37",
+  "theme": "heroes",
+  "title": "최치원의 구름 위 암자",
+  "stage": 8,
+  "source": "assets/theme2_37_choechiwon_cloud_hermitage.jpg",
+  "edited": "work/edited/theme2_37.png",
+  "imageA": "assets/pairs/theme2_37_a.jpg",
+  "imageB": "assets/pairs/theme2_37_b.jpg",
+  "status": "proposed",
+  "changes": [
+    {
+      "box": { "x": 7.5, "y": 14, "w": 5, "h": 6 },
+      "target": "왼쪽 위 바위 위의 작은 여우",
+      "change": "여우만 없애기"
+    },
+    {
+      "box": { "x": 55.5, "y": 16.5, "w": 3, "h": 11 },
+      "target": "위쪽 소나무에 매달린 풍경 두 개 중 왼쪽 풍경",
+      "change": "왼쪽 풍경만 없애기"
+    },
+    {
+      "box": { "x": 85, "y": 35.5, "w": 8, "h": 6.5 },
+      "target": "오른쪽 멀리 절벽 위 정자 지붕",
+      "change": "빨간 지붕으로"
+    },
+    {
+      "box": { "x": 50, "y": 52, "w": 3.5, "h": 9 },
+      "target": "가운데 기둥에 매달린 호리병",
+      "change": "초록 호리병으로"
+    },
+    {
+      "box": { "x": 73, "y": 48.5, "w": 7, "h": 16 },
+      "target": "오른쪽 두루미 두 마리 중 오른쪽 두루미",
+      "change": "오른쪽 두루미만 없애기"
+    },
+    {
+      "box": { "x": 24, "y": 71, "w": 5, "h": 8 },
+      "target": "왼쪽 아래 빨간 뚜껑 항아리",
+      "change": "파란 항아리로"
+    },
+    {
+      "box": { "x": 34, "y": 79.5, "w": 9.5, "h": 9 },
+      "target": "아래 가운데 파란 꽃",
+      "change": "노란 꽃으로"
+    }
+  ]
+}

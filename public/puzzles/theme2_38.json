@@ -1,0 +1,48 @@
+{
+  "id": "theme2_38",
+  "theme": "heroes",
+  "title": "이성계의 황금 활",
+  "stage": 8,
+  "source": "assets/theme2_38_yiseonggye_golden_bow.jpg",
+  "edited": "work/edited/theme2_38.png",
+  "imageA": "assets/pairs/theme2_38_a.jpg",
+  "imageB": "assets/pairs/theme2_38_b.jpg",
+  "status": "proposed",
+  "changes": [
+    {
+      "box": { "x": 4, "y": 9.5, "w": 4, "h": 7 },
+      "target": "왼쪽 위 나무 위의 작은 여우",
+      "change": "여우만 없애기"
+    },
+    {
+      "box": { "x": 8.5, "y": 22, "w": 4.5, "h": 12.5 },
+      "target": "왼쪽 위에 매달린 등불",
+      "change": "등불 빛을 파란색으로"
+    },
+    {
+      "box": { "x": 82.5, "y": 4, "w": 4, "h": 8 },
+      "target": "오른쪽 위 나뭇가지의 빨간 새",
+      "change": "파란 새로"
+    },
+    {
+      "box": { "x": 11.5, "y": 42, "w": 9.5, "h": 12 },
+      "target": "왼쪽의 알록달록한 꿩 (위쪽)",
+      "change": "꿩만 없애기"
+    },
+    {
+      "box": { "x": 25, "y": 42, "w": 5, "h": 7 },
+      "target": "말 앞쪽의 빨간 버섯",
+      "change": "파란 버섯으로"
+    },
+    {
+      "box": { "x": 88, "y": 49.5, "w": 6, "h": 13 },
+      "target": "오른쪽 주황 여우",
+      "change": "흰 여우로"
+    },
+    {
+      "box": { "x": 70, "y": 88, "w": 4, "h": 7 },
+      "target": "아래 오른쪽 청자 항아리",
+      "change": "빨간 항아리로"
+    }
+  ]
+}

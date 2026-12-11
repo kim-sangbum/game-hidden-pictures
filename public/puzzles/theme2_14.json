@@ -1,0 +1,38 @@
+{
+  "id": "theme2_14",
+  "theme": "heroes",
+  "title": "안중근 의사의 자작나무 숲",
+  "stage": 3,
+  "source": "assets/theme2_14_ahnjunggeun_birch_forest.jpg",
+  "edited": "work/edited/theme2_14.png",
+  "imageA": "assets/pairs/theme2_14_a.jpg",
+  "imageB": "assets/pairs/theme2_14_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 13, "y": 3.6, "w": 7.9, "h": 13.1 },
+      "target": "왼쪽 위 나뭇가지의 빨간 새",
+      "change": "파란 새로"
+    },
+    {
+      "box": { "x": 26.4, "y": 4.1, "w": 5.3, "h": 16.7 },
+      "target": "위쪽 가운데 나무에 매달린 등",
+      "change": "등만 없애기"
+    },
+    {
+      "box": { "x": 14.5, "y": 67.2, "w": 8.5, "h": 18.3 },
+      "target": "왼쪽 아래 흰 족제비",
+      "change": "족제비만 없애고 뒤의 눈밭을 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 85.2, "y": 49, "w": 9, "h": 14 },
+      "target": "오른쪽 흰 찻주전자와 찻잔",
+      "change": "찻주전자와 찻잔이 빨간색으로 바뀌었어요"
+    },
+    {
+      "box": { "x": 68.6, "y": 72.9, "w": 8.8, "h": 26.6 },
+      "target": "오른쪽 아래 금색 난로",
+      "change": "빨간 난로로 (불은 그대로)"
+    }
+  ]
+}

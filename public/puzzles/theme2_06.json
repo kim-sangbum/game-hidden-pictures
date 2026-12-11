@@ -1,0 +1,38 @@
+{
+  "id": "theme2_06",
+  "theme": "heroes",
+  "title": "정조대왕의 환상 행차",
+  "stage": 2,
+  "source": "assets/theme2_06_jeongjo_night_procession.jpg",
+  "edited": "work/edited/theme2_06.png",
+  "imageA": "assets/pairs/theme2_06_a.jpg",
+  "imageB": "assets/pairs/theme2_06_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 52, "y": 0, "w": 10.5, "h": 16.2 },
+      "target": "하늘 가운데 큰 분홍 연꽃 모양 불꽃",
+      "change": "초록색 불꽃으로"
+    },
+    {
+      "box": { "x": 27.3, "y": 5, "w": 12.7, "h": 14.8 },
+      "target": "위쪽 파란 호랑이 깃발",
+      "change": "깃발 천을 빨간색으로 (호랑이 그림은 그대로)"
+    },
+    {
+      "box": { "x": 16.2, "y": 45.3, "w": 10, "h": 18.8 },
+      "target": "왼쪽 가게 앞 초록 항아리",
+      "change": "빨간 항아리로"
+    },
+    {
+      "box": { "x": 87.8, "y": 49.5, "w": 7.2, "h": 17.5 },
+      "target": "오른쪽 지붕 위 흰 토끼",
+      "change": "흰 토끼만 없애고 뒤의 배경을 자연스럽게 채우기 (옆의 갈색 토끼는 그대로)"
+    },
+    {
+      "box": { "x": 81, "y": 79, "w": 5, "h": 12 },
+      "target": "오른쪽 아래 갈색 탈",
+      "change": "빨간 탈로"
+    }
+  ]
+}

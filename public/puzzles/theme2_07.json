@@ -1,0 +1,38 @@
+{
+  "id": "theme2_07",
+  "theme": "heroes",
+  "title": "유관순 열사의 무궁화 언덕",
+  "stage": 2,
+  "source": "assets/theme2_07_ryugwansun_mugunghwa_hill.jpg",
+  "edited": "work/edited/theme2_07.png",
+  "imageA": "assets/pairs/theme2_07_a.jpg",
+  "imageB": "assets/pairs/theme2_07_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 11, "y": 12.5, "w": 8, "h": 11 },
+      "target": "왼쪽 위 하늘의 흰 비둘기",
+      "change": "비둘기만 없애고 뒤의 하늘과 꽃밭을 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 92, "y": 26, "w": 8, "h": 16 },
+      "target": "오른쪽 위 족자 두 개 중 오른쪽 족자",
+      "change": "오른쪽 족자만 없애기 (왼쪽 족자는 그대로)"
+    },
+    {
+      "box": { "x": 3.5, "y": 65.8, "w": 16.4, "h": 20.2 },
+      "target": "왼쪽 아래 까치",
+      "change": "까치의 검은 깃털을 파란색으로"
+    },
+    {
+      "box": { "x": 65.5, "y": 73, "w": 6.1, "h": 6.3 },
+      "target": "오른쪽 아래 빨간 북",
+      "change": "초록색 북으로"
+    },
+    {
+      "box": { "x": 80.5, "y": 71.2, "w": 7.1, "h": 13 },
+      "target": "오른쪽 아래 큰 금색 종",
+      "change": "은색 종으로"
+    }
+  ]
+}

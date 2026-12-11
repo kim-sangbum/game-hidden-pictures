@@ -1,0 +1,38 @@
+{
+  "id": "theme2_11",
+  "theme": "heroes",
+  "title": "장보고의 해저 무역선",
+  "stage": 3,
+  "source": "assets/theme2_11_jangbogo_underwater_ship.jpg",
+  "edited": "work/edited/theme2_11.png",
+  "imageA": "assets/pairs/theme2_11_a.jpg",
+  "imageB": "assets/pairs/theme2_11_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 44.4, "y": 9.3, "w": 9.4, "h": 11 },
+      "target": "위쪽 가운데 헤엄치는 바다거북",
+      "change": "거북만 없애고 뒤의 바닷물을 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 92.7, "y": 0, "w": 6.8, "h": 11 },
+      "target": "오른쪽 위 줄무늬 물고기 두 마리 중 오른쪽 물고기",
+      "change": "오른쪽 물고기만 없애기"
+    },
+    {
+      "box": { "x": 2.3, "y": 25.5, "w": 12.6, "h": 18.8 },
+      "target": "왼쪽 위 금화가 든 보물 상자",
+      "change": "상자 나무 색을 빨간색으로"
+    },
+    {
+      "box": { "x": 10.7, "y": 53.6, "w": 8.2, "h": 14.1 },
+      "target": "왼쪽 거북 등 위의 바구니",
+      "change": "바구니만 없애기 (거북은 그대로)"
+    },
+    {
+      "box": { "x": 2, "y": 75, "w": 12.5, "h": 24.5 },
+      "target": "왼쪽 아래 보물 상자",
+      "change": "상자가 빨간색으로 바뀌었어요"
+    }
+  ]
+}

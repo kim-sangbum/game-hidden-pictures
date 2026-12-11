@@ -1,0 +1,38 @@
+{
+  "id": "theme2_08",
+  "theme": "heroes",
+  "title": "허준의 신비한 약초방",
+  "stage": 2,
+  "source": "assets/theme2_08_heojun_herbal_apothecary.jpg",
+  "edited": "work/edited/theme2_08.png",
+  "imageA": "assets/pairs/theme2_08_a.jpg",
+  "imageB": "assets/pairs/theme2_08_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 72.4, "y": 8.8, "w": 7.3, "h": 13.1 },
+      "target": "위쪽 선반의 빨간 영지버섯",
+      "change": "노란 영지버섯으로"
+    },
+    {
+      "box": { "x": 47, "y": 8, "w": 6, "h": 13 },
+      "target": "위쪽 가운데 등불",
+      "change": "등불의 불빛을 파란색으로"
+    },
+    {
+      "box": { "x": 14.5, "y": 49, "w": 12.3, "h": 17.7 },
+      "target": "왼쪽에 떠 있는 큰 흰 약탕기",
+      "change": "빨간 약탕기로 (무늬는 그대로)"
+    },
+    {
+      "box": { "x": 80.2, "y": 14, "w": 6.5, "h": 13 },
+      "target": "위쪽에 매달린 초록 약초 다발",
+      "change": "약초가 노랗게 바뀌었어요"
+    },
+    {
+      "box": { "x": 85.2, "y": 66, "w": 9.9, "h": 21.5 },
+      "target": "오른쪽 서랍 위 빨간 열매 더미",
+      "change": "노란 열매로"
+    }
+  ]
+}

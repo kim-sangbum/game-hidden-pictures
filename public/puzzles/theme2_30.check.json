@@ -1,0 +1,20 @@
+{
+  "size": "1376x768",
+  "editedSize": "1318x736",
+  "outsideChangedPixels": 0,
+  "editedNoise": 21.79,
+  "boxes": [
+    { "index": 0, "changedRatio": 0.28, "spill": 27.32 },
+    { "index": 1, "changedRatio": 0.31, "spill": 20.14 },
+    { "index": 2, "changedRatio": 0.45, "spill": 24.98 },
+    { "index": 3, "changedRatio": 0.21, "spill": 16.66 },
+    { "index": 4, "changedRatio": 0.02, "spill": 18.79 },
+    { "index": 5, "changedRatio": 0.24, "spill": 34.38 },
+    { "index": 6, "changedRatio": 0.48, "spill": 19.54 }
+  ],
+  "warnings": [
+    "제미나이 그림 크기(1318x736)가 원본(1376x768)과 달라서 맞춰 늘렸어요. 위치가 어긋났는지 확인하세요.",
+    "5번 상자 안에서 바뀐 게 거의 없어요. 제미나이가 이 부분을 안 바꿨을 수 있어요."
+  ],
+  "checkedAt": "2026-12-11T19:40:05"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "theme2_33",
+  "theme": "heroes",
+  "title": "이사부의 나무 사자",
+  "stage": 7,
+  "source": "assets/theme2_33_isabu_wooden_lions.jpg",
+  "edited": "work/edited/theme2_33.png",
+  "imageA": "assets/pairs/theme2_33_a.jpg",
+  "imageB": "assets/pairs/theme2_33_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 5.5, "y": 7.3, "w": 9.1, "h": 8.9 },
+      "target": "왼쪽 위 돛대 끝의 빨간 깃발",
+      "change": "초록 깃발로"
+    },
+    {
+      "box": { "x": 21.5, "y": 4.7, "w": 5, "h": 15.2 },
+      "target": "왼쪽 위 언덕의 등대",
+      "change": "등대만 없애고 뒤의 숲과 하늘을 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 95.3, "y": 14, "w": 4.7, "h": 7.9 },
+      "target": "오른쪽 위 돛대 끝의 빨간 깃발",
+      "change": "파란 깃발로"
+    },
+    {
+      "box": { "x": 19.2, "y": 64, "w": 6.2, "h": 14.1 },
+      "target": "왼쪽 부두 기둥에 걸린 작은 등",
+      "change": "등만 없애기"
+    },
+    {
+      "box": { "x": 74.1, "y": 53.6, "w": 6.8, "h": 13.1 },
+      "target": "오른쪽 배에 걸린 닻",
+      "change": "닻만 없애기"
+    },
+    {
+      "box": { "x": 94.4, "y": 53.6, "w": 5.6, "h": 15.2 },
+      "target": "오른쪽 배 위의 나무통",
+      "change": "파란 통으로"
+    },
+    {
+      "box": { "x": 25, "y": 85.9, "w": 6.2, "h": 8.4 },
+      "target": "아래 왼쪽 바위 웅덩이의 빨간 게",
+      "change": "파란 게로"
+    }
+  ]
+}

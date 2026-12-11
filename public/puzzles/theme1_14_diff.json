@@ -1,0 +1,38 @@
+{
+  "id": "theme1_14_diff",
+  "theme": "teenieping",
+  "title": "숲속 음악회",
+  "stage": 3,
+  "source": "assets/theme1_14_forest_concert.jpg",
+  "edited": "public/assets/theme1_14_forest_concert_diff.jpg",
+  "imageA": "assets/pairs/theme1_14_a.jpg",
+  "imageB": "assets/pairs/theme1_14_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 85.5, "y": 2.9, "w": 4.4, "h": 10.8 },
+      "target": "오른쪽 위 나무 기둥에 걸린 열쇠가 사라졌어요!",
+      "change": "오른쪽 위 나무 기둥에 걸린 열쇠가 사라졌어요!"
+    },
+    {
+      "box": { "x": 26.5, "y": 36.4, "w": 14.1, "h": 18.8 },
+      "target": "바이올린을 켜는 요정의 분홍색 드레스가 하늘색으로 바뀌었어요!",
+      "change": "바이올린을 켜는 요정의 분홍색 드레스가 하늘색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 69.8, "y": 28.3, "w": 7.1, "h": 9 },
+      "target": "나팔을 부는 요정의 파란 꽃 모자가 빨간색으로 바뀌었어요!",
+      "change": "나팔을 부는 요정의 파란 꽃 모자가 빨간색으로 바뀌었어요!"
+    },
+    {
+      "box": { "x": 10.8, "y": 73.9, "w": 11.7, "h": 15.2 },
+      "target": "다람쥐 버섯 앞 풀밭에 떨어진 황금 열쇠가 사라졌어요!",
+      "change": "다람쥐 버섯 앞 풀밭에 떨어진 황금 열쇠가 사라졌어요!"
+    },
+    {
+      "box": { "x": 83.1, "y": 62.2, "w": 6.7, "h": 12.1 },
+      "target": "부엉이 옆 풀밭에 놓인 작은 랜턴이 사라졌어요!",
+      "change": "부엉이 옆 풀밭에 놓인 작은 랜턴이 사라졌어요!"
+    }
+  ]
+}

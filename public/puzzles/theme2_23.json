@@ -1,0 +1,38 @@
+{
+  "id": "theme2_23",
+  "theme": "heroes",
+  "title": "신윤복의 달빛 놀이터",
+  "stage": 5,
+  "source": "assets/theme2_23_shinyunbok_moonlight_playground.jpg",
+  "edited": "work/edited/theme2_23.png",
+  "imageA": "assets/pairs/theme2_23_a.jpg",
+  "imageB": "assets/pairs/theme2_23_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 39.8, "y": 3.3, "w": 13.4, "h": 17.5 },
+      "target": "하늘 가운데 큰 보름달",
+      "change": "가는 초승달로"
+    },
+    {
+      "box": { "x": 19.5, "y": 31.5, "w": 8.5, "h": 11.5 },
+      "target": "왼쪽 나무에 걸린 노란 초승달 장식",
+      "change": "초승달 장식만 없애기"
+    },
+    {
+      "box": { "x": 5.1, "y": 75.2, "w": 15.4, "h": 17 },
+      "target": "왼쪽 아래 앞쪽 분홍 우산",
+      "change": "파란 우산으로"
+    },
+    {
+      "box": { "x": 51.5, "y": 72.1, "w": 9.1, "h": 17.5 },
+      "target": "가운데 아래 조끼 입은 흰 토끼 (서 있는 토끼)",
+      "change": "갈색 토끼로"
+    },
+    {
+      "box": { "x": 72.8, "y": 84.1, "w": 8.4, "h": 12.1 },
+      "target": "오른쪽 아래 주황 고양이",
+      "change": "검은 고양이로"
+    }
+  ]
+}

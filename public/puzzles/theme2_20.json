@@ -1,0 +1,38 @@
+{
+  "id": "theme2_20",
+  "theme": "heroes",
+  "title": "주몽의 빛의 화살",
+  "stage": 4,
+  "source": "assets/theme2_20_jumong_light_arrow.jpg",
+  "edited": "work/edited/theme2_20.png",
+  "imageA": "assets/pairs/theme2_20_a.jpg",
+  "imageB": "assets/pairs/theme2_20_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 24.5, "y": 1.1, "w": 12, "h": 12.6 },
+      "target": "왼쪽 위 하늘의 독수리",
+      "change": "독수리만 없애고 하늘을 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 85.5, "y": 34.1, "w": 8.4, "h": 8.1 },
+      "target": "오른쪽 바위 위의 꿩",
+      "change": "꿩만 없애기"
+    },
+    {
+      "box": { "x": 1, "y": 51.5, "w": 10.5, "h": 13.9 },
+      "target": "왼쪽 빨간 해 그림 깃발",
+      "change": "초록 깃발로 (해 그림은 그대로)"
+    },
+    {
+      "box": { "x": 47.8, "y": 81, "w": 5.4, "h": 8.1 },
+      "target": "아래 가운데 바위 사이 항아리",
+      "change": "파란 항아리로"
+    },
+    {
+      "box": { "x": 79.3, "y": 70, "w": 13.5, "h": 12.5 },
+      "target": "오른쪽 강가 거북 세 마리 중 맨 오른쪽 거북",
+      "change": "맨 오른쪽 거북만 없애기"
+    }
+  ]
+}

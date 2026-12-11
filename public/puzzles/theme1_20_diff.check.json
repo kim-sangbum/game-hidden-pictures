@@ -1,0 +1,15 @@
+{
+  "size": "1200x896",
+  "editedSize": "1200x896",
+  "outsideChangedPixels": 0,
+  "editedNoise": 23.14,
+  "boxes": [
+    { "index": 0, "changedRatio": 0.25, "spill": 12.86 },
+    { "index": 1, "changedRatio": 0.27, "spill": 23.28 },
+    { "index": 2, "changedRatio": 0.34, "spill": 23.51 },
+    { "index": 3, "changedRatio": 0.3, "spill": 18.22 },
+    { "index": 4, "changedRatio": 0.28, "spill": 24.39 }
+  ],
+  "warnings": [],
+  "checkedAt": "2026-12-07T21:55:17"
+}

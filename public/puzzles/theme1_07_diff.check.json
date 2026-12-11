@@ -1,0 +1,17 @@
+{
+  "size": "1200x896",
+  "editedSize": "1200x896",
+  "outsideChangedPixels": 0,
+  "editedNoise": 36.97,
+  "boxes": [
+    { "index": 0, "changedRatio": 0.32, "spill": 31.53 },
+    { "index": 1, "changedRatio": 0.54, "spill": 35.36 },
+    { "index": 2, "changedRatio": 0.29, "spill": 44.65 },
+    { "index": 3, "changedRatio": 0.36, "spill": 40.54 },
+    { "index": 4, "changedRatio": 0.41, "spill": 28.73 }
+  ],
+  "warnings": [
+    "제미나이 그림이 원본과 전체적으로 많이 달라요(평균 차이 36.97). 구도가 밀렸을 수 있어요."
+  ],
+  "checkedAt": "2026-12-07T21:54:59"
+}

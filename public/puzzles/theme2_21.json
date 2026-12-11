@@ -1,0 +1,38 @@
+{
+  "id": "theme2_21",
+  "theme": "heroes",
+  "title": "최무선의 불꽃 축제",
+  "stage": 5,
+  "source": "assets/theme2_21_choemuseon_firework_festival.jpg",
+  "edited": "work/edited/theme2_21.png",
+  "imageA": "assets/pairs/theme2_21_a.jpg",
+  "imageB": "assets/pairs/theme2_21_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 77.1, "y": 8.7, "w": 21.1, "h": 21.1 },
+      "target": "오른쪽 위 하늘의 하늘색 거북 불꽃",
+      "change": "분홍색 거북 불꽃으로 (모양은 그대로)"
+    },
+    {
+      "box": { "x": 22.1, "y": 28.3, "w": 9.7, "h": 12.6 },
+      "target": "왼쪽 바다 멀리 있는 작은 배 두 척 중 오른쪽 배",
+      "change": "오른쪽 배만 없애고 바다를 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 24.5, "y": 77.4, "w": 12.1, "h": 13.5 },
+      "target": "왼쪽 아래 갑판 위 금색 나팔",
+      "change": "나팔만 없애기"
+    },
+    {
+      "box": { "x": 40.5, "y": 80.5, "w": 8.4, "h": 17.9 },
+      "target": "아래 가운데 배에 걸린 닻",
+      "change": "닻만 없애기"
+    },
+    {
+      "box": { "x": 53.5, "y": 75.5, "w": 4.8, "h": 10.5 },
+      "target": "아래 가운데 기둥에 걸린 등",
+      "change": "등의 불빛을 파란색으로"
+    }
+  ]
+}

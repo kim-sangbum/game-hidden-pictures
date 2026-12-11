@@ -1,0 +1,48 @@
+{
+  "id": "theme2_26",
+  "theme": "heroes",
+  "title": "백결선생의 황금 거문고",
+  "stage": 6,
+  "source": "assets/theme2_26_baekgyeol_golden_geomungo.jpg",
+  "edited": "work/edited/theme2_26.png",
+  "imageA": "assets/pairs/theme2_26_a.jpg",
+  "imageB": "assets/pairs/theme2_26_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 64.8, "y": 2.9, "w": 10.4, "h": 10.8 },
+      "target": "초가지붕 위의 요정",
+      "change": "요정만 없애고 지붕을 자연스럽게 채우기"
+    },
+    {
+      "box": { "x": 43.1, "y": 15, "w": 5.4, "h": 14.7 },
+      "target": "처마에 매달린 빨간 고추 다발",
+      "change": "초록 고추로"
+    },
+    {
+      "box": { "x": 48.6, "y": 32.5, "w": 6, "h": 11 },
+      "target": "마루 위 바구니에 담긴 주황 감",
+      "change": "초록 사과로"
+    },
+    {
+      "box": { "x": 26.8, "y": 68.9, "w": 8.4, "h": 10.3 },
+      "target": "가운데 왼쪽 아래 흰 닭",
+      "change": "갈색 닭으로"
+    },
+    {
+      "box": { "x": 65.5, "y": 68.9, "w": 9.4, "h": 11.2 },
+      "target": "오른쪽 아래 흰색·검은색 고양이",
+      "change": "주황 고양이로"
+    },
+    {
+      "box": { "x": 77.8, "y": 56.9, "w": 7.1, "h": 21.1 },
+      "target": "오른쪽 기둥에 기대 놓은 삽",
+      "change": "삽만 없애기"
+    },
+    {
+      "box": { "x": 54.7, "y": 34.2, "w": 6, "h": 10.5 },
+      "target": "바구니 옆 그릇에 담긴 감",
+      "change": "초록 사과로 바뀌었어요"
+    }
+  ]
+}

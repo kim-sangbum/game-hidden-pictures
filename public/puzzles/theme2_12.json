@@ -1,0 +1,38 @@
+{
+  "id": "theme2_12",
+  "theme": "heroes",
+  "title": "원효대사의 깨달음 동굴",
+  "stage": 3,
+  "source": "assets/theme2_12_wonhyo_enlightenment_cave.jpg",
+  "edited": "work/edited/theme2_12.png",
+  "imageA": "assets/pairs/theme2_12_a.jpg",
+  "imageB": "assets/pairs/theme2_12_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 72.9, "y": 9.9, "w": 7.3, "h": 8.9 },
+      "target": "오른쪽 위 흰 종이학",
+      "change": "빨간 종이학으로"
+    },
+    {
+      "box": { "x": 4.6, "y": 32.3, "w": 12.3, "h": 18.8 },
+      "target": "왼쪽의 큰 노란 연꽃",
+      "change": "분홍 연꽃으로"
+    },
+    {
+      "box": { "x": 31.9, "y": 44.2, "w": 7.6, "h": 12.8 },
+      "target": "가운데 왼쪽 갈색 버섯 두 개",
+      "change": "두 버섯 모두 빨간 버섯으로"
+    },
+    {
+      "box": { "x": 16.8, "y": 67.7, "w": 6.5, "h": 11 },
+      "target": "왼쪽 아래 금색 향로",
+      "change": "초록 향로로"
+    },
+    {
+      "box": { "x": 75.5, "y": 69.5, "w": 13.5, "h": 18 },
+      "target": "오른쪽 아래 고슴도치",
+      "change": "고슴도치만 없애고 뒤의 땅과 배경을 자연스럽게 채우기"
+    }
+  ]
+}

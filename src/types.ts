@@ -1,5 +1,7 @@
 export type DiffType = 'replace' | 'color' | 'flip' | 'scale' | 'hide' | 'shift';
 export type GameTheme = 'teenieping' | 'heroes' | 'cute_animals';
+// 놀이 종류: color = 틀린색찾기, picture = 틀린그림찾기
+export type PlayMode = 'color' | 'picture';
 
 export interface Sticker {
   id: string;
