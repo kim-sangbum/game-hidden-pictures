@@ -1,5 +1,5 @@
 import React from 'react';
-import { Heart, Clock, Coins, Volume2, VolumeX, ShoppingBag, Sparkles, LogOut, User } from 'lucide-react';
+import { Heart, Clock, Coins, Volume2, VolumeX, Music, ShoppingBag, Sparkles, LogOut, User } from 'lucide-react';
 import { GameTheme, PlayMode, UserAccount } from '../types';
 
 interface HeaderHUDProps {
@@ -13,6 +13,8 @@ interface HeaderHUDProps {
   coins: number;
   soundEnabled: boolean;
   onToggleSound: () => void;
+  bgmEnabled: boolean;
+  onToggleBgm: () => void;
   onOpenShop: () => void;
   differencesLeft: number;
   currentTheme: GameTheme;
@@ -40,6 +42,8 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
   coins,
   soundEnabled,
   onToggleSound,
+  bgmEnabled,
+  onToggleBgm,
   onOpenShop,
   differencesLeft,
   currentTheme,
@@ -184,9 +188,26 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
           <button
             onClick={onToggleSound}
             className="p-1.5 md:p-2 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-600 transition"
-            title={soundEnabled ? '소리 끄기' : '소리 켜기'}
+            title={soundEnabled ? '효과음 끄기' : '효과음 켜기'}
+            aria-label={soundEnabled ? '효과음 끄기' : '효과음 켜기'}
+            aria-pressed={soundEnabled}
           >
             {soundEnabled ? <Volume2 className="w-4 h-4 md:w-5 md:h-5 text-emerald-600" /> : <VolumeX className="w-4 h-4 md:w-5 md:h-5 text-gray-400" />}
+          </button>
+
+          {/* 배경음악 켜고 끄기 (효과음과 따로) */}
+          <button
+            onClick={onToggleBgm}
+            className="relative p-1.5 md:p-2 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-600 transition"
+            title={bgmEnabled ? '배경음악 끄기' : '배경음악 켜기'}
+            aria-label={bgmEnabled ? '배경음악 끄기' : '배경음악 켜기'}
+            aria-pressed={bgmEnabled}
+          >
+            <Music className={`w-4 h-4 md:w-5 md:h-5 ${bgmEnabled ? 'text-violet-500' : 'text-gray-400'}`} />
+            {/* 꺼졌을 때 빗금 */}
+            {!bgmEnabled && (
+              <span className="absolute left-1/2 top-1/2 w-5 md:w-6 h-0.5 bg-gray-400 rounded -translate-x-1/2 -translate-y-1/2 rotate-45" />
+            )}
           </button>
         </div>
       </div>

@@ -9,6 +9,17 @@
 - 바꾼 파일: `src/App.tsx`, `src/types.ts`, `src/components/HeaderHUD.tsx`, `src/components/GameBoard.tsx`, `src/utils/puzzleGenerator.ts`, `src/data/pairPuzzles.json`
 - 데스크톱과 휴대폰 크기 브라우저 시험을 통과했고 콘솔 오류는 0건입니다.
 
+## 배경음악 구현·검증 결과 (2026-12-11, Claude)
+- **바꾼 파일:** `src/utils/sound.ts`(BgmPlayer, 효과음과 소리 장치 공유), `src/App.tsx`(켜짐 상태·localStorage·첫 입력 때 시작·곡 고르기), `src/components/HeaderHUD.tsx`(🎵 배경음악 버튼)
+- 19:55에 들어온 곡 3개(`bounce`, `hero`, `picnic`)와 단계 홀짝 곡 고르기는 그대로 두고 함께 검증했습니다.
+- **검증 (데스크톱 1440x900, 휴대폰 390x844, 콘솔 오류 0건):**
+  - [x] 첫 클릭 전에는 안 나오고, 첫 클릭 뒤 자동 재생. 🎵 버튼으로 효과음과 따로 끄고 켬. 끈 값은 다시 열어도 남음
+  - [x] 틀린색찾기 ↔ 틀린그림찾기 전환 때 다른 곡으로 바뀜 (1단계: color ↔ picnic). 빠르게 4번 바꿔도 한 곡만 남음
+  - [x] 라운드 클리어 / 다음 라운드 / 정답 보기 / 다시 시작에서 곡이 겹치지 않음 (예전 곡의 음은 0.5초 안에 끝냄)
+  - [x] 1024x768, 820x1180, 844x390, 1280x720에서도 버튼이 화면 안에 들어가고 줄이 깨지지 않음
+  - [x] 탭 숨김 → 멈춤, 돌아오면 다시 재생 (숨김 신호는 페이지 안에서 흉내 냄)
+- **알아 둘 점:** `sound.ts`의 `TRACKS`에 곡을 넣으면 `BgmTrack` 타입과 `voices` 초깃값에도 같은 이름을 넣어야 합니다.
+
 ## 부탁드릴 일: 테마1 diff 22 ~ 50 만들기 (29장)
 - 원본: `public/assets/theme1_NN_<장면이름>.jpg`
 - 저장: `public/assets/theme1_NN_<장면이름>_diff.jpg` (원본과 같은 크기)

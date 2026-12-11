@@ -2,7 +2,7 @@ import React, { useState, useEffect, useCallback, useRef } from 'react';
 import confetti from 'canvas-confetti';
 import { Difference, GameTheme, HintArea, PlayMode, PuzzleData, ShopItem, UserAccount } from './types';
 import { generatePuzzle } from './utils/puzzleGenerator';
-import { sound } from './utils/sound';
+import { bgm, sound } from './utils/sound';
 import {
   getActiveUser,
   getStoredUsers,
@@ -56,6 +56,22 @@ function makeHintArea(puzzle: PuzzleData): HintArea | null {
   return { x, y, rx, ry };
 }
 
+// localStorage에 저장한 켜짐/꺼짐 값을 읽는다 (없으면 켜짐)
+function readSetting(key: string): boolean {
+  try {
+    return localStorage.getItem(key) !== 'off';
+  } catch {
+    return true;
+  }
+}
+function saveSetting(key: string, on: boolean) {
+  try {
+    localStorage.setItem(key, on ? 'on' : 'off');
+  } catch {
+    // 저장할 수 없는 환경
+  }
+}
+
 export const App: React.FC = () => {
   // 1. Auth & User Profile State
   const [activeUser, setActiveUser] = useState<UserAccount | null>(() => getActiveUser());
@@ -82,7 +98,9 @@ export const App: React.FC = () => {
   // 5. Puzzle Data & Answer Key Mode
   const [puzzle, setPuzzle] = useState<PuzzleData>(() => generatePuzzle(1, 1, 'teenieping'));
   const [isAnswerMode, setIsAnswerMode] = useState(false);
-  const [soundEnabled, setSoundEnabled] = useState(true);
+  // 효과음과 배경음악은 따로 켜고 끈다. 고른 값은 다음에 열어도 남는다
+  const [soundEnabled, setSoundEnabled] = useState(() => readSetting('hp_sfx_enabled'));
+  const [bgmEnabled, setBgmEnabled] = useState(() => readSetting('hp_bgm_enabled'));
 
   // 힌트
   const [hintsLeft, setHintsLeft] = useState(HINTS_PER_ROUND);
@@ -138,6 +156,34 @@ export const App: React.FC = () => {
       setHint(null);
     }, HINT_SHOW_MS);
   };
+
+  // 효과음·배경음악 켜짐 상태를 소리 엔진에 알린다
+  useEffect(() => {
+    sound.enabled = soundEnabled;
+  }, [soundEnabled]);
+  useEffect(() => {
+    bgm.setEnabled(bgmEnabled);
+  }, [bgmEnabled]);
+
+  // 테마·놀이 종류·스테이지에 맞는 곡을 고른다
+  const bgmTrack = (() => {
+    const isEven = stage % 2 === 0;
+    if (currentTheme === 'heroes') return isEven ? 'bounce' : 'hero';
+    if (currentTheme === 'cute_animals') return isEven ? 'picnic' : 'bounce';
+    if (playMode === 'color') return isEven ? 'bounce' : 'color';
+    return isEven ? 'picture' : 'picnic';
+  })();
+  useEffect(() => {
+    bgm.setTrack(bgmTrack);
+  }, [bgmTrack]);
+
+  // 브라우저는 사용자가 처음 누를 때까지 소리를 막는다. 첫 클릭·터치·키 입력 때 배경음악을 시작한다
+  useEffect(() => {
+    const unlock = () => bgm.unlock();
+    const events = ['pointerdown', 'keydown', 'touchstart'] as const;
+    events.forEach(ev => window.addEventListener(ev, unlock, { once: true, capture: true }));
+    return () => events.forEach(ev => window.removeEventListener(ev, unlock, { capture: true }));
+  }, []);
 
   // Timer countdown effect
   useEffect(() => {
@@ -346,7 +392,12 @@ export const App: React.FC = () => {
         soundEnabled={soundEnabled}
         onToggleSound={() => {
           setSoundEnabled(!soundEnabled);
-          sound.enabled = !soundEnabled;
+          saveSetting('hp_sfx_enabled', !soundEnabled);
+        }}
+        bgmEnabled={bgmEnabled}
+        onToggleBgm={() => {
+          setBgmEnabled(!bgmEnabled);
+          saveSetting('hp_bgm_enabled', !bgmEnabled);
         }}
         onOpenShop={() => setShowMart(true)}
         differencesLeft={differencesLeft}
