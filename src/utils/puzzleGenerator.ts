@@ -921,6 +921,162 @@ const AI_ILLUSTRATION_PUZZLES: Record<string, IllustrationPuzzleDef> = {
       }
     ]
   },
+  'teenieping_5_2': {
+    theme: 'teenieping',
+    themeName: '크리스마스 트리하우스 🎄 (트리 오너먼트 겨울 아지트)',
+    bgGradient: 'from-rose-100 via-emerald-50 to-amber-100',
+    originalImage: '/assets/theme1_22_christmas_treehouse.jpg',
+    diffImage: '/assets/theme1_22_christmas_treehouse_diff.jpg',
+    differences: [
+      {
+        leftX: 14.5, leftY: 18.0,
+        rightX: 14.5, rightY: 18.0,
+        radius: 5.5,
+        description: '왼쪽 위 나무에 매달린 초록색 장식 방울이 하늘색으로 변했어요!'
+      },
+      {
+        leftX: 18.0, leftY: 70.0,
+        rightX: 18.0, rightY: 70.0,
+        radius: 5.5,
+        description: '왼쪽 아래 작업실 요정의 빨간 산타 모자가 초록색으로 바뀌었어요!'
+      },
+      {
+        leftX: 54.5, leftY: 50.5,
+        rightX: 54.5, rightY: 50.5,
+        radius: 6.0,
+        description: '중앙 나선형 계단 앞 빨간 카펫 위의 진저브레드 쿠키가 사라졌어요!'
+      },
+      {
+        leftX: 93.5, leftY: 8.5,
+        rightX: 93.5, rightY: 8.5,
+        radius: 6.0,
+        description: '오른쪽 위 새집의 빨간 지붕이 파란색으로 바뀌었어요!'
+      },
+      {
+        leftX: 93.5, leftY: 89.5,
+        rightX: 93.5, rightY: 89.5,
+        radius: 5.5,
+        description: '오른쪽 아래 데크 위 초록색 선물 상자가 보라색으로 변했어요!'
+      }
+    ]
+  },
+  'teenieping_5_3': {
+    theme: 'teenieping',
+    themeName: '거대 피자 놀이터 🍕 (페퍼로니 트램펄린과 치즈 미끄럼틀)',
+    bgGradient: 'from-amber-100 via-rose-50 to-orange-100',
+    originalImage: '/assets/theme1_23_pizza_playground.jpg',
+    diffImage: '/assets/theme1_23_pizza_playground_diff.jpg',
+    differences: [
+      {
+        leftX: 24.0, leftY: 5.5,
+        rightX: 24.0, rightY: 5.5,
+        radius: 5.5,
+        description: '왼쪽 위 밤하늘에 떠 있던 별 모양 페퍼로니가 사라졌어요!'
+      },
+      {
+        leftX: 76.5, leftY: 37.0,
+        rightX: 76.5, rightY: 37.0,
+        radius: 6.0,
+        description: '오른쪽 타이어 그네 사이 요정의 분홍 치마가 하늘색으로 바뀌었어요!'
+      },
+      {
+        leftX: 47.5, leftY: 61.5,
+        rightX: 47.5, rightY: 61.5,
+        radius: 5.5,
+        description: '가운데 피자 치즈 위에 있던 초록 피망 조각이 없어졌어요!'
+      },
+      {
+        leftX: 7.0, leftY: 59.5,
+        rightX: 7.0, rightY: 59.5,
+        radius: 5.8,
+        description: '왼쪽 치즈 통 옆 빨간 피망 고리가 초록색으로 바뀌었어요!'
+      },
+      {
+        leftX: 80.5, leftY: 71.5,
+        rightX: 80.5, rightY: 71.5,
+        radius: 5.5,
+        description: '오른쪽 아래 피크닉 테이블 요정의 파란 헬멧이 노란색으로 바뀌었어요!'
+      }
+    ]
+  },
+  'teenieping_5_4': {
+    theme: 'teenieping',
+    themeName: '은빛 얼음 호수 ⛸️ (핑크빛 시럽 얼음 스케이트)',
+    bgGradient: 'from-pink-100 via-sky-50 to-indigo-100',
+    originalImage: '/assets/theme1_24_silver_ice_lake.jpg',
+    diffImage: '/assets/theme1_24_silver_ice_lake_diff.jpg',
+    differences: [
+      {
+        leftX: 17.0, leftY: 26.5,
+        rightX: 17.0, rightY: 26.5,
+        radius: 5.5,
+        description: '왼쪽 진저브레드 집 지붕 위의 다람쥐가 사라졌어요!'
+      },
+      {
+        leftX: 91.0, leftY: 37.5,
+        rightX: 91.0, rightY: 37.5,
+        radius: 6.0,
+        description: '오른쪽 와플 가게 지붕 위 털모자와 목도리가 초록색으로 바뀌었어요!'
+      },
+      {
+        leftX: 62.5, leftY: 65.0,
+        rightX: 62.5, rightY: 65.0,
+        radius: 6.0,
+        description: '얼음 위에서 혼자 스케이트를 타는 작은 요정의 드레스가 노란색으로 바뀌었어요!'
+      },
+      {
+        leftX: 19.3, leftY: 94.5,
+        rightX: 19.3, rightY: 94.5,
+        radius: 5.5,
+        description: '왼쪽 아래 울타리에 걸린 분홍색 초롱이 민트빛 파란색으로 바뀌었어요!'
+      },
+      {
+        leftX: 77.0, leftY: 87.5,
+        rightX: 77.0, rightY: 87.5,
+        radius: 5.5,
+        description: '오른쪽 아래 눈밭에 앉아 있던 작은 파랑새가 사라졌어요!'
+      }
+    ]
+  },
+  'teenieping_5_5': {
+    theme: 'teenieping',
+    themeName: '우산 속 피난처 ☂️ (버섯우산 아래 따뜻한 코코아)',
+    bgGradient: 'from-sky-100 via-teal-50 to-amber-100',
+    originalImage: '/assets/theme1_25_umbrella_shelter.jpg',
+    diffImage: '/assets/theme1_25_umbrella_shelter_diff.jpg',
+    differences: [
+      {
+        leftX: 21.5, leftY: 64.5,
+        rightX: 21.5, rightY: 64.5,
+        radius: 6.0,
+        description: '옷걸이 아래 빨간 장화가 파란색 장화로 바뀌었어요!'
+      },
+      {
+        leftX: 33.0, leftY: 46.5,
+        rightX: 33.0, rightY: 46.5,
+        radius: 6.0,
+        description: '옷걸이에 걸린 분홍 양말이 초록색 양말로 바뀌었어요!'
+      },
+      {
+        leftX: 55.5, leftY: 60.5,
+        rightX: 55.5, rightY: 60.5,
+        radius: 5.5,
+        description: '초록 개구리의 주황색 나비넥타이가 보라색으로 바뀌었어요!'
+      },
+      {
+        leftX: 76.0, leftY: 17.5,
+        rightX: 76.0, rightY: 17.5,
+        radius: 6.0,
+        description: '커다란 빨간 버섯 갓 오른쪽 위의 하얀 반점이 하나 사라졌어요!'
+      },
+      {
+        leftX: 77.5, leftY: 87.5,
+        rightX: 77.5, rightY: 87.5,
+        radius: 6.0,
+        description: '오른쪽 나무 벤치 아래 이끼 위에 있던 작은 달팽이가 사라졌어요!'
+      }
+    ]
+  },
 
   // Theme 2: Korean Historical Heroes
   'heroes_1_1': {
