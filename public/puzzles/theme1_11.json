@@ -9,10 +9,10 @@
   "imageB": "assets/pairs/theme1_11_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 68, "y": 36.5, "w": 4, "h": 5.5 }, "target": "식빵 위 딸기", "change": "빨간 딸기 → 초록 딸기", "en": "the red strawberry on top of the giant loaf becomes green", "recolor": { "from": "red", "to": "green" } },
-    { "box": { "x": 74.5, "y": 19.5, "w": 6.5, "h": 9 }, "target": "오른쪽 위 구리 냄비", "change": "구리색 냄비 → 파란 냄비", "en": "the copper pot on the shelf at the upper right becomes blue", "recolor": { "from": "orange", "to": "blue" } },
-    { "box": { "x": 21.5, "y": 13, "w": 4.5, "h": 6 }, "target": "화덕 위 파랑새", "change": "회청색 새 → 노란 새", "en": "the little light blue bird sitting on top of the oven becomes yellow", "recolor": { "from": "bluegrey", "to": "yellow" } },
-    { "box": { "x": 54.5, "y": 72.5, "w": 6.5, "h": 12 }, "target": "아래쪽 요리사 쥐", "change": "회색 쥐 → 하얀 쥐", "en": "the grey chef mouse holding a pretzel at the bottom becomes white", "recolor": { "from": "grey", "to": "white" } },
-    { "box": { "x": 20, "y": 60.5, "w": 5, "h": 9 }, "target": "왼쪽 잼 병 뚜껑", "change": "빨간 뚜껑 → 초록 뚜껑", "en": "the red checkered lid of the jam jar on the left counter becomes green", "recolor": { "from": "red", "to": "green" } }
+    {"box":{"x":68,"y":36.5,"w":4,"h":5.5},"target":"식빵 위 딸기","change":"빨간 딸기 → 초록 딸기","en":"the red strawberry on top of the giant loaf becomes green","recolor":{"from":"red","to":"green"}},
+    {"box":{"x":74.5,"y":19.5,"w":6.5,"h":9},"target":"오른쪽 위 구리 냄비","change":"구리색 냄비 → 파란 냄비","en":"the copper pot on the shelf at the upper right becomes blue","recolor":{"from":"orange","to":"blue"}},
+    {"box":{"x":21.8,"y":13.3,"w":3.2,"h":4.3},"target":"화덕 위 파랑새","change":"파랑새 → 빨간 새","en":"화덕 위 파랑새: 파랑새 → 빨간 새","recolor":{"from":"any","to":"red","poly":[[[23.25,14.14],[23.75,13.81],[24.25,14.23],[24.63,14.99],[24.57,16.34],[24.13,17.01],[23.5,17.1],[22.99,16.84],[22.36,17.01],[22.24,16.51],[22.62,16],[22.99,15.58],[23.06,14.73]]]}},
+    {"box":{"x":54.5,"y":73.6,"w":6.2,"h":11.8},"target":"아래쪽 요리사 쥐","change":"회색 쥐 → 파란 쥐","en":"아래쪽 요리사 쥐: 회색 쥐 → 파란 쥐","recolor":{"from":"any","to":"blue","poly":[[[55.12,74.8],[55.74,74.13],[56.75,75.81],[58.75,75.98],[59.26,75.14],[60.13,75.48],[60.26,77.16],[59.26,78.5],[59.26,80.52],[59.51,82.7],[59,84.72],[57.75,84.55],[55.74,84.88],[55.99,83.54],[57.75,83.2],[57.75,80.18],[57.25,79.34],[55.99,79.17],[55.37,77.49],[54.86,76.48]]]}},
+    {"box":{"x":20,"y":60.5,"w":5,"h":9},"target":"왼쪽 잼 병 뚜껑","change":"빨간 뚜껑 → 초록 뚜껑","en":"the red checkered lid of the jam jar on the left counter becomes green","recolor":{"from":"red","to":"green"}}
   ]
 }

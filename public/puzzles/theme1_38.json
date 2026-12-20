@@ -9,12 +9,12 @@
   "imageB": "assets/pairs/theme1_38_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 45, "y": 44, "w": 13, "h": 19 }, "target": "가운데 큰 진자", "change": "금색 진자 → 은색 진자", "en": "the big round golden pendulum in the middle becomes silver", "recolor": { "from": "gold", "to": "silver", "solid": true } },
-    { "box": { "x": 84.5, "y": 12, "w": 6.5, "h": 8.5 }, "target": "오른쪽 위 새", "change": "검은 새 → 빨간 새", "en": "the black bird perched on the right door frame becomes red", "recolor": { "from": "black", "to": "red" } },
-    { "box": { "x": 76, "y": 41, "w": 4, "h": 12.5 }, "target": "오른쪽 초록 유리관", "change": "민트색 유리관 → 분홍 유리관", "en": "the glowing mint green glass tube on the right becomes pink", "recolor": { "from": "mint", "to": "pink" } },
-    { "box": { "x": 33.5, "y": 62, "w": 4.5, "h": 6.5 }, "target": "요정의 기름통", "change": "금색 기름통 → 빨간 기름통", "en": "the golden oil can held by the fairy walking on the wire becomes red", "recolor": { "from": "gold", "to": "red" } },
-    { "box": { "x": 69.5, "y": 17, "w": 4, "h": 7 }, "target": "벽의 작은 스위치", "change": "갈색 → 빨간색", "en": "the small switch plate on the wall at the upper right becomes red", "recolor": { "from": "brown", "to": "red" } },
-    { "box": { "x": 51, "y": 3, "w": 5.5, "h": 9.5 }, "target": "위쪽 회중시계", "change": "금색 시계 → 은색 시계", "en": "the golden pocket watch hanging at the top center becomes silver", "recolor": { "from": "gold", "to": "silver" } },
-    { "box": { "x": 94.5, "y": 0, "w": 5.5, "h": 6 }, "target": "오른쪽 위 회색 관", "change": "회색 관 → 빨간 관", "en": "the grey pipe at the top right corner becomes red", "recolor": { "from": "grey", "to": "red" } }
+    {"box":{"x":45,"y":44,"w":13,"h":19},"target":"가운데 큰 진자","change":"금색 진자 → 은색 진자","en":"the big round golden pendulum in the middle becomes silver","recolor":{"from":"gold","to":"silver","solid":true}},
+    {"box":{"x":84.5,"y":12,"w":6.5,"h":8.5},"target":"오른쪽 위 새","change":"검은 새 → 빨간 새","en":"the black bird perched on the right door frame becomes red","recolor":{"from":"black","to":"red"}},
+    {"box":{"x":76,"y":41,"w":4,"h":12.5},"target":"오른쪽 초록 유리관","change":"민트색 유리관 → 분홍 유리관","en":"the glowing mint green glass tube on the right becomes pink","recolor":{"from":"mint","to":"pink"}},
+    {"box":{"x":33.5,"y":62,"w":4.5,"h":6.5},"target":"요정의 기름통","change":"금색 기름통 → 빨간 기름통","en":"the golden oil can held by the fairy walking on the wire becomes red","recolor":{"from":"gold","to":"red"}},
+    {"box":{"x":69.5,"y":17,"w":4,"h":7},"target":"벽의 작은 스위치","change":"갈색 → 빨간색","en":"the small switch plate on the wall at the upper right becomes red","recolor":{"from":"brown","to":"red"}},
+    {"box":{"x":51,"y":3,"w":5.5,"h":9.5},"target":"위쪽 회중시계","change":"금색 시계 → 은색 시계","en":"the golden pocket watch hanging at the top center becomes silver","recolor":{"from":"gold","to":"silver"}},
+    {"box":{"x":95.4,"y":0,"w":4.4,"h":8.6},"target":"오른쪽 위 회색 관","change":"회색 관 → 빨간 관","en":"오른쪽 위 회색 관: 회색 관 → 빨간 관","recolor":{"from":"any","to":"red","dark":true,"poly":[[[96.02,-0.04],[98.48,-0.04],[98.48,5.58],[99.41,8.05],[96.87,8.05],[95.94,6.09],[95.79,3.52],[96.02,3.21]]]}}
   ]
 }

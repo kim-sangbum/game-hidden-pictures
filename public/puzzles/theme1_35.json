@@ -9,12 +9,12 @@
   "imageB": "assets/pairs/theme1_35_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 36.5, "y": 89, "w": 5, "h": 6 }, "target": "아래쪽 빨간 게", "change": "빨간 게 → 파란 게", "en": "the small red crab on the sand at the bottom becomes blue", "recolor": { "from": "red", "to": "blue" } },
-    { "box": { "x": 60.5, "y": 72, "w": 10, "h": 8.5 }, "target": "아래쪽 파라솔", "change": "하늘색 → 분홍", "en": "the light blue part of the 아래쪽 파라솔 becomes pink", "recolor": { "from": "lightblue", "to": "pink" } },
-    { "box": { "x": 76, "y": 82, "w": 5, "h": 5.5 }, "target": "아래쪽 빨간 불가사리", "change": "빨간 불가사리 → 파란 불가사리", "en": "the red starfish on the sand at the lower right becomes blue", "recolor": { "from": "red", "to": "blue" } },
-    { "box": { "x": 83.5, "y": 89, "w": 7.5, "h": 7 }, "target": "오른쪽 아래 튜브", "change": "하늘색 → 분홍", "en": "the light blue part of the 오른쪽 아래 튜브 becomes pink", "recolor": { "from": "lightblue", "to": "pink" } },
-    { "box": { "x": 17.5, "y": 46.5, "w": 4.5, "h": 10 }, "target": "왼쪽 해마", "change": "분홍 해마 → 노란 해마", "en": "the pink seahorse in the water at the left becomes yellow", "recolor": { "from": "pink", "to": "yellow" } },
-    { "box": { "x": 83.5, "y": 49, "w": 5.5, "h": 5.5 }, "target": "오른쪽 초록 거북", "change": "초록 거북 → 파란 거북", "en": "the small green turtle near the right side of the castle becomes blue", "recolor": { "from": "green", "to": "blue" } },
-    { "box": { "x": 57.5, "y": 87, "w": 6.5, "h": 7.5 }, "target": "아래쪽 비치볼", "change": "노란 → 보라", "en": "the yellow part of the 아래쪽 비치볼 becomes purple", "recolor": { "from": "yellow", "to": "purple" } }
+    {"box":{"x":36.5,"y":89,"w":5,"h":6},"target":"아래쪽 빨간 게","change":"빨간 게 → 파란 게","en":"the small red crab on the sand at the bottom becomes blue","recolor":{"from":"red","to":"blue"}},
+    {"box":{"x":60.5,"y":72,"w":10,"h":8.5},"target":"아래쪽 파라솔","change":"하늘색 → 분홍","en":"the light blue part of the 아래쪽 파라솔 becomes pink","recolor":{"from":"lightblue","to":"pink"}},
+    {"box":{"x":76,"y":82,"w":5,"h":5.5},"target":"아래쪽 빨간 불가사리","change":"빨간 불가사리 → 파란 불가사리","en":"the red starfish on the sand at the lower right becomes blue","recolor":{"from":"red","to":"blue"}},
+    {"box":{"x":83.5,"y":89,"w":7.5,"h":7},"target":"오른쪽 아래 튜브","change":"하늘색 → 분홍","en":"the light blue part of the 오른쪽 아래 튜브 becomes pink","recolor":{"from":"lightblue","to":"pink"}},
+    {"box":{"x":16.8,"y":51.7,"w":3,"h":6.7},"target":"왼쪽 해마","change":"분홍 해마 → 노란 해마","en":"왼쪽 해마: 분홍 해마 → 노란 해마","recolor":{"from":"any","to":"yellow","poly":[[[17.45,52.9],[18.29,52.2],[18.91,52.9],[19.44,53.74],[18.91,54.3],[19.12,55.42],[18.5,56.68],[18.91,57.38],[18.08,57.94],[17.45,57.1],[18.08,55.98],[17.24,55.42],[17.66,54.3]]]}},
+    {"box":{"x":83.5,"y":49,"w":5.5,"h":5.5},"target":"오른쪽 초록 거북","change":"초록 거북 → 파란 거북","en":"the small green turtle near the right side of the castle becomes blue","recolor":{"from":"green","to":"blue"}},
+    {"box":{"x":57.5,"y":87,"w":6.5,"h":7.5},"target":"아래쪽 비치볼","change":"노란 → 보라","en":"the yellow part of the 아래쪽 비치볼 becomes purple","recolor":{"from":"yellow","to":"purple"}}
   ]
 }

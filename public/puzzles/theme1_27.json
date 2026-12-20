@@ -9,12 +9,12 @@
   "imageB": "assets/pairs/theme1_27_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 47, "y": 2.5, "w": 5.5, "h": 6.5 }, "target": "하늘의 초승달", "change": "노란 초승달 → 분홍 초승달", "en": "the yellow crescent moon in the night sky becomes pink", "recolor": { "from": "yellow", "to": "pink" } },
-    { "box": { "x": 17.5, "y": 14.5, "w": 6.5, "h": 9.5 }, "target": "왼쪽 하늘색 별 등불", "change": "하늘색 별 → 분홍 별", "en": "the light blue star lantern hanging at the upper left becomes pink", "recolor": { "from": "lightblue", "to": "pink" } },
-    { "box": { "x": 65.2, "y": 76.7, "w": 16.4, "h": 13.6 }, "target": "오른쪽 아래 잠자는 여우", "change": "주황 여우 → 하얀 여우", "en": "the sleeping orange fox in the burrow at the lower right becomes white", "recolor": { "from": "orange", "to": "white" } },
-    { "box": { "x": 64.5, "y": 91, "w": 5.5, "h": 6 }, "target": "바닥의 찻잔", "change": "하얀 찻잔 → 노란 찻잔", "en": "the tiny white teacup on the ground at the bottom becomes yellow", "recolor": { "from": "white", "to": "yellow" } },
-    { "box": { "x": 87.5, "y": 51.5, "w": 4.5, "h": 6.5 }, "target": "오른쪽 빨간 책", "change": "빨간 책 → 파란 책", "en": "the small red book on the mossy tree at the right becomes blue", "recolor": { "from": "red", "to": "blue" } },
-    { "box": { "x": 84.4, "y": 12.2, "w": 6.2, "h": 9.7 }, "target": "오른쪽 주황 별 등불", "change": "주황 별 → 분홍 별", "en": "the big orange star lantern on the right becomes pink", "recolor": { "from": "orange", "to": "pink" } },
-    { "box": { "x": 0.5, "y": 67, "w": 6.5, "h": 8.5 }, "target": "왼쪽 바람개비", "change": "빨강·초록 바람개비 → 보라 바람개비", "en": "the red and green pinwheel at the far left becomes purple", "recolor": { "from": "red", "to": "purple" } }
+    {"box":{"x":47,"y":2.5,"w":5.5,"h":6.5},"target":"하늘의 초승달","change":"노란 초승달 → 분홍 초승달","en":"the yellow crescent moon in the night sky becomes pink","recolor":{"from":"yellow","to":"pink"}},
+    {"box":{"x":17.5,"y":14.5,"w":6.5,"h":9.5},"target":"왼쪽 하늘색 별 등불","change":"하늘색 별 → 분홍 별","en":"the light blue star lantern hanging at the upper left becomes pink","recolor":{"from":"lightblue","to":"pink"}},
+    {"box":{"x":65.2,"y":76.7,"w":16.4,"h":13.6},"target":"오른쪽 아래 잠자는 여우","change":"주황 여우 → 하얀 여우","en":"the sleeping orange fox in the burrow at the lower right becomes white","recolor":{"from":"orange","to":"white"}},
+    {"box":{"x":64.7,"y":92.1,"w":5,"h":6.9},"target":"바닥의 찻잔","change":"하얀 찻잔 → 파란 찻잔","en":"바닥의 찻잔: 하얀 찻잔 → 파란 찻잔","recolor":{"from":"any","to":"blue","poly":[[[65.33,92.97],[66.86,92.56],[68.17,93.18],[68.33,93.9],[69.1,93.69],[69.33,94.52],[68.79,95.55],[68.02,95.96],[68.87,96.89],[68.48,97.92],[66.94,98.43],[65.56,98.02],[65.09,97.09],[65.94,96.27],[65.56,94.83]]]}},
+    {"box":{"x":87.5,"y":51.5,"w":4.5,"h":6.5},"target":"오른쪽 빨간 책","change":"빨간 책 → 파란 책","en":"the small red book on the mossy tree at the right becomes blue","recolor":{"from":"red","to":"blue"}},
+    {"box":{"x":84.4,"y":12.2,"w":6.2,"h":9.7},"target":"오른쪽 주황 별 등불","change":"주황 별 → 분홍 별","en":"the big orange star lantern on the right becomes pink","recolor":{"from":"orange","to":"pink"}},
+    {"box":{"x":0.5,"y":67,"w":6.5,"h":8.5},"target":"왼쪽 바람개비","change":"빨강·초록 바람개비 → 보라 바람개비","en":"the red and green pinwheel at the far left becomes purple","recolor":{"from":"red","to":"purple"}}
   ]
 }

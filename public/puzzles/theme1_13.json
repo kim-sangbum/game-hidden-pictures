@@ -9,10 +9,10 @@
   "imageB": "assets/pairs/theme1_13_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 31.5, "y": 60.5, "w": 11, "h": 18 }, "target": "왼쪽 아래 애벌레", "change": "초록 애벌레 → 분홍 애벌레", "en": "the big green caterpillar at the lower left becomes pink", "recolor": { "from": "green", "to": "pink" } },
-    { "box": { "x": 71.5, "y": 74, "w": 12, "h": 14.5 }, "target": "오른쪽 아래 손수레", "change": "빨간 수레 → 파란 수레", "en": "the red wheelbarrow full of tomatoes at the lower right becomes blue", "recolor": { "from": "red", "to": "blue" } },
-    { "box": { "x": 56.5, "y": 80.5, "w": 12, "h": 14 }, "target": "아래쪽 물뿌리개", "change": "은색 물뿌리개 → 노란 물뿌리개", "en": "the silver watering can at the bottom becomes yellow", "recolor": { "from": "silver", "to": "yellow" } },
-    { "box": { "x": 51.5, "y": 87.5, "w": 7, "h": 8 }, "target": "바닥의 장갑", "change": "연두 장갑 → 분홍 장갑", "en": "the mint green gardening glove on the ground becomes pink", "recolor": { "from": "green", "to": "pink" } },
-    { "box": { "x": 28.2, "y": 4.6, "w": 8.9, "h": 13.5 }, "target": "위쪽 주황 토마토", "change": "주황 토마토 → 초록 토마토", "en": "the big orange tomato hanging at the top becomes green and unripe", "recolor": { "from": "orange", "to": "green" } }
+    {"box":{"x":31.5,"y":60.5,"w":11,"h":18},"target":"왼쪽 아래 애벌레","change":"초록 애벌레 → 분홍 애벌레","en":"the big green caterpillar at the lower left becomes pink","recolor":{"from":"green","to":"pink"}},
+    {"box":{"x":71.5,"y":74,"w":12,"h":14.5},"target":"오른쪽 아래 손수레","change":"빨간 수레 → 파란 수레","en":"the red wheelbarrow full of tomatoes at the lower right becomes blue","recolor":{"from":"red","to":"blue"}},
+    {"box":{"x":56.5,"y":80.5,"w":12,"h":14},"target":"아래쪽 물뿌리개","change":"은색 물뿌리개 → 노란 물뿌리개","en":"the silver watering can at the bottom becomes yellow","recolor":{"from":"silver","to":"yellow"}},
+    {"box":{"x":51.8,"y":87.7,"w":6.9,"h":8.1},"target":"바닥의 장갑","change":"연두 장갑 → 빨간 장갑","en":"바닥의 장갑: 연두 장갑 → 빨간 장갑","recolor":{"from":"any","to":"red","poly":[[[52.75,88.48],[53.63,88.35],[54.41,88.22],[55.2,88.88],[55.98,89.93],[56.96,91.76],[58.23,92.94],[57.94,94.13],[56.37,95.31],[55.59,93.86],[54.02,93.08],[52.45,92.29],[52.45,91.76],[53.43,91.5],[52.16,89.79]]]}},
+    {"box":{"x":28.2,"y":4.6,"w":8.9,"h":13.5},"target":"위쪽 주황 토마토","change":"주황 토마토 → 초록 토마토","en":"the big orange tomato hanging at the top becomes green and unripe","recolor":{"from":"orange","to":"green"}}
   ]
 }

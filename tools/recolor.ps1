@@ -11,6 +11,11 @@
   색 이름: red orange yellow gold green mint teal lightblue blue navy purple pink magenta cream bluegrey redorange
   recolor.solid = true 이면 상자 밖으로 이어져도 배경으로 보지 않는다 (상자를 물건에 딱 맞게 그렸을 때)
           brown white silver grey black any(채도 높은 모든 색, from 전용)
+
+  recolor.poly = [[[x,y],...], ...] 이면 물건 모양(그림 크기에 대한 퍼센트)대로 안쪽 전체를 칠한다. 작은 물건이 반쪽만 칠해지는 것을 막는다.
+          - 두 번째 모양부터는 구멍이 된다. from 이 any 면 안쪽 전부, 다른 색이면 그 색만 칠한다.
+          - recolor.dark = true 이면 검은 물건도 색이 보이도록 밝게 올린다.
+  recolorBase (작업 파일 맨 바깥) 가 있으면 원본 대신 그 그림(Gemini 결과)에서 시작하고, recolor 가 있는 곳만 원본에서 다시 칠한다.
 #>
 param([Parameter(Mandatory = $true, Position = 0)][string]$Id)
 $ErrorActionPreference = 'Stop'
@@ -216,18 +221,76 @@ public static class Recolor {
     return changed;
   }
 
-  public static string Process(string src, string outPng, double[] bx, double[] by, double[] bw, double[] bh, string[] from, string[] to, bool[] solid) {
+  static byte[] Load(string path, int W, int H) {
+    using (var img = new Bitmap(path)) using (var b = new Bitmap(W, H, PixelFormat.Format24bppRgb)) {
+      using (var g = Graphics.FromImage(b)) {
+        g.InterpolationMode = System.Drawing.Drawing2D.InterpolationMode.HighQualityBicubic;
+        g.PixelOffsetMode = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality;
+        g.DrawImage(img, 0, 0, W, H);
+      }
+      return Bytes(b);
+    }
+  }
+  static byte[] Bytes(Bitmap b) {
+    int W = b.Width, H = b.Height; var D = new byte[W * H * 3];
+    var bd = b.LockBits(new Rectangle(0, 0, W, H), ImageLockMode.ReadOnly, PixelFormat.Format24bppRgb);
+    for (int y = 0; y < H; y++) Marshal.Copy(bd.Scan0 + y * bd.Stride, D, y * W * 3, W * 3);
+    b.UnlockBits(bd); return D;
+  }
+
+  // 물건 모양(poly)대로 안쪽을 칠한다. 어두운 외곽선은 남긴다. 반환: 바뀐 픽셀 수
+  static int RunPoly(byte[] D, int W, int H, string poly, string from, string to, bool dark) {
+    byte[] M;
+    using (var m = new Bitmap(W, H, PixelFormat.Format24bppRgb)) {
+      using (var g = Graphics.FromImage(m)) using (var path = new System.Drawing.Drawing2D.GraphicsPath(System.Drawing.Drawing2D.FillMode.Alternate)) {
+        g.SmoothingMode = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
+        foreach (var part in poly.Split('|')) {
+          var pts = new List<PointF>();
+          foreach (var s in part.Split(' ')) {
+            var xy = s.Split(','); var ci = System.Globalization.CultureInfo.InvariantCulture;
+            pts.Add(new PointF((float)(double.Parse(xy[0], ci) * W / 100), (float)(double.Parse(xy[1], ci) * H / 100)));
+          }
+          path.AddPolygon(pts.ToArray());
+        }
+        g.FillPath(Brushes.White, path);
+      }
+      M = Bytes(m);
+    }
+    string look = to == "white" || to == "black" || to == "silver" ? to : null;
+    int changed = 0;
+    for (int p = 0; p < W * H; p++) {
+      double a = M[p * 3] / 255.0; if (a <= 0.01) continue;
+      int i = p * 3; double h, s, v, Hh, Ss, Vv; int r, g, b;
+      ToHsv(D[i + 2], D[i + 1], D[i], out h, out s, out v);
+      if (from != "any" && !Match(from, h, s, v)) continue;
+      if (!dark) a *= Clamp((v - 0.16) / 0.14);
+      Apply(from == "any" ? "grey" : from, to, h, s, v, out Hh, out Ss, out Vv);
+      if (look == null) { Ss = Math.Max(0.62, Math.Min(0.85, s)); Vv = dark ? Clamp(0.3 + v * 1.3) : Clamp(0.12 + v * 1.05); }
+      ToRgb(Hh, Ss, Vv, out r, out g, out b);
+      D[i + 2] = (byte)Math.Round(D[i + 2] * (1 - a) + r * a);
+      D[i + 1] = (byte)Math.Round(D[i + 1] * (1 - a) + g * a);
+      D[i] = (byte)Math.Round(D[i] * (1 - a) + b * a);
+      if (a > 0.5) changed++;
+    }
+    return changed;
+  }
+
+  public static string Process(string src, string basePng, string outPng, double[] bx, double[] by, double[] bw, double[] bh, string[] from, string[] to, bool[] solid, string[] poly, bool[] dark) {
     using (var img = new Bitmap(src)) {
       int W = img.Width, H = img.Height;
       var D = new byte[W * H * 3];
       var bd = img.LockBits(new Rectangle(0, 0, W, H), ImageLockMode.ReadOnly, PixelFormat.Format24bppRgb);
       for (int y = 0; y < H; y++) Marshal.Copy(bd.Scan0 + y * bd.Stride, D, y * W * 3, W * 3);
       img.UnlockBits(bd);
+      byte[] orig = null;
+      if (!string.IsNullOrEmpty(basePng)) { orig = D; D = Load(basePng, W, H); }
       var report = new System.Text.StringBuilder();
       for (int k = 0; k < bx.Length; k++) {
         int x0 = Math.Max(0, (int)Math.Round(bx[k] * W / 100)), y0 = Math.Max(0, (int)Math.Round(by[k] * H / 100));
         int x1 = Math.Min(W, (int)Math.Round((bx[k] + bw[k]) * W / 100)), y1 = Math.Min(H, (int)Math.Round((by[k] + bh[k]) * H / 100));
-        int n = Run(D, W, H, x0, y0, x1, y1, from[k], to[k], solid[k]);
+        if (string.IsNullOrEmpty(to[k])) { report.AppendFormat("  {0}번: 그대로 둠\n", k + 1); continue; }
+        if (orig != null) for (int y = y0; y < y1; y++) Array.Copy(orig, (y * W + x0) * 3, D, (y * W + x0) * 3, (x1 - x0) * 3);
+        int n = string.IsNullOrEmpty(poly[k]) ? Run(D, W, H, x0, y0, x1, y1, from[k], to[k], solid[k]) : RunPoly(D, W, H, poly[k], from[k], to[k], dark[k]);
         double pct = 100.0 * n / Math.Max(1, (x1 - x0) * (y1 - y0));
         report.AppendFormat("  {0}번 {1} -> {2}: 상자의 {3:0}% 바꿈{4}\n", k + 1, from[k], to[k], pct, pct < 3 ? "  ← 거의 못 찾음, 색 이름이나 상자를 확인하세요 (" + LastInfo + ")" : "");
       }
@@ -250,13 +313,19 @@ $p = Get-Content $jsonPath -Raw -Encoding UTF8 | ConvertFrom-Json
 $changes = @($p.changes)
 $missing = @(); $i = 1
 foreach ($c in $changes) { if (-not $c.recolor) { $missing += $i }; $i++ }
-if ($missing.Count) { throw "recolor(from/to)가 없는 항목: $($missing -join ', ')번" }
+if ($missing.Count -and -not $p.recolorBase) { throw "recolor(from/to)가 없는 항목: $($missing -join ', ')번" }
 $src = Join-Path $root ('public\' + ($p.source -replace '/', '\'))
 $out = Join-Path $root ($p.edited -replace '/', '\')
-$report = [Recolor]::Process($src, $out,
+$base = if ($p.recolorBase) { Join-Path $root ($p.recolorBase -replace '/', '\') } else { '' }
+# [[[x,y],...],...] → "x,y x,y|x,y ..."
+$polys = [string[]]@($changes | ForEach-Object {
+  if ($_.recolor.poly) { @($_.recolor.poly | ForEach-Object { @($_ | ForEach-Object { "$($_[0]),$($_[1])" }) -join ' ' }) -join '|' } else { '' }
+})
+$report = [Recolor]::Process($src, $base, $out,
   [double[]]@($changes | ForEach-Object { $_.box.x }), [double[]]@($changes | ForEach-Object { $_.box.y }),
   [double[]]@($changes | ForEach-Object { $_.box.w }), [double[]]@($changes | ForEach-Object { $_.box.h }),
   [string[]]@($changes | ForEach-Object { $_.recolor.from }), [string[]]@($changes | ForEach-Object { $_.recolor.to }),
-  [bool[]]@($changes | ForEach-Object { [bool]$_.recolor.solid }))
+  [bool[]]@($changes | ForEach-Object { [bool]$_.recolor.solid }), $polys,
+  [bool[]]@($changes | ForEach-Object { [bool]$_.recolor.dark }))
 Write-Host "고친 그림 저장: $out"
 Write-Host $report

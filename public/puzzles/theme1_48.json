@@ -9,12 +9,12 @@
   "imageB": "assets/pairs/theme1_48_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 75, "y": 37, "w": 4, "h": 10 }, "target": "오른쪽 은색 우유통", "change": "은색 통 → 금색 통", "en": "the silver milk can near the jam jars becomes gold", "recolor": { "from": "grey", "to": "gold" } },
-    { "box": { "x": 84.5, "y": 7, "w": 6, "h": 6.5 }, "target": "오른쪽 위 버섯집", "change": "주황 지붕 → 파란 지붕", "en": "the orange roof of the mushroom house in the distance at the upper right becomes blue", "recolor": { "from": "orange", "to": "blue" } },
-    { "box": { "x": 69, "y": 9, "w": 4.5, "h": 6.5 }, "target": "위쪽 등불", "change": "노란 등불 → 초록 등불", "en": "the hanging lantern at the top center glows green instead of yellow", "recolor": { "from": "yellow", "to": "green" } },
-    { "box": { "x": 53.5, "y": 10.5, "w": 6, "h": 6.5 }, "target": "딸기 바구니", "change": "빨간 딸기 → 보라 딸기", "en": "the red strawberries in the basket on the machine become purple", "recolor": { "from": "red", "to": "purple" } },
-    { "box": { "x": 23.5, "y": 63, "w": 4, "h": 8 }, "target": "금색 주전자", "change": "금색 → 은색", "en": "the golden kettle next to the fairy at the left becomes silver", "recolor": { "from": "gold", "to": "silver" } },
-    { "box": { "x": 54.5, "y": 71.5, "w": 4.5, "h": 5.5 }, "target": "강물 위 초록 잎", "change": "초록 잎 → 빨간 잎", "en": "the green mint leaf floating on the jam river becomes red", "recolor": { "from": "green", "to": "red" } },
-    { "box": { "x": 16, "y": 87.5, "w": 6.5, "h": 7 }, "target": "아래쪽 지도", "change": "하얀 지도 → 빨간 지도", "en": "the pale paper map lying at the bottom left becomes red", "recolor": { "from": "white", "to": "red" } }
+    {"box":{"x":75.3,"y":37.3,"w":3.8,"h":12.1},"target":"오른쪽 은색 우유통","change":"은색 통 → 파란 통","en":"오른쪽 은색 우유통: 은색 통 → 파란 통","recolor":{"from":"any","to":"blue","poly":[[[76.16,38.36],[77,37.8],[78.05,38.36],[78.36,39.48],[78.36,41.3],[78.05,42],[78.46,42.98],[78.78,44.8],[78.25,48.86],[76.37,48.86],[76.27,45.08],[75.75,43.12],[76.16,42],[75.95,40.88],[75.95,39.48]]]}},
+    {"box":{"x":84.5,"y":7,"w":6,"h":6.5},"target":"오른쪽 위 버섯집","change":"주황 지붕 → 파란 지붕","en":"the orange roof of the mushroom house in the distance at the upper right becomes blue","recolor":{"from":"orange","to":"blue"}},
+    {"box":{"x":69,"y":9,"w":4.5,"h":6.5},"target":"위쪽 등불","change":"노란 등불 → 초록 등불","en":"the hanging lantern at the top center glows green instead of yellow","recolor":{"from":"yellow","to":"green"}},
+    {"box":{"x":53.5,"y":10.5,"w":6,"h":6.5},"target":"딸기 바구니","change":"빨간 딸기 → 보라 딸기","en":"the red strawberries in the basket on the machine become purple","recolor":{"from":"red","to":"purple"}},
+    {"box":{"x":22.7,"y":62.9,"w":4.1,"h":10.1},"target":"금색 주전자","change":"금색 통 → 파란 통","en":"금색 주전자: 금색 통 → 파란 통","recolor":{"from":"any","to":"blue","poly":[[[23.99,63.86],[24.66,63.42],[25.33,64.09],[25.25,64.87],[25.83,65.54],[25.67,66.55],[26.25,67.45],[26.09,68.46],[26.17,69.8],[26.34,71.48],[26.09,72.49],[23.83,72.49],[23.99,70.92],[24.33,70.36],[23.66,69.91],[23.58,68.34],[23.07,67.34],[23.74,66.66],[23.83,65.43],[24.33,64.76]]]}},
+    {"box":{"x":53.6,"y":70.8,"w":3.1,"h":4},"target":"강물 위 초록 딸기","change":"초록 딸기 → 파란 딸기","en":"강물 위 초록 딸기: 초록 딸기 → 파란 딸기","recolor":{"from":"any","to":"blue","poly":[[[54.67,71.3],[55.62,72.14],[56.31,73.24],[56.18,74.08],[55.49,74.25],[54.23,74.17],[53.98,73.66],[54.17,72.39]]]}},
+    {"box":{"x":18,"y":87.5,"w":4.3,"h":4.7},"target":"가운데 아래 국자","change":"빨간 잼 국자 → 파란 국자","en":"가운데 아래 국자: 빨간 잼 국자 → 파란 국자","recolor":{"from":"any","to":"blue","poly":[[[18.61,88.81],[19.25,88.08],[20.34,87.95],[21.43,88.56],[21.89,89.42],[21.53,90.76],[20.71,91.61],[19.61,91.61],[18.79,90.63],[18.43,89.66]]]}}
   ]
 }

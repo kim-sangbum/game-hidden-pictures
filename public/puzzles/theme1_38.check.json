@@ -10,8 +10,8 @@
     { "index": 3, "changedRatio": 0.12, "spill": 0 },
     { "index": 4, "changedRatio": 0.22, "spill": 0 },
     { "index": 5, "changedRatio": 0.63, "spill": 0 },
-    { "index": 6, "changedRatio": 0.07, "spill": 0 }
+    { "index": 6, "changedRatio": 0.5, "spill": 0 }
   ],
   "warnings": [],
-  "checkedAt": "2026-11-29T22:14:23"
+  "checkedAt": "2026-12-20T21:34:30"
 }

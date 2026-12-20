@@ -9,10 +9,10 @@
   "imageB": "assets/pairs/theme1_16_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 46.5, "y": 30.5, "w": 8, "h": 6 }, "target": "분홍 옷 서퍼의 물안경", "change": "빨간 물안경 → 파란 물안경", "en": "the red goggles of the surfer in the magenta wetsuit become blue", "recolor": { "from": "red", "to": "blue" } },
-    { "box": { "x": 84.5, "y": 20, "w": 5, "h": 9 }, "target": "오른쪽 나무에 걸린 등불", "change": "노란 불빛 → 파란 불빛", "en": "the lantern hanging from the tree on the right glows blue instead of yellow", "recolor": { "from": "yellow", "to": "blue" } },
-    { "box": { "x": 91.8, "y": 13, "w": 4, "h": 6.5 }, "target": "오른쪽 위 부엉이", "change": "갈색 눈 → 파란 눈", "en": "the brown eye of the small owl at the upper right becomes blue", "recolor": { "from": "brown", "to": "blue" } },
-    { "box": { "x": 0.5, "y": 94.5, "w": 4, "h": 5.5 }, "target": "왼쪽 아래 무당벌레", "change": "빨간 무당벌레 → 노란 무당벌레", "en": "the red ladybug at the bottom left corner becomes yellow", "recolor": { "from": "red", "to": "yellow" } },
-    { "box": { "x": 73.5, "y": 61.5, "w": 6.5, "h": 9 }, "target": "사과주 간판 컵", "change": "주황 컵 → 분홍 컵", "en": "the orange SPICED CIDER mug sign on the right becomes pink", "recolor": { "from": "orange", "to": "pink" } }
+    {"box":{"x":46.5,"y":30.5,"w":8,"h":6},"target":"분홍 옷 서퍼의 물안경","change":"빨간 물안경 → 파란 물안경","en":"the red goggles of the surfer in the magenta wetsuit become blue","recolor":{"from":"red","to":"blue"}},
+    {"box":{"x":84.5,"y":20,"w":5,"h":9},"target":"오른쪽 나무에 걸린 등불","change":"노란 불빛 → 파란 불빛","en":"the lantern hanging from the tree on the right glows blue instead of yellow","recolor":{"from":"yellow","to":"blue"}},
+    {"box":{"x":91.6,"y":13.3,"w":4,"h":6.8},"target":"오른쪽 위 부엉이","change":"갈색 부엉이 → 파란 부엉이","en":"오른쪽 위 부엉이: 갈색 부엉이 → 파란 부엉이","recolor":{"from":"any","to":"blue","poly":[[[92.24,13.79],[93.12,14.25],[94.48,13.88],[94.55,15.7],[95.02,16.7],[95.23,18.25],[94.62,19.62],[93.53,19.34],[92.58,18.62],[92.03,17.34],[92.37,15.79]]]}},
+    {"box":{"x":0.5,"y":94.5,"w":4,"h":5.5},"target":"왼쪽 아래 무당벌레","change":"빨간 무당벌레 → 노란 무당벌레","en":"the red ladybug at the bottom left corner becomes yellow","recolor":{"from":"red","to":"yellow"}},
+    {"box":{"x":73.5,"y":61.5,"w":6.5,"h":9},"target":"사과주 간판 컵","change":"주황 컵 → 분홍 컵","en":"the orange SPICED CIDER mug sign on the right becomes pink","recolor":{"from":"orange","to":"pink"}}
   ]
 }

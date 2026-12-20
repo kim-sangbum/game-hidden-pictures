@@ -9,12 +9,12 @@
   "imageB": "assets/pairs/theme1_42_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 37, "y": 47.5, "w": 8, "h": 8 }, "target": "배 돛의 단풍잎", "change": "빨간 단풍잎 → 초록 단풍잎", "en": "the red maple leaf printed on the pink sail becomes green", "recolor": { "from": "red", "to": "green" } },
-    { "box": { "x": 44.5, "y": 9.5, "w": 7, "h": 8 }, "target": "위쪽 빨간 버섯", "change": "빨간 버섯 → 보라 버섯", "en": "the big red spotted mushroom at the top becomes purple spotted", "recolor": { "from": "red", "to": "purple" } },
-    { "box": { "x": 92.2, "y": 66.2, "w": 3.6, "h": 4.0 }, "target": "오른쪽 보라 단추", "change": "보라 단추 → 빨간 단추", "en": "the purple button on the right bank becomes red", "recolor": { "from": "purple", "to": "red" } },
-    { "box": { "x": 22, "y": 56, "w": 4.5, "h": 6 }, "target": "뗏목 위 아이의 보라 옷", "change": "보라 옷 → 초록 옷", "en": "the purple shirt of the child sitting on the pinecone raft at the left becomes green", "recolor": { "from": "purple", "to": "green" } },
-    { "box": { "x": 59, "y": 59.5, "w": 6, "h": 7 }, "target": "가운데 체크 깃발", "change": "흑백 체크 깃발 → 빨강·검정 체크 깃발", "en": "the white squares of the checkered flag on the water strider in the middle become red", "recolor": { "from": "white", "to": "red" } },
-    { "box": { "x": 2, "y": 26, "w": 6, "h": 6 }, "target": "왼쪽 빨간 꽃", "change": "빨간 꽃 → 노란 꽃", "en": "the red flower at the far left becomes yellow", "recolor": { "from": "red", "to": "yellow" } },
-    { "box": { "x": 36.5, "y": 19, "w": 4.5, "h": 4.5 }, "target": "왼쪽 위 노란 단추", "change": "노란 단추 → 파란 단추", "en": "the yellow button lying on the grass at the upper left becomes blue", "recolor": { "from": "yellow", "to": "blue" } }
+    {"box":{"x":37,"y":47.5,"w":8,"h":8},"target":"배 돛의 단풍잎","change":"빨간 단풍잎 → 초록 단풍잎","en":"the red maple leaf printed on the pink sail becomes green","recolor":{"from":"red","to":"green"}},
+    {"box":{"x":44.5,"y":9.5,"w":7,"h":8},"target":"위쪽 빨간 버섯","change":"빨간 버섯 → 보라 버섯","en":"the big red spotted mushroom at the top becomes purple spotted","recolor":{"from":"red","to":"purple"}},
+    {"box":{"x":92.2,"y":66.2,"w":3.6,"h":4},"target":"오른쪽 보라 단추","change":"보라 단추 → 빨간 단추","en":"the purple button on the right bank becomes red","recolor":{"from":"purple","to":"red"}},
+    {"box":{"x":22,"y":56,"w":4.5,"h":6},"target":"뗏목 위 아이의 보라 옷","change":"보라 옷 → 초록 옷","en":"the purple shirt of the child sitting on the pinecone raft at the left becomes green","recolor":{"from":"purple","to":"green"}},
+    {"box":{"x":59.3,"y":60.5,"w":3.7,"h":4.7},"target":"가운데 체크 깃발","change":"흑백 체크 깃발 → 빨간 깃발","en":"가운데 체크 깃발: 흑백 체크 깃발 → 빨간 깃발","recolor":{"from":"any","to":"red","dark":true,"poly":[[[59.73,62.33],[61.83,60.98],[62.59,63.23],[60.49,64.69]]]}},
+    {"box":{"x":2,"y":26,"w":6,"h":6},"target":"왼쪽 빨간 꽃","change":"빨간 꽃 → 노란 꽃","en":"the red flower at the far left becomes yellow","recolor":{"from":"red","to":"yellow"}},
+    {"box":{"x":36.5,"y":19,"w":4.5,"h":4.5},"target":"왼쪽 위 노란 단추","change":"노란 단추 → 파란 단추","en":"the yellow button lying on the grass at the upper left becomes blue","recolor":{"from":"yellow","to":"blue"}}
   ]
 }

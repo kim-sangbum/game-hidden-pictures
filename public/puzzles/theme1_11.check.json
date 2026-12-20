@@ -6,10 +6,10 @@
   "boxes": [
     { "index": 0, "changedRatio": 0.3, "spill": 0 },
     { "index": 1, "changedRatio": 0.69, "spill": 0 },
-    { "index": 2, "changedRatio": 0.1, "spill": 0 },
-    { "index": 3, "changedRatio": 0.09, "spill": 0 },
+    { "index": 2, "changedRatio": 0.31, "spill": 0 },
+    { "index": 3, "changedRatio": 0.39, "spill": 0 },
     { "index": 4, "changedRatio": 0.52, "spill": 0 }
   ],
   "warnings": [],
-  "checkedAt": "2026-11-29T22:13:50"
+  "checkedAt": "2026-12-20T21:34:30"
 }

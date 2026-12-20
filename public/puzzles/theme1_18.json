@@ -9,10 +9,10 @@
   "imageB": "assets/pairs/theme1_18_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 51, "y": 82, "w": 6.5, "h": 7.5 }, "target": "바닥의 초록 개구리", "change": "초록 개구리 → 주황 개구리", "en": "the green frog on the floor under the table becomes orange", "recolor": { "from": "green", "to": "orange" } },
-    { "box": { "x": 81.5, "y": 19, "w": 9.5, "h": 12.5 }, "target": "오른쪽 위 부엉이", "change": "금색 안경 → 빨간 안경", "en": "the round golden glasses of the owl on the upper right shelf become red", "recolor": { "from": "gold", "to": "red" } },
-    { "box": { "x": 70, "y": 29, "w": 10.5, "h": 14 }, "target": "오른쪽 금색 솥", "change": "금색 솥 → 은색 솥", "en": "the golden cauldron bubbling on the right becomes silver", "recolor": { "from": "gold", "to": "silver" } },
-    { "box": { "x": 94.5, "y": 1.5, "w": 5, "h": 7 }, "target": "오른쪽 위 구석 초승달", "change": "금색 초승달 → 은색 초승달", "en": "the small golden crescent moon in the top right corner becomes silver", "recolor": { "from": "gold", "to": "silver" } },
-    { "box": { "x": 84.5, "y": 42, "w": 9, "h": 9 }, "target": "오른쪽 흰 절구", "change": "하얀 절구 → 분홍 절구", "en": "the white mortar bowl on the right counter becomes pink", "recolor": { "from": "white", "to": "pink" } }
+    {"box":{"x":51,"y":82,"w":6.5,"h":7.5},"target":"바닥의 초록 개구리","change":"초록 개구리 → 주황 개구리","en":"the green frog on the floor under the table becomes orange","recolor":{"from":"green","to":"orange"}},
+    {"box":{"x":82.3,"y":18,"w":8.1,"h":12.9},"target":"오른쪽 위 부엉이","change":"분홍 부엉이 → 파란 부엉이","en":"오른쪽 위 부엉이: 분홍 부엉이 → 파란 부엉이","recolor":{"from":"any","to":"blue","poly":[[[83.99,18.48],[85.19,19.19],[87.31,18.84],[88.91,19.73],[89.04,23.11],[89.97,26.67],[89.71,29.17],[87.85,30.42],[85.45,30.24],[83.59,28.81],[82.66,25.61],[83.06,23.83],[83.19,20.98]]]}},
+    {"box":{"x":70,"y":29,"w":10.5,"h":14},"target":"오른쪽 금색 솥","change":"금색 솥 → 은색 솥","en":"the golden cauldron bubbling on the right becomes silver","recolor":{"from":"gold","to":"silver"}},
+    {"box":{"x":94.5,"y":1.5,"w":5,"h":7},"target":"오른쪽 위 구석 초승달","change":"금색 초승달 → 은색 초승달","en":"the small golden crescent moon in the top right corner becomes silver","recolor":{"from":"gold","to":"silver"}},
+    {"box":{"x":84.5,"y":42,"w":9,"h":9},"target":"오른쪽 흰 절구","change":"하얀 절구 → 분홍 절구","en":"the white mortar bowl on the right counter becomes pink","recolor":{"from":"white","to":"pink"}}
   ]
 }

@@ -9,6 +9,9 @@
 > - 색 이름: red orange yellow gold green mint teal lightblue blue navy purple pink magenta brown white silver grey black cream bluegrey redorange any
 >   (`any`는 from에만 쓸 수 있다)
 > - `"solid": true`: 상자를 물건에 딱 맞게 그렸을 때 쓴다. 같은 색이 상자 밖으로 이어져도 배경으로 보지 않는다.
+> - `"poly": [[[x,y], ...]]`: 물건 모양(그림 크기에 대한 퍼센트)대로 안쪽 전체를 칠한다. 반쪽만 칠해지거나 배경에 번질 때 쓴다. 두 번째 모양은 구멍이 된다. 검은 물건은 `"dark": true`를 함께 쓴다.
+> - 작업 파일 맨 바깥의 `recolorBase`: 그 그림(Gemini 결과)에서 시작해 `recolor`가 있는 곳만 원본에서 다시 칠한다 (theme2_30, theme2_39).
+> - **작은 물건의 색만 살짝 바꾸지 않는다.** 폭 640px로 줄였을 때 뚜렷하게 바뀐 점이 100개보다 적으면 아이가 찾기 어렵다. 물건 전체를 반대되는 색으로 칠하거나 없앤다.
 > - **상자는 물건 전체를 덮어야 한다.** 일부만 덮으면 색이 반쪽만 바뀐다.
 > - 게임에 반영하기: `npm run export-pairs` → `src/data/pairPuzzles.json` 이 다시 만들어진다. (7단계)
 

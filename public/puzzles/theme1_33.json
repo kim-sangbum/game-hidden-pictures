@@ -9,12 +9,12 @@
   "imageB": "assets/pairs/theme1_33_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 8, "y": 2.5, "w": 12.5, "h": 16 }, "target": "왼쪽 위 열기구", "change": "무지개 열기구 → 빨간 열기구", "en": "the rainbow striped hot air balloon at the upper left becomes plain red", "recolor": { "from": "any", "to": "red" } },
-    { "box": { "x": 25.5, "y": 21.5, "w": 5, "h": 5 }, "target": "하늘의 노란 나비", "change": "노란 나비 → 파란 나비", "en": "the small yellow butterfly flying near the window at the left becomes blue", "recolor": { "from": "yellow", "to": "blue" } },
-    { "box": { "x": 71.5, "y": 53, "w": 8, "h": 6.5 }, "target": "보라 베레모 요정", "change": "보라 베레모 → 빨간 베레모", "en": "the purple beret of the fairy standing near the paint machine on the right becomes red", "recolor": { "from": "purple", "to": "red" } },
-    { "box": { "x": 93.5, "y": 48, "w": 6, "h": 9 }, "target": "오른쪽 고양이", "change": "주황 고양이 → 회색 고양이", "en": "the orange cat sitting on the right shelf becomes grey", "recolor": { "from": "orange", "to": "grey" } },
-    { "box": { "x": 69.5, "y": 8, "w": 6.5, "h": 8.5 }, "target": "위쪽 작은 그림", "change": "작은 그림 속 색 → 파란색", "en": "the colors in the small painting on the easel at the top center become blue", "recolor": { "from": "any", "to": "blue" } },
-    { "box": { "x": 77, "y": 1, "w": 6, "h": 6 }, "target": "오른쪽 위 노란 별", "change": "노란 별 → 초록 별", "en": "the small yellow star at the top right becomes green", "recolor": { "from": "yellow", "to": "green" } },
-    { "box": { "x": 93.5, "y": 76, "w": 6, "h": 7.5 }, "target": "오른쪽 아래 하얀 고양이", "change": "하얀 고양이 → 검은 고양이", "en": "the small white cat at the lower right edge becomes black", "recolor": { "from": "white", "to": "black" } }
+    {"box":{"x":8,"y":2.5,"w":12.5,"h":16},"target":"왼쪽 위 열기구","change":"무지개 열기구 → 빨간 열기구","en":"the rainbow striped hot air balloon at the upper left becomes plain red","recolor":{"from":"any","to":"red"}},
+    {"box":{"x":25.5,"y":21.5,"w":5,"h":5},"target":"하늘의 노란 나비","change":"노란 나비 → 파란 나비","en":"the small yellow butterfly flying near the window at the left becomes blue","recolor":{"from":"yellow","to":"blue"}},
+    {"box":{"x":71.5,"y":53,"w":8,"h":6.5},"target":"보라 베레모 요정","change":"보라 베레모 → 빨간 베레모","en":"the purple beret of the fairy standing near the paint machine on the right becomes red","recolor":{"from":"purple","to":"red"}},
+    {"box":{"x":93.5,"y":48,"w":6,"h":9},"target":"오른쪽 고양이","change":"주황 고양이 → 회색 고양이","en":"the orange cat sitting on the right shelf becomes grey","recolor":{"from":"orange","to":"grey"}},
+    {"box":{"x":69.9,"y":8.5,"w":5,"h":6},"target":"위쪽 작은 그림","change":"하얀 그림 → 파란 그림","en":"위쪽 작은 그림: 하얀 그림 → 파란 그림","recolor":{"from":"any","to":"blue","poly":[[[70.93,8.96],[74.48,10.06],[73.84,13.96],[70.29,12.74]]]}},
+    {"box":{"x":77,"y":1,"w":6,"h":6},"target":"오른쪽 위 노란 별","change":"노란 별 → 초록 별","en":"the small yellow star at the top right becomes green","recolor":{"from":"yellow","to":"green"}},
+    {"box":{"x":93.5,"y":76,"w":6,"h":7.5},"target":"오른쪽 아래 하얀 고양이","change":"하얀 고양이 → 검은 고양이","en":"the small white cat at the lower right edge becomes black","recolor":{"from":"white","to":"black"}}
   ]
 }

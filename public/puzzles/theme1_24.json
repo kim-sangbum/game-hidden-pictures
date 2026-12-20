@@ -9,10 +9,10 @@
   "imageB": "assets/pairs/theme1_24_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 17, "y": 35.5, "w": 4, "h": 6 }, "target": "과자집 문의 화환", "change": "초록 화환 → 빨간 화환", "en": "the green wreath on the door of the gingerbread house becomes red", "recolor": { "from": "green", "to": "red" } },
-    { "box": { "x": 90.5, "y": 52, "w": 5, "h": 5.5 }, "target": "오른쪽 눈사람 모자", "change": "보라 → 초록", "en": "the purple part of the 오른쪽 눈사람 모자 becomes green", "recolor": { "from": "purple", "to": "green" } },
-    { "box": { "x": 12.5, "y": 86, "w": 4.5, "h": 8 }, "target": "왼쪽 아래 노란 등불", "change": "노란 등불 → 초록 등불", "en": "the yellow paper lantern on the string at the lower left becomes green", "recolor": { "from": "yellow", "to": "green" } },
-    { "box": { "x": 34.5, "y": 34.5, "w": 4.5, "h": 5 }, "target": "왼쪽 빨간 버섯", "change": "빨간 버섯 → 파란 버섯", "en": "the red white-spotted mushroom near the left fire pit becomes blue", "recolor": { "from": "red", "to": "blue" } },
-    { "box": { "x": 75, "y": 82.5, "w": 4.5, "h": 5 }, "target": "아래쪽 파랑새", "change": "파랑새 → 빨간 새", "en": "the little blue bird perched on the rope at the bottom becomes a red cardinal", "recolor": { "from": "blue", "to": "red" } }
+    {"box":{"x":17,"y":37,"w":3.2,"h":6.1},"target":"과자집 문","change":"갈색 문 → 파란 문","en":"과자집 문: 갈색 문 → 파란 문","recolor":{"from":"any","to":"blue","poly":[[[18.37,37.49],[19.13,37.49],[19.63,38.08],[19.75,39.34],[19.82,42.62],[17.43,42.62],[17.43,38.92],[17.81,37.91]]]}},
+    {"box":{"x":90.5,"y":52,"w":5,"h":5.5},"target":"오른쪽 눈사람 모자","change":"보라 → 초록","en":"the purple part of the 오른쪽 눈사람 모자 becomes green","recolor":{"from":"purple","to":"green"}},
+    {"box":{"x":12.5,"y":86,"w":4.5,"h":8},"target":"왼쪽 아래 노란 등불","change":"노란 등불 → 초록 등불","en":"the yellow paper lantern on the string at the lower left becomes green","recolor":{"from":"yellow","to":"green"}},
+    {"box":{"x":34.5,"y":34.5,"w":4.5,"h":5},"target":"왼쪽 빨간 버섯","change":"빨간 버섯 → 파란 버섯","en":"the red white-spotted mushroom near the left fire pit becomes blue","recolor":{"from":"red","to":"blue"}},
+    {"box":{"x":74.8,"y":82.5,"w":4.1,"h":4.5},"target":"아래쪽 파랑새","change":"파랑새 → 노란 새","en":"아래쪽 파랑새: 파랑새 → 노란 새","recolor":{"from":"any","to":"yellow","poly":[[[75.68,83.31],[77,82.98],[76.87,83.99],[77.5,84.49],[77.88,85.17],[78.51,84.92],[78.51,85.25],[78.01,85.59],[78.38,86.1],[78.19,86.35],[77.12,86.1],[76.62,86.43],[75.86,86.1],[75.61,85.25],[75.23,84.41]]]}}
   ]
 }

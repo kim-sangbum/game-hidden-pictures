@@ -5,11 +5,11 @@
   "editedNoise": 0,
   "boxes": [
     { "index": 0, "changedRatio": 0.3, "spill": 0 },
-    { "index": 1, "changedRatio": 0.05, "spill": 0 },
+    { "index": 1, "changedRatio": 0.63, "spill": 0 },
     { "index": 2, "changedRatio": 0.1, "spill": 0 },
     { "index": 3, "changedRatio": 0.17, "spill": 0 },
     { "index": 4, "changedRatio": 0.27, "spill": 0 }
   ],
   "warnings": [],
-  "checkedAt": "2026-11-29T22:13:59"
+  "checkedAt": "2026-12-20T21:34:35"
 }

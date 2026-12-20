@@ -1,3 +1,7 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
 # 숨은그림찾기 (틀린그림찾기) 게임
 
 어린이용 브라우저 틀린그림찾기 게임. 좌/우 두 그림을 비교해 다른 곳을 터치해 찾는다.
@@ -39,18 +43,21 @@ React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이�
   - `FriendsWidget.tsx` — 친구 상태·URL 공유
   - `CharacterRenderer.tsx` — 캐릭터 스티커 그리기
 - `src/utils/`
-  - `puzzleGenerator.ts` — 퍼즐 생성. 일러스트 퍼즐 정의(`AI_ILLUSTRATION_PUZZLES`)와 스티커 무작위 퍼즐
-  - `stagesData.ts` — 테마별 50개 라운드 목록(제목·설명·대표 이미지). 목차 화면에서만 사용
+  - `puzzleGenerator.ts` — 라운드에 맞는 퍼즐 고르기·만들기 (아래 "퍼즐이 정해지는 순서")
+  - `stagesData.ts` — 테마별 50개 라운드 목록(제목·설명·대표 이미지). 목차 화면과 게임 화면의 제목·부제에 함께 쓴다
   - `characterCatalog.ts`, `stickers.tsx` — 스티커 퍼즐용 캐릭터 목록·SVG
   - `auth.ts` — localStorage 기반 계정(닉네임 + 4자리 PIN)
-  - `sound.ts` — 효과음
+  - `sound.ts` — 효과음(`sound`)과 배경음악(`bgm`). 음원 파일 없이 Web Audio API로 만든다
+- `src/data/pairPuzzles.json` — 게임이 읽는 짝 그림 데이터. **자동 생성 파일이라 직접 고치지 않는다** (`npm run export-pairs`)
 - `public/assets/` — 그림 파일(jpg). `*_original.jpg` / `*_diff.jpg`가 한 쌍의 퍼즐(예전 방식)
 - `public/puzzles/` — 틀린 그림 짝 작업 파일(`<ID>.json`)과 검사 결과(`<ID>.check.json`), 목록(`index.json`)
 - `public/assets/pairs/` — 합성으로 만든 짝 그림(`<ID>_a.jpg`, `<ID>_b.jpg`)
 - `tools/make-pair.ps1` — 짝 그림 합성·검사 도구 (`npm run pair -- <ID> <모드>`)
 - `tools/recolor.ps1` — 색 바꾸기로 고친 그림 만들기 (`npm run recolor -- <ID>`). 테마1 짝 그림은 이 방식으로 만든다
+  - **작은 물건의 색만 살짝 바꾸지 않는다.** 아이가 찾지 못한다 (2026-12-20 사용자 의견). 물건 전체를 반대되는 색으로 칠하거나(`recolor.poly`) 물건을 없앤다. 사용법은 `docs/PAIR_WORKFLOW.md`
 - 테마2 짝 그림은 사용자가 Gemini 웹/앱에서 직접 만든다 (유료 API는 쓰지 않는다). 도구:
   - `tools/gemini-specs.mjs` — 번호별 바꿀 곳 목록 (1~25번 5곳, 26~50번 7곳)
+  - `node tools/gemini-make-json.mjs 05 06` — 위 목록으로 작업 파일(`public/puzzles/theme2_NN.json`)을 만든다. `proposed` 상태인 파일만 덮어쓴다
   - `npm run gemini-grid -- 05` — 원본에 10% 눈금을 그린 그림 (`work/preview/grid/`)
   - `npm run gemini-plan -- 05,06` — 작업 파일 + 상자 그림 + 확인용 그림 (`work/preview/check_*.png`)
   - `npm run gemini-pack -- 05 06` — Gemini에 올릴 묶음 (`work/gemini/theme2_NN/`)
@@ -79,16 +86,27 @@ React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이�
 - 테마2의 일부 라운드는 테마2 전용 파일이 아니라 예전 그림을 쓴다
   (`hr_1` → `sejong_library_original.jpg`, `hr_3` → `stage2_original.jpg`).
 
+## 퍼즐이 정해지는 순서
+`generatePuzzle(단계, 라운드, 테마, 놀이 종류)`는 아래 순서로 찾고, 먼저 나온 것을 쓴다.
+1. `pairPuzzles.json`의 짝 그림: 고른 놀이 종류 → 없으면 같은 라운드의 다른 종류
+2. `AI_ILLUSTRATION_PUZZLES`의 `{테마}_{단계}_{라운드}` → 없으면 `{테마}_1_1`(홀수 라운드) / `{테마}_1_2`(짝수 라운드)
+3. 스티커 무작위 퍼즐
+
+- 테마1은 50라운드 모두 1번에서 끝난다. 그래서 안티그래비티가 `AI_ILLUSTRATION_PUZZLES`에 넣은 `teenieping_*` 항목은 **게임에 나오지 않는다.** 새 diff 그림은 짝 그림 작업(`public/puzzles/theme1_NN_diff.json` → 합성 → `export-pairs`)을 거쳐야 나온다.
+- `export-pairs`는 상태가 `approved`·`composed`·`verified`이고, 검사 결과에서 상자 밖 변화가 0인 것만 내보낸다. 빠진 그림과 이유는 실행 결과의 "건너뜀"에 나온다.
+
 ## 퍼즐 데이터의 현재 상태
 - **테마1 50라운드는 짝 그림이 게임에 연결되어 있다** (2026-12-02).
   - 데이터: `src/data/pairPuzzles.json`. `npm run export-pairs`가 `public/puzzles/`에서 만든다. 짝 그림을 고치면 다시 실행한다.
   - 단계 s, 라운드 r → `theme1_{(s-1)*5+r}`. 정답은 상자(`Difference.box`)로 판정한다. 그림판은 그림 비율(`PuzzleData.aspectRatio`)에 맞춘다.
-- 테마2는 23라운드(02, 04~21, 23~26)가 연결되어 있다 (2026-12-07). 나머지는 예전 일러스트 퍼즐 2개(`heroes_1_1`, `heroes_1_2`)를 홀수/짝수 라운드로 번갈아 쓴다.
+- 테마1 틀린그림찾기는 1~25번이 연결되어 있다 (2026-12-20). 26번부터는 색 변경 그림이 대신 나온다.
+- 테마2는 39라운드(02, 04~41)가 연결되어 있다 (2026-12-20). 42~50번은 바꿀 곳 목록이 아직 없다. 나머지 라운드는 예전 일러스트 퍼즐 2개(`heroes_1_1`, `heroes_1_2`)를 홀수/짝수 라운드로 번갈아 쓴다.
 - 놀이 종류: `kind`가 `color`면 틀린색찾기(테마1 색 변경), `picture`면 틀린그림찾기(테마1 diff, 테마2 전부). 고른 종류가 없는 라운드는 다른 종류로 채운다.
 - `cute_animals` 테마는 일러스트 없이 스티커 무작위 퍼즐을 쓴다.
 - 정답 좌표는 그림 크기에 대한 **퍼센트(0~100)** 값이고, `radius`도 퍼센트다.
 
 ## 주의할 점
+- 배경음악 곡을 추가할 때는 `sound.ts`의 `TRACKS`, `BgmTrack` 타입, `voices` 초깃값 세 곳에 같은 이름을 넣는다. 어떤 곡을 틀지는 `App.tsx`의 `bgmTrack`이 정한다.
 - `tools/*.ps1`은 **BOM이 있는 UTF-8**로 저장해야 한다. Windows PowerShell 5.1은 BOM이 없으면 한글을 깨뜨린다.
 - 개발 서버(Vite)는 없는 파일을 요청해도 404 대신 `index.html`을 돌려준다. fetch로 JSON을 읽을 때는 content-type을 확인한다.
 - 계정 PIN이 localStorage에 평문으로 저장된다. 가족용 로컬 게임이라 현재는 허용하지만 온라인화하면 바꿔야 한다.

@@ -1,0 +1,19 @@
+{
+  "size": "1200x896",
+  "editedSize": "1157x864",
+  "outsideChangedPixels": 0,
+  "editedNoise": 17.13,
+  "boxes": [
+    { "index": 0, "changedRatio": 0.63, "spill": 30.32 },
+    { "index": 1, "changedRatio": 0.25, "spill": 16.78 },
+    { "index": 2, "changedRatio": 0.28, "spill": 23.23 },
+    { "index": 3, "changedRatio": 0.67, "spill": 55.77 },
+    { "index": 4, "changedRatio": 0.54, "spill": 16.15 },
+    { "index": 5, "changedRatio": 0.38, "spill": 27.04 },
+    { "index": 6, "changedRatio": 0.58, "spill": 19.59 }
+  ],
+  "warnings": [
+    "제미나이 그림 크기(1157x864)가 원본(1200x896)과 달라서 맞춰 늘렸어요. 위치가 어긋났는지 확인하세요."
+  ],
+  "checkedAt": "2026-12-20T21:31:23"
+}

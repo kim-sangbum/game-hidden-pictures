@@ -9,12 +9,12 @@
   "imageB": "assets/pairs/theme1_43_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 37, "y": 18, "w": 6, "h": 8.5 }, "target": "왼쪽 등불", "change": "노란 불빛 → 파란 불빛", "en": "the glowing yellow lantern hanging at the upper left of the mine glows blue", "recolor": { "from": "yellow", "to": "blue" } },
-    { "box": { "x": 49.5, "y": 52, "w": 6.5, "h": 7.5 }, "target": "초록 손수레", "change": "초록 수레 → 빨간 수레", "en": "the green wheelbarrow full of jellybeans in the middle becomes red", "recolor": { "from": "green", "to": "red" } },
-    { "box": { "x": 43, "y": 82, "w": 9, "h": 9 }, "target": "아래쪽 두더지", "change": "갈색 두더지 → 회색 두더지", "en": "the small brown mole next to the wheelbarrow at the bottom becomes grey", "recolor": { "from": "brown", "to": "grey" } },
-    { "box": { "x": 90, "y": 17.5, "w": 6, "h": 8 }, "target": "오른쪽 위 등불", "change": "노란 불빛 → 분홍 불빛", "en": "the glowing lantern hanging at the upper right glows pink instead of yellow", "recolor": { "from": "yellow", "to": "pink" } },
-    { "box": { "x": 2.5, "y": 2, "w": 5.5, "h": 8 }, "target": "왼쪽 위 보라 수정", "change": "보라 수정 → 초록 수정", "en": "the purple crystal at the top left corner becomes green", "recolor": { "from": "purple", "to": "green" } },
-    { "box": { "x": 80, "y": 13.5, "w": 5, "h": 5.5 }, "target": "오른쪽 위 자루", "change": "갈색 자루 → 빨간 자루", "en": "the small brown sack hanging at the upper right becomes red", "recolor": { "from": "brown", "to": "red" } },
-    { "box": { "x": 56.5, "y": 43, "w": 5.5, "h": 6.5 }, "target": "갱도 안 노란 헬멧 요정", "change": "노란 헬멧 → 빨간 헬멧", "en": "the yellow helmet of the little fairy inside the dark tunnel becomes red", "recolor": { "from": "yellow", "to": "red" } }
+    {"box":{"x":37,"y":18,"w":6,"h":8.5},"target":"왼쪽 등불","change":"노란 불빛 → 파란 불빛","en":"the glowing yellow lantern hanging at the upper left of the mine glows blue","recolor":{"from":"yellow","to":"blue"}},
+    {"box":{"x":49.5,"y":52,"w":6.5,"h":7.5},"target":"초록 손수레","change":"초록 수레 → 빨간 수레","en":"the green wheelbarrow full of jellybeans in the middle becomes red","recolor":{"from":"green","to":"red"}},
+    {"box":{"x":46.7,"y":81.4,"w":4.6,"h":7.2},"target":"아래쪽 두더지","change":"갈색 두더지 → 파란 두더지","en":"아래쪽 두더지: 갈색 두더지 → 파란 두더지","recolor":{"from":"any","to":"blue","poly":[[[48,82.62],[49.26,81.94],[50.27,82.79],[50.9,84.81],[50.78,86.84],[49.52,88.19],[48.26,87.34],[47.75,85.15],[47.12,84.31]]]}},
+    {"box":{"x":90,"y":17.5,"w":6,"h":8},"target":"오른쪽 위 등불","change":"노란 불빛 → 분홍 불빛","en":"the glowing lantern hanging at the upper right glows pink instead of yellow","recolor":{"from":"yellow","to":"pink"}},
+    {"box":{"x":2.5,"y":2,"w":5.5,"h":8},"target":"왼쪽 위 보라 수정","change":"보라 수정 → 초록 수정","en":"the purple crystal at the top left corner becomes green","recolor":{"from":"purple","to":"green"}},
+    {"box":{"x":79.4,"y":12,"w":4.6,"h":7.6},"target":"오른쪽 위 자루","change":"갈색 자루 → 파란 자루","en":"오른쪽 위 자루: 갈색 자루 → 파란 자루","recolor":{"from":"any","to":"blue","poly":[[[81.38,12.5],[82.64,12.5],[82.64,13.63],[82.22,14.19],[83.2,15.31],[83.62,17],[83.34,18.69],[81.8,19.06],[80.4,18.69],[80.19,17.19],[80.68,15.88],[79.84,15.69],[79.91,15.22],[80.68,15.03],[81.38,14.19]]]}},
+    {"box":{"x":56.5,"y":43,"w":5.5,"h":6.5},"target":"갱도 안 노란 헬멧 요정","change":"노란 헬멧 → 빨간 헬멧","en":"the yellow helmet of the little fairy inside the dark tunnel becomes red","recolor":{"from":"yellow","to":"red"}}
   ]
 }

@@ -9,12 +9,12 @@
   "imageB": "assets/pairs/theme1_39_b.jpg",
   "status": "approved",
   "changes": [
-    { "box": { "x": 64.5, "y": 8.5, "w": 5, "h": 4.5 }, "target": "하늘의 작은 빨간 별", "change": "분홍 별 → 노란 별", "en": "the small pink star floating at the upper middle becomes yellow", "recolor": { "from": "pink", "to": "yellow" } },
-    { "box": { "x": 69, "y": 3.5, "w": 11, "h": 10 }, "target": "하늘을 나는 하얀 다람쥐", "change": "하얀 날다람쥐 → 갈색 날다람쥐", "en": "the white flying squirrel carrying a pilot at the top becomes brown", "recolor": { "from": "white", "to": "brown" } },
-    { "box": { "x": 3.5, "y": 36.5, "w": 6, "h": 6 }, "target": "왼쪽 섬의 빨간 사탕", "change": "빨간 막대사탕 → 파란 막대사탕", "en": "the small red lollipop on top of the floating cake island at the left becomes blue", "recolor": { "from": "red", "to": "blue" } },
-    { "box": { "x": 91.5, "y": 38.5, "w": 6, "h": 7 }, "target": "오른쪽 날아가는 무당벌레", "change": "빨간 무당벌레 → 초록 무당벌레", "en": "the red flying ladybug at the right becomes green", "recolor": { "from": "red", "to": "green" } },
-    { "box": { "x": 63, "y": 76.5, "w": 6, "h": 10 }, "target": "아래쪽 작은 초록 풍선", "change": "초록 열기구 → 빨간 열기구", "en": "the tiny green hot air balloon at the bottom becomes red", "recolor": { "from": "green", "to": "red" } },
-    { "box": { "x": 59, "y": 91, "w": 4, "h": 8 }, "target": "아래쪽 막대사탕", "change": "분홍 사탕 → 초록 사탕", "en": "the pink lollipop at the bottom center becomes green", "recolor": { "from": "pink", "to": "green" } },
-    { "box": { "x": 77.5, "y": 69, "w": 7, "h": 7 }, "target": "바구니의 빨간 조타륜", "change": "빨간 조타륜 → 파란 조타륜", "en": "the red ship wheel on the right balloon basket becomes blue", "recolor": { "from": "red", "to": "blue" } }
+    {"box":{"x":64.5,"y":8.5,"w":5,"h":4.5},"target":"하늘의 작은 빨간 별","change":"분홍 별 → 노란 별","en":"the small pink star floating at the upper middle becomes yellow","recolor":{"from":"pink","to":"yellow"}},
+    {"box":{"x":69,"y":3.5,"w":11,"h":10},"target":"하늘을 나는 하얀 다람쥐","change":"하얀 날다람쥐 → 갈색 날다람쥐","en":"the white flying squirrel carrying a pilot at the top becomes brown","recolor":{"from":"white","to":"brown"}},
+    {"box":{"x":6.1,"y":35.9,"w":4.1,"h":5},"target":"왼쪽 섬의 하얀 크림","change":"하얀 크림 → 파란 크림","en":"왼쪽 섬의 하얀 크림: 하얀 크림 → 파란 크림","recolor":{"from":"any","to":"blue","poly":[[[8.01,36.35],[8.52,37.48],[9.36,38.04],[9.78,39.05],[9.36,39.95],[8.52,40.4],[7.17,40.06],[6.5,39.16],[6.75,38.04],[7.68,37.36]]]}},
+    {"box":{"x":91.5,"y":38.5,"w":6,"h":7},"target":"오른쪽 날아가는 무당벌레","change":"빨간 무당벌레 → 초록 무당벌레","en":"the red flying ladybug at the right becomes green","recolor":{"from":"red","to":"green"}},
+    {"box":{"x":63,"y":76.5,"w":6,"h":10},"target":"아래쪽 작은 초록 풍선","change":"초록 열기구 → 빨간 열기구","en":"the tiny green hot air balloon at the bottom becomes red","recolor":{"from":"green","to":"red"}},
+    {"box":{"x":59,"y":91,"w":4,"h":8},"target":"아래쪽 막대사탕","change":"분홍 사탕 → 초록 사탕","en":"the pink lollipop at the bottom center becomes green","recolor":{"from":"pink","to":"green"}},
+    {"box":{"x":77.5,"y":69,"w":7,"h":7},"target":"바구니의 빨간 조타륜","change":"빨간 조타륜 → 파란 조타륜","en":"the red ship wheel on the right balloon basket becomes blue","recolor":{"from":"red","to":"blue"}}
   ]
 }

@@ -7,11 +7,11 @@
     { "index": 0, "changedRatio": 0.16, "spill": 0 },
     { "index": 1, "changedRatio": 0.36, "spill": 43.02 },
     { "index": 2, "changedRatio": 0.17, "spill": 0 },
-    { "index": 3, "changedRatio": 0.11, "spill": 0 },
+    { "index": 3, "changedRatio": 0.36, "spill": 0 },
     { "index": 4, "changedRatio": 0.57, "spill": 7.78 },
     { "index": 5, "changedRatio": 0.08, "spill": 0 },
     { "index": 6, "changedRatio": 0.19, "spill": 0 }
   ],
   "warnings": [],
-  "checkedAt": "2026-11-29T22:14:12"
+  "checkedAt": "2026-12-20T21:34:33"
 }

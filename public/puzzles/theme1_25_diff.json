@@ -1,0 +1,63 @@
+{
+  "id": "theme1_25_diff",
+  "theme": "teenieping",
+  "title": "우산 속 피난처",
+  "stage": 5,
+  "source": "assets/theme1_25_umbrella_shelter.jpg",
+  "edited": "public/assets/theme1_25_umbrella_shelter_diff.jpg",
+  "imageA": "assets/pairs/theme1_25_a.jpg",
+  "imageB": "assets/pairs/theme1_25_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 20.8,
+        "y": 61.1,
+        "w": 7.1,
+        "h": 10.4
+      },
+      "target": "옷걸이 아래 빨간 장화가 파란색 장화로 바뀌었어요!",
+      "change": "옷걸이 아래 빨간 장화가 파란색 장화로 바뀌었어요!"
+    },
+    {
+      "box": {
+        "x": 28.4,
+        "y": 43.3,
+        "w": 6.5,
+        "h": 12.5
+      },
+      "target": "옷걸이에 걸린 분홍 양말이 초록색 양말로 바뀌었어요!",
+      "change": "옷걸이에 걸린 분홍 양말이 초록색 양말로 바뀌었어요!"
+    },
+    {
+      "box": {
+        "x": 52.8,
+        "y": 59.6,
+        "w": 5.8,
+        "h": 5.4
+      },
+      "target": "초록 개구리의 주황색 나비넥타이가 보라색으로 바뀌었어요!",
+      "change": "초록 개구리의 주황색 나비넥타이가 보라색으로 바뀌었어요!"
+    },
+    {
+      "box": {
+        "x": 66.4,
+        "y": 13.5,
+        "w": 7.6,
+        "h": 7
+      },
+      "target": "커다란 빨간 버섯 갓의 큰 하얀 반점이 하나 사라졌어요!",
+      "change": "커다란 빨간 버섯 갓의 큰 하얀 반점이 하나 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 74.8,
+        "y": 85.6,
+        "w": 7.2,
+        "h": 7.8
+      },
+      "target": "오른쪽 나무 벤치 아래 이끼 위에 있던 작은 달팽이가 사라졌어요!",
+      "change": "오른쪽 나무 벤치 아래 이끼 위에 있던 작은 달팽이가 사라졌어요!"
+    }
+  ]
+}
