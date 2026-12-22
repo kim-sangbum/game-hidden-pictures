@@ -475,6 +475,7 @@ export const App: React.FC = () => {
       {showStageClear && (
         <StageClearModal
           stage={stage}
+          maxStage={MAX_STAGES}
           earnedCoins={50 + hearts * 3}
           onContinue={handleNextStage}
           onOpenShop={() => {

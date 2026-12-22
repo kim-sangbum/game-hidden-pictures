@@ -323,6 +323,7 @@ export const RoundClearModal: React.FC<RoundClearModalProps> = ({ round, stage, 
 // ==========================================
 interface StageClearModalProps {
   stage: number;
+  maxStage: number;
   earnedCoins: number;
   onContinue: () => void;
   onOpenShop: () => void;
@@ -330,6 +331,7 @@ interface StageClearModalProps {
 
 export const StageClearModal: React.FC<StageClearModalProps> = ({
   stage,
+  maxStage,
   earnedCoins,
   onContinue,
   onOpenShop
@@ -362,7 +364,12 @@ export const StageClearModal: React.FC<StageClearModalProps> = ({
             onClick={onContinue}
             className="w-full py-3 bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 text-white font-bold text-lg rounded-2xl shadow-md flex items-center justify-center gap-2 active:scale-95 transition"
           >
-            <span>다음 단계 ({stage + 1}단계) 바로 가기 🚀</span>
+            {/* 마지막 단계를 깨면 1단계로 돌아간다 (App.tsx handleNextStage) */}
+            <span>
+              {stage >= maxStage
+                ? '모든 단계 성공! 1단계부터 다시 하기 🔁'
+                : `다음 단계 (${stage + 1}단계) 바로 가기 🚀`}
+            </span>
           </button>
         </div>
       </div>
