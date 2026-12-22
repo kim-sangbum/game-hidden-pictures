@@ -1,0 +1,83 @@
+{
+  "id": "theme2_44",
+  "theme": "heroes",
+  "title": "김유신의 갈라진 바위",
+  "stage": 9,
+  "source": "assets/theme2_44_kimyusin_split_boulder.jpg",
+  "edited": "work/edited/theme2_44_보정.png",
+  "imageA": "assets/pairs/theme2_44_a.jpg",
+  "imageB": "assets/pairs/theme2_44_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 86,
+        "y": 11.5,
+        "w": 6.5,
+        "h": 12.5
+      },
+      "target": "오른쪽 위 나뭇가지의 부엉이",
+      "change": "부엉이만 없애기"
+    },
+    {
+      "box": {
+        "x": 32,
+        "y": 26.5,
+        "w": 7.5,
+        "h": 20.5
+      },
+      "target": "가운데 왼쪽 이끼 낀 돌 석등",
+      "change": "석등만 없애고 뒤의 숲으로 채우기"
+    },
+    {
+      "box": {
+        "x": 92.5,
+        "y": 29.5,
+        "w": 7.5,
+        "h": 9.5
+      },
+      "target": "오른쪽 나무에 걸린 부채",
+      "change": "부채만 없애기"
+    },
+    {
+      "box": {
+        "x": 20.5,
+        "y": 72,
+        "w": 6.5,
+        "h": 13
+      },
+      "target": "왼쪽 사슴 사이의 흰 토끼",
+      "change": "토끼만 없애고 풀밭으로 채우기"
+    },
+    {
+      "box": {
+        "x": 0,
+        "y": 79.5,
+        "w": 5.5,
+        "h": 11.5
+      },
+      "target": "왼쪽 아래 빨간 버섯",
+      "change": "버섯만 없애기"
+    },
+    {
+      "box": {
+        "x": 40,
+        "y": 76.5,
+        "w": 9.5,
+        "h": 11
+      },
+      "target": "아래 가운데 바위 앞 풀밭",
+      "change": "주황 여우 한 마리를 새로 그리기"
+    },
+    {
+      "box": {
+        "x": 89.5,
+        "y": 84.5,
+        "w": 9,
+        "h": 15.5
+      },
+      "target": "오른쪽 아래 큰 갈색 항아리",
+      "change": "항아리만 없애고 풀과 바위로 채우기"
+    }
+  ]
+}

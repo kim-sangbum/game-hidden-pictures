@@ -1,0 +1,83 @@
+{
+  "id": "theme2_48",
+  "theme": "heroes",
+  "title": "권율의 행주산성 정령들",
+  "stage": 10,
+  "source": "assets/theme2_48_gwonyul_haengju_firebirds.jpg",
+  "edited": "work/edited/theme2_48.png",
+  "imageA": "assets/pairs/theme2_48_a.jpg",
+  "imageB": "assets/pairs/theme2_48_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 7,
+        "y": 5.5,
+        "w": 8.5,
+        "h": 11
+      },
+      "target": "왼쪽 위 나뭇가지의 까치",
+      "change": "까치만 없애기"
+    },
+    {
+      "box": {
+        "x": 27.5,
+        "y": 4.5,
+        "w": 14,
+        "h": 13
+      },
+      "target": "위쪽 왼쪽 큰 불새",
+      "change": "불새만 없애고 하늘로 채우기"
+    },
+    {
+      "box": {
+        "x": 69,
+        "y": 23.5,
+        "w": 8.5,
+        "h": 8
+      },
+      "target": "위쪽 성벽 위 검은 대포",
+      "change": "대포만 없애기"
+    },
+    {
+      "box": {
+        "x": 13,
+        "y": 47.5,
+        "w": 9,
+        "h": 12
+      },
+      "target": "왼쪽 큰 북의 태극 무늬",
+      "change": "태극 무늬를 없애고 흰 북면으로 채우기 (북 테두리는 그대로)"
+    },
+    {
+      "box": {
+        "x": 29.5,
+        "y": 78.5,
+        "w": 11,
+        "h": 11.5
+      },
+      "target": "아래 왼쪽 금화가 담긴 바구니",
+      "change": "바구니만 없애고 돌바닥으로 채우기"
+    },
+    {
+      "box": {
+        "x": 44.5,
+        "y": 72.5,
+        "w": 8.5,
+        "h": 14.5
+      },
+      "target": "아래 가운데 초록 동그란 친구",
+      "change": "초록 친구만 없애고 돌계단으로 채우기"
+    },
+    {
+      "box": {
+        "x": 89.5,
+        "y": 71.5,
+        "w": 10.5,
+        "h": 10.5
+      },
+      "target": "오른쪽 아래 나뭇가지의 까치",
+      "change": "까치만 없애기"
+    }
+  ]
+}

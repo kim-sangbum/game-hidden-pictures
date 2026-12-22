@@ -1,0 +1,83 @@
+{
+  "id": "theme2_45",
+  "theme": "heroes",
+  "title": "궁예의 미륵 도량",
+  "stage": 9,
+  "source": "assets/theme2_45_gungye_maitreya_sanctuary.jpg",
+  "edited": "work/edited/theme2_45.png",
+  "imageA": "assets/pairs/theme2_45_a.jpg",
+  "imageB": "assets/pairs/theme2_45_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 17.5,
+        "y": 7.5,
+        "w": 6,
+        "h": 8.5
+      },
+      "target": "왼쪽 위 하늘의 흰 비둘기",
+      "change": "비둘기만 없애기"
+    },
+    {
+      "box": {
+        "x": 77.5,
+        "y": 43.5,
+        "w": 10,
+        "h": 19
+      },
+      "target": "오른쪽 깃대의 줄무늬 깃발 천",
+      "change": "깃발 천만 없애기 (깃대는 그대로)"
+    },
+    {
+      "box": {
+        "x": 66.5,
+        "y": 61.5,
+        "w": 7.5,
+        "h": 15
+      },
+      "target": "오른쪽 난간 앞 두 손 모은 작은 스님",
+      "change": "스님만 없애고 돌바닥으로 채우기"
+    },
+    {
+      "box": {
+        "x": 6,
+        "y": 78.5,
+        "w": 7.5,
+        "h": 10
+      },
+      "target": "왼쪽 아래 갈색 다람쥐",
+      "change": "다람쥐만 없애기"
+    },
+    {
+      "box": {
+        "x": 21,
+        "y": 87.5,
+        "w": 7,
+        "h": 10
+      },
+      "target": "아래 왼쪽 비둘기 두 마리 중 오른쪽 비둘기",
+      "change": "오른쪽 비둘기만 없애기"
+    },
+    {
+      "box": {
+        "x": 54,
+        "y": 81.5,
+        "w": 7.5,
+        "h": 13.5
+      },
+      "target": "아래 가운데 초록 화분",
+      "change": "화분과 식물을 없애고 돌바닥으로 채우기"
+    },
+    {
+      "box": {
+        "x": 81.5,
+        "y": 81,
+        "w": 7,
+        "h": 12.5
+      },
+      "target": "오른쪽 아래 처마의 큰 금색 종",
+      "change": "종만 없애기"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "theme2_43",
+  "theme": "heroes",
+  "title": "설총의 꽃들의 궁전",
+  "stage": 9,
+  "source": "assets/theme2_43_seolchong_flower_palace.jpg",
+  "edited": "work/edited/theme2_43_보정.png",
+  "imageA": "assets/pairs/theme2_43_a.jpg",
+  "imageB": "assets/pairs/theme2_43_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 30,
+        "y": 19.5,
+        "w": 7.5,
+        "h": 12.5
+      },
+      "target": "왼쪽 위에 날고 있는 꿀벌",
+      "change": "꿀벌만 없애기 (옆의 나비는 그대로)"
+    },
+    {
+      "box": {
+        "x": 36,
+        "y": 32,
+        "w": 7.5,
+        "h": 20.5
+      },
+      "target": "가운데 왼쪽 돌 석등",
+      "change": "석등만 없애고 뒤의 풀밭으로 채우기"
+    },
+    {
+      "box": {
+        "x": 48,
+        "y": 22.5,
+        "w": 7,
+        "h": 10.5
+      },
+      "target": "가운데 꽃 여왕 머리 위 금관",
+      "change": "금관만 없애기"
+    },
+    {
+      "box": {
+        "x": 18,
+        "y": 45,
+        "w": 11.5,
+        "h": 13.5
+      },
+      "target": "빨간 드레스 아가씨의 빨간 장미 머리",
+      "change": "노란 장미 머리로 (드레스는 그대로)"
+    },
+    {
+      "box": {
+        "x": 66.5,
+        "y": 23,
+        "w": 6,
+        "h": 23
+      },
+      "target": "오른쪽 처마에 매달린 초록 종",
+      "change": "종만 없애기"
+    },
+    {
+      "box": {
+        "x": 0,
+        "y": 61,
+        "w": 10.5,
+        "h": 27.5
+      },
+      "target": "왼쪽 아래 큰 청자 꽃병",
+      "change": "꽃병과 꽃을 없애고 풀밭으로 채우기"
+    },
+    {
+      "box": {
+        "x": 87.5,
+        "y": 76.5,
+        "w": 11,
+        "h": 23.5
+      },
+      "target": "오른쪽 아래 펼쳐진 두루마리 그림",
+      "change": "두루마리만 없애기"
+    }
+  ]
+}

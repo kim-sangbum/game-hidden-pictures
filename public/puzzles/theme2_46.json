@@ -1,0 +1,83 @@
+{
+  "id": "theme2_46",
+  "theme": "heroes",
+  "title": "어우동의 나비 춤",
+  "stage": 10,
+  "source": "assets/theme2_46_eoudong_butterfly_dance.jpg",
+  "edited": "work/edited/theme2_46_보정.png",
+  "imageA": "assets/pairs/theme2_46_a.jpg",
+  "imageB": "assets/pairs/theme2_46_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 4,
+        "y": 13.5,
+        "w": 6.5,
+        "h": 9
+      },
+      "target": "왼쪽 위 나뭇가지의 작은 새",
+      "change": "새만 없애기"
+    },
+    {
+      "box": {
+        "x": 37,
+        "y": 17.5,
+        "w": 7.5,
+        "h": 12
+      },
+      "target": "위쪽 가운데 금색 종",
+      "change": "종만 없애기"
+    },
+    {
+      "box": {
+        "x": 70,
+        "y": 2.5,
+        "w": 7.5,
+        "h": 16.5
+      },
+      "target": "오른쪽 위 정자에 매달린 등불",
+      "change": "등불만 없애기"
+    },
+    {
+      "box": {
+        "x": 5.5,
+        "y": 44.5,
+        "w": 9,
+        "h": 8.5
+      },
+      "target": "왼쪽 돌담 위 펼친 부채",
+      "change": "부채만 없애기"
+    },
+    {
+      "box": {
+        "x": 15,
+        "y": 66.5,
+        "w": 10.5,
+        "h": 22.5
+      },
+      "target": "왼쪽 아래 물 위로 뛰어오른 잉어",
+      "change": "잉어와 물보라를 없애고 물로 채우기"
+    },
+    {
+      "box": {
+        "x": 37.5,
+        "y": 83,
+        "w": 7,
+        "h": 17
+      },
+      "target": "아래 가운데 물 위에 뜬 연꽃 등",
+      "change": "연꽃 등만 없애고 물로 채우기"
+    },
+    {
+      "box": {
+        "x": 92,
+        "y": 74.5,
+        "w": 8,
+        "h": 22.5
+      },
+      "target": "오른쪽 아래 큰 청화 항아리",
+      "change": "항아리만 없애기"
+    }
+  ]
+}

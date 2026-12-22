@@ -1,0 +1,83 @@
+{
+  "id": "theme2_47",
+  "theme": "heroes",
+  "title": "을지문덕의 살수대첩",
+  "stage": 10,
+  "source": "assets/theme2_47_euljimundeok_salsu_river.jpg",
+  "edited": "work/edited/theme2_47.png",
+  "imageA": "assets/pairs/theme2_47_a.jpg",
+  "imageB": "assets/pairs/theme2_47_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 4.5,
+        "y": 2.5,
+        "w": 8,
+        "h": 17.5
+      },
+      "target": "왼쪽 위 소나무 위의 학",
+      "change": "학만 없애기"
+    },
+    {
+      "box": {
+        "x": 26,
+        "y": 39.5,
+        "w": 13,
+        "h": 13
+      },
+      "target": "가운데 왼쪽 강의 작은 뗏목",
+      "change": "뗏목만 없애고 강물로 채우기"
+    },
+    {
+      "box": {
+        "x": 82,
+        "y": 35.5,
+        "w": 9.5,
+        "h": 17.5
+      },
+      "target": "오른쪽 절벽 위 북 두 개 중 앞쪽 큰 북",
+      "change": "앞쪽 큰 북만 없애기 (뒤의 북은 그대로)"
+    },
+    {
+      "box": {
+        "x": 90.5,
+        "y": 53,
+        "w": 9.5,
+        "h": 16
+      },
+      "target": "오른쪽 바위 위 호랑이",
+      "change": "호랑이만 없애기"
+    },
+    {
+      "box": {
+        "x": 26.5,
+        "y": 73,
+        "w": 8,
+        "h": 9.5
+      },
+      "target": "왼쪽 아래 바위 위 거북",
+      "change": "거북만 없애기"
+    },
+    {
+      "box": {
+        "x": 66.5,
+        "y": 72.5,
+        "w": 8,
+        "h": 10
+      },
+      "target": "오른쪽 물 위로 고개 내민 수달",
+      "change": "수달만 없애고 물로 채우기"
+    },
+    {
+      "box": {
+        "x": 49,
+        "y": 87.5,
+        "w": 7.5,
+        "h": 11.5
+      },
+      "target": "아래 가운데 바위 위 짚신 한 켤레",
+      "change": "짚신만 없애기"
+    }
+  ]
+}
