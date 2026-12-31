@@ -108,7 +108,10 @@ public static class Pair {
       var r = R[k];
       double f = Math.Max(2, Math.Min(12, 0.2 * Math.Min(r[2] - r[0], r[3] - r[1])));
       for (int y = r[1]; y < r[3]; y++) for (int x = r[0]; x < r[2]; x++) {
-        double edge = Math.Min(Math.Min(x - r[0] + 0.5, r[2] - x - 0.5), Math.Min(y - r[1] + 0.5, r[3] - y - 0.5));
+        // 그림의 바깥 테두리에 닿은 쪽은 섞지 않는다 (섞으면 없앤 물건이 그림 끝에 남는다)
+        double edge = Math.Min(
+          Math.Min(r[0] == 0 ? 1e9 : x - r[0] + 0.5, r[2] == S.W ? 1e9 : r[2] - x - 0.5),
+          Math.Min(r[1] == 0 ? 1e9 : y - r[1] + 0.5, r[3] == S.H ? 1e9 : r[3] - y - 0.5));
         double w = Clamp01(edge / f);
         int i = (y * S.W + x) * 3;
         for (int c = 0; c < 3; c++) B.D[i + c] = (byte)Math.Round(B.D[i + c] * (1 - w) + E.D[i + c] * w);

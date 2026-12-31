@@ -1,0 +1,83 @@
+{
+  "id": "theme1_27_diff",
+  "theme": "teenieping",
+  "title": "반딧불이 랜턴 축제",
+  "stage": 6,
+  "source": "assets/theme1_27_firefly_festival.jpg",
+  "edited": "public/assets/theme1_27_firefly_festival_diff.jpg",
+  "imageA": "assets/pairs/theme1_27_a.jpg",
+  "imageB": "assets/pairs/theme1_27_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 15.5,
+        "y": 14.5,
+        "w": 10.7,
+        "h": 13
+      },
+      "target": "나무에 매달린 파란 별이 분홍색으로 바뀌었어요!",
+      "change": "나무에 매달린 파란 별이 분홍색으로 바뀌었어요!"
+    },
+    {
+      "box": {
+        "x": 45.5,
+        "y": 0.7,
+        "w": 8,
+        "h": 9.8
+      },
+      "target": "밤하늘의 초승달이 반대쪽을 보고 있어요!",
+      "change": "밤하늘의 초승달이 반대쪽을 보고 있어요!"
+    },
+    {
+      "box": {
+        "x": 22.8,
+        "y": 27.5,
+        "w": 8,
+        "h": 8.9
+      },
+      "target": "큰 버섯 옆에 있던 작은 버섯이 사라졌어요!",
+      "change": "큰 버섯 옆에 있던 작은 버섯이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 0,
+        "y": 65.4,
+        "w": 7.8,
+        "h": 15.2
+      },
+      "target": "나무통에 꽂혀 있던 바람개비가 사라졌어요!",
+      "change": "나무통에 꽂혀 있던 바람개비가 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 74.2,
+        "y": 19.4,
+        "w": 12,
+        "h": 9.8
+      },
+      "target": "MAGIC CROWNS 간판 위의 깃발 줄이 사라졌어요!",
+      "change": "MAGIC CROWNS 간판 위의 깃발 줄이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 44.5,
+        "y": 89.1,
+        "w": 6.7,
+        "h": 8.5
+      },
+      "target": "풀밭 위에 있던 노란 랜턴이 사라졌어요!",
+      "change": "풀밭 위에 있던 노란 랜턴이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 82.2,
+        "y": 77,
+        "w": 8,
+        "h": 8
+      },
+      "target": "사슴 머리의 분홍 꽃 장식이 사라졌어요!",
+      "change": "사슴 머리의 분홍 꽃 장식이 사라졌어요!"
+    }
+  ]
+}

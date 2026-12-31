@@ -1,0 +1,83 @@
+{
+  "id": "theme1_44_diff",
+  "theme": "teenieping",
+  "title": "호박 마차 대기소",
+  "stage": 9,
+  "source": "assets/theme1_44_pumpkin_carriage_depot.jpg",
+  "edited": "public/assets/theme1_44_pumpkin_carriage_depot_diff.jpg",
+  "imageA": "assets/pairs/theme1_44_a.jpg",
+  "imageB": "assets/pairs/theme1_44_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 1.3,
+        "y": 0,
+        "w": 4.7,
+        "h": 8.1
+      },
+      "target": "호박 위를 날던 보라색 나비가 사라졌어요!",
+      "change": "호박 위를 날던 보라색 나비가 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 70.5,
+        "y": 18.2,
+        "w": 5.5,
+        "h": 10.2
+      },
+      "target": "DEPARTURES 문 위의 호박이 사라졌어요!",
+      "change": "DEPARTURES 문 위의 호박이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 45.5,
+        "y": 42.4,
+        "w": 5.5,
+        "h": 11.5
+      },
+      "target": "하얀 조랑말의 파란 모자가 사라졌어요!",
+      "change": "하얀 조랑말의 파란 모자가 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 30.4,
+        "y": 73.2,
+        "w": 7.2,
+        "h": 12
+      },
+      "target": "초록색 선물 상자가 사라졌어요!",
+      "change": "초록색 선물 상자가 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 48.5,
+        "y": 67.2,
+        "w": 8.3,
+        "h": 21.9
+      },
+      "target": "요정의 보라색 모자와 망토가 빨간색으로 바뀌었어요!",
+      "change": "요정의 보라색 모자와 망토가 빨간색으로 바뀌었어요!"
+    },
+    {
+      "box": {
+        "x": 63.8,
+        "y": 34.6,
+        "w": 7.9,
+        "h": 17.7
+      },
+      "target": "가로등과 그 뒤의 호박 등불이 사라졌어요!",
+      "change": "가로등과 그 뒤의 호박 등불이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 91.7,
+        "y": 79.9,
+        "w": 3.5,
+        "h": 6.8
+      },
+      "target": "카운터 위의 작은 찻잔이 사라졌어요!",
+      "change": "카운터 위의 작은 찻잔이 사라졌어요!"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "theme1_37_diff",
+  "theme": "teenieping",
+  "title": "별가루 청소부",
+  "stage": 8,
+  "source": "assets/theme1_37_stardust_sweeper.jpg",
+  "edited": "public/assets/theme1_37_stardust_sweeper_diff.jpg",
+  "imageA": "assets/pairs/theme1_37_a.jpg",
+  "imageB": "assets/pairs/theme1_37_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 0.6,
+        "y": 2.2,
+        "w": 12.1,
+        "h": 9.3
+      },
+      "target": "밤하늘의 고리 행성이 사라졌어요!",
+      "change": "밤하늘의 고리 행성이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 44.3,
+        "y": 20.9,
+        "w": 5.6,
+        "h": 10.8
+      },
+      "target": "보라색 별 깃발이 빨간색으로 바뀌었어요!",
+      "change": "보라색 별 깃발이 빨간색으로 바뀌었어요!"
+    },
+    {
+      "box": {
+        "x": 74,
+        "y": 8.8,
+        "w": 7.1,
+        "h": 8.2
+      },
+      "target": "가로등에 매달린 랜턴이 사라졌어요!",
+      "change": "가로등에 매달린 랜턴이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 0,
+        "y": 64.3,
+        "w": 8.4,
+        "h": 19.1
+      },
+      "target": "반짝이는 별 고양이가 사라졌어요!",
+      "change": "반짝이는 별 고양이가 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 71.3,
+        "y": 46.3,
+        "w": 9.8,
+        "h": 9
+      },
+      "target": "GEMS 자루에 담긴 보라색 수정이 사라졌어요!",
+      "change": "GEMS 자루에 담긴 보라색 수정이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 59.2,
+        "y": 93.6,
+        "w": 9,
+        "h": 6.4
+      },
+      "target": "별 고양이 아래의 고리 행성이 사라졌어요!",
+      "change": "별 고양이 아래의 고리 행성이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 74.8,
+        "y": 69.3,
+        "w": 10.2,
+        "h": 9.8
+      },
+      "target": "금색 깔때기가 빨간색으로 바뀌었어요!",
+      "change": "금색 깔때기가 빨간색으로 바뀌었어요!"
+    }
+  ]
+}

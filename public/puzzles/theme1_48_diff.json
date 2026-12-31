@@ -1,0 +1,83 @@
+{
+  "id": "theme1_48_diff",
+  "theme": "teenieping",
+  "title": "딸기잼 폭포",
+  "stage": 10,
+  "source": "assets/theme1_48_strawberry_jam_waterfall.jpg",
+  "edited": "public/assets/theme1_48_strawberry_jam_waterfall_diff.jpg",
+  "imageA": "assets/pairs/theme1_48_a.jpg",
+  "imageB": "assets/pairs/theme1_48_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 24.2,
+        "y": 1.1,
+        "w": 5.3,
+        "h": 14.3
+      },
+      "target": "벽에 걸린 큰 숟가락 하나가 사라졌어요!",
+      "change": "벽에 걸린 큰 숟가락 하나가 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 47.2,
+        "y": 3.8,
+        "w": 5.6,
+        "h": 7.6
+      },
+      "target": "나무에 매달린 딸기 새집이 사라졌어요!",
+      "change": "나무에 매달린 딸기 새집이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 82.5,
+        "y": 13.6,
+        "w": 6,
+        "h": 7.6
+      },
+      "target": "언덕 위를 날던 꿀벌이 사라졌어요!",
+      "change": "언덕 위를 날던 꿀벌이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 3.8,
+        "y": 55.6,
+        "w": 9,
+        "h": 15.6
+      },
+      "target": "와플 위에 있던 긴 국자가 사라졌어요!",
+      "change": "와플 위에 있던 긴 국자가 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 37.4,
+        "y": 79.4,
+        "w": 16.1,
+        "h": 12.1
+      },
+      "target": "요정이 들고 있던 금색 국자가 사라졌어요!",
+      "change": "요정이 들고 있던 금색 국자가 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 50.5,
+        "y": 42.6,
+        "w": 5.7,
+        "h": 7.2
+      },
+      "target": "잼 병에 파란 뚜껑이 생겼어요!",
+      "change": "잼 병에 파란 뚜껑이 생겼어요!"
+    },
+    {
+      "box": {
+        "x": 89.5,
+        "y": 92.2,
+        "w": 7.7,
+        "h": 7.8
+      },
+      "target": "상자 옆의 딸기잼 병이 사라졌어요!",
+      "change": "상자 옆의 딸기잼 병이 사라졌어요!"
+    }
+  ]
+}

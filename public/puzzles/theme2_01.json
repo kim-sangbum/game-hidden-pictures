@@ -1,0 +1,38 @@
+{
+  "id": "theme2_01",
+  "theme": "heroes",
+  "title": "세종대왕의 별빛 서재",
+  "stage": 1,
+  "source": "assets/sejong_library_original.jpg",
+  "edited": "work/edited/theme2_01.png",
+  "imageA": "assets/pairs/theme2_01_a.jpg",
+  "imageB": "assets/pairs/theme2_01_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 11.2, "y": 9, "w": 7.6, "h": 10 },
+      "target": "왼쪽 위 창밖의 둥근 보름달",
+      "change": "노란 초승달로 (밤하늘과 별자리는 그대로)"
+    },
+    {
+      "box": { "x": 46.3, "y": 2.5, "w": 7.4, "h": 15.5 },
+      "target": "위쪽 가운데에 매달린 네모난 등불",
+      "change": "등불의 불빛을 파란색으로 (나무 틀은 그대로)"
+    },
+    {
+      "box": { "x": 42.5, "y": 74.5, "w": 14.5, "h": 12.3 },
+      "target": "초록 방석 위에서 자는 주황 고양이",
+      "change": "같은 자세로 자는 회색 고양이로 (방석은 그대로)"
+    },
+    {
+      "box": { "x": 64.3, "y": 86.6, "w": 7.8, "h": 13.2 },
+      "target": "아래쪽 해시계 오른쪽의 작은 갈색 항아리",
+      "change": "갈색 항아리만 없애고 뒤의 나무 바닥을 자연스럽게 채우기 (옆의 큰 흰 항아리는 그대로)"
+    },
+    {
+      "box": { "x": 83, "y": 58.5, "w": 9.6, "h": 13 },
+      "target": "책상 오른쪽 바닥의 큰 회색 항아리",
+      "change": "항아리를 노란색으로 (무늬는 그대로)"
+    }
+  ]
+}

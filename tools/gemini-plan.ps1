@@ -9,7 +9,7 @@
 param([Parameter(Mandatory = $true, Position = 0)][string]$List)
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
-$nums = $List -split '[,\s]+' | Where-Object { $_ } | ForEach-Object { ($_ -replace '^theme2_', '').PadLeft(2, '0') }
+$nums = @($List -split '[,\s]+' | Where-Object { $_ } | ForEach-Object { ($_ -replace '^theme2_', '').PadLeft(2, '0') })
 
 node (Join-Path $PSScriptRoot 'gemini-make-json.mjs') @nums
 if ($LASTEXITCODE -ne 0) { exit 1 }

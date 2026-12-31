@@ -1,0 +1,83 @@
+{
+  "id": "theme1_39_diff",
+  "theme": "teenieping",
+  "title": "풍선껌 열기구",
+  "stage": 8,
+  "source": "assets/theme1_39_bubblegum_hotairballoon.jpg",
+  "edited": "public/assets/theme1_39_bubblegum_hotairballoon_diff.jpg",
+  "imageA": "assets/pairs/theme1_39_a.jpg",
+  "imageB": "assets/pairs/theme1_39_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 8.2,
+        "y": 32.4,
+        "w": 4.3,
+        "h": 7.8
+      },
+      "target": "구름 성 옆의 빨간 막대사탕이 사라졌어요!",
+      "change": "구름 성 옆의 빨간 막대사탕이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 44.8,
+        "y": 0,
+        "w": 8,
+        "h": 9.2
+      },
+      "target": "하늘을 날던 날개 달린 사탕이 사라졌어요!",
+      "change": "하늘을 날던 날개 달린 사탕이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 72.8,
+        "y": 2.9,
+        "w": 17,
+        "h": 18.3
+      },
+      "target": "무지개 꼬리를 단 분홍 사탕이 사라졌어요!",
+      "change": "무지개 꼬리를 단 분홍 사탕이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 6.8,
+        "y": 42.6,
+        "w": 10,
+        "h": 9.9
+      },
+      "target": "노란 깃발이 파란색으로 바뀌었어요!",
+      "change": "노란 깃발이 파란색으로 바뀌었어요!"
+    },
+    {
+      "box": {
+        "x": 55,
+        "y": 49.3,
+        "w": 7.8,
+        "h": 14.3
+      },
+      "target": "떨어지던 모래주머니 두 개가 사라졌어요!",
+      "change": "떨어지던 모래주머니 두 개가 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 57.8,
+        "y": 90.4,
+        "w": 6.7,
+        "h": 9.6
+      },
+      "target": "파란 풍선에 붙은 분홍 막대사탕이 사라졌어요!",
+      "change": "파란 풍선에 붙은 분홍 막대사탕이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 84.8,
+        "y": 51.6,
+        "w": 13,
+        "h": 14.3
+      },
+      "target": "BUBBLE AIR 깃발이 사라졌어요!",
+      "change": "BUBBLE AIR 깃발이 사라졌어요!"
+    }
+  ]
+}

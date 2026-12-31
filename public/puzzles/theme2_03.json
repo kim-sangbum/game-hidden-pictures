@@ -1,0 +1,38 @@
+{
+  "id": "theme2_03",
+  "theme": "heroes",
+  "title": "이순신 장군의 빛나는 바다",
+  "stage": 1,
+  "source": "assets/stage2_original.jpg",
+  "edited": "work/edited/theme2_03.png",
+  "imageA": "assets/pairs/theme2_03_a.jpg",
+  "imageB": "assets/pairs/theme2_03_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": { "x": 84, "y": 3.5, "w": 11, "h": 9 },
+      "target": "오른쪽 위 갈매기 세 마리 중 맨 위의 가장 큰 갈매기",
+      "change": "맨 위 갈매기만 없애고 뒤의 하늘을 자연스럽게 채우기 (아래 두 마리는 그대로)"
+    },
+    {
+      "box": { "x": 84.3, "y": 29.3, "w": 7, "h": 11.2 },
+      "target": "배 뒤쪽의 작은 파란 깃발",
+      "change": "깃발 천을 노란색으로 (빨간 테두리와 깃대는 그대로)"
+    },
+    {
+      "box": { "x": 31.5, "y": 55.5, "w": 12.5, "h": 12.8 },
+      "target": "갑판 왼쪽의 검은 대포",
+      "change": "대포의 쇠 부분을 빨간색으로 (나무 받침과 바퀴는 그대로)"
+    },
+    {
+      "box": { "x": 63.5, "y": 58, "w": 8.7, "h": 16 },
+      "target": "장군 오른쪽 갑판 위의 갈색 나무통",
+      "change": "나무통을 파란색으로 (묶은 밧줄은 그대로)"
+    },
+    {
+      "box": { "x": 1, "y": 56, "w": 11, "h": 14 },
+      "target": "왼쪽 바다의 빈 물결",
+      "change": "물 위로 뛰어오르는 작은 분홍 돌고래 한 마리를 더하기"
+    }
+  ]
+}

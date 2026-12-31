@@ -3950,6 +3950,1604 @@
                         ]
     },
     {
+        "id":  "theme1_26_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  26,
+        "title":  "실타래 공방",
+        "imageA":  "/assets/pairs/theme1_26_a.jpg",
+        "imageB":  "/assets/pairs/theme1_26_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  46.5,
+                                "y":  5.1,
+                                "w":  8.3,
+                                "h":  16.1,
+                                "description":  "실타래 상자에 꽂혀 있던 은색 가위가 사라졌어요!"
+                            },
+                            {
+                                "x":  67.3,
+                                "y":  16,
+                                "w":  4.5,
+                                "h":  6.4,
+                                "description":  "창틀 위의 하얀 찻잔이 사라졌어요!"
+                            },
+                            {
+                                "x":  23.5,
+                                "y":  57.8,
+                                "w":  7,
+                                "h":  8.9,
+                                "description":  "금색 성 옆의 청록색 모자가 빨간색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  37.2,
+                                "y":  21.6,
+                                "w":  5,
+                                "h":  6.3,
+                                "description":  "골무 모자에 꽂혀 있던 분홍 깃털이 사라졌어요!"
+                            },
+                            {
+                                "x":  89.2,
+                                "y":  43.5,
+                                "w":  4.3,
+                                "h":  5.4,
+                                "description":  "초록 옷 요정의 갈색 가방이 노란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  39.2,
+                                "y":  88.2,
+                                "w":  13.3,
+                                "h":  11.8,
+                                "description":  "책상 위에 있던 파란 실타래와 작은 실타래가 사라졌어요!"
+                            },
+                            {
+                                "x":  65.5,
+                                "y":  77.9,
+                                "w":  11,
+                                "h":  10.3,
+                                "description":  "분홍 바늘꽂이가 파란 하트 모양으로 바뀌었어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_27_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  27,
+        "title":  "반딧불이 랜턴 축제",
+        "imageA":  "/assets/pairs/theme1_27_a.jpg",
+        "imageB":  "/assets/pairs/theme1_27_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  15.5,
+                                "y":  14.5,
+                                "w":  10.7,
+                                "h":  13,
+                                "description":  "나무에 매달린 파란 별이 분홍색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  45.5,
+                                "y":  0.7,
+                                "w":  8,
+                                "h":  9.8,
+                                "description":  "밤하늘의 초승달이 반대쪽을 보고 있어요!"
+                            },
+                            {
+                                "x":  22.8,
+                                "y":  27.5,
+                                "w":  8,
+                                "h":  8.9,
+                                "description":  "큰 버섯 옆에 있던 작은 버섯이 사라졌어요!"
+                            },
+                            {
+                                "x":  0,
+                                "y":  65.4,
+                                "w":  7.8,
+                                "h":  15.2,
+                                "description":  "나무통에 꽂혀 있던 바람개비가 사라졌어요!"
+                            },
+                            {
+                                "x":  74.2,
+                                "y":  19.4,
+                                "w":  12,
+                                "h":  9.8,
+                                "description":  "MAGIC CROWNS 간판 위의 깃발 줄이 사라졌어요!"
+                            },
+                            {
+                                "x":  44.5,
+                                "y":  89.1,
+                                "w":  6.7,
+                                "h":  8.5,
+                                "description":  "풀밭 위에 있던 노란 랜턴이 사라졌어요!"
+                            },
+                            {
+                                "x":  82.2,
+                                "y":  77,
+                                "w":  8,
+                                "h":  8,
+                                "description":  "사슴 머리의 분홍 꽃 장식이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_28_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  28,
+        "title":  "거미줄 하프",
+        "imageA":  "/assets/pairs/theme1_28_a.jpg",
+        "imageB":  "/assets/pairs/theme1_28_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  23.8,
+                                "y":  16.3,
+                                "w":  6.7,
+                                "h":  7.6,
+                                "description":  "보라색 거미의 노란 나비넥타이가 빨간색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  61.8,
+                                "y":  1.1,
+                                "w":  15,
+                                "h":  16.5,
+                                "description":  "숲속에 매달려 있던 금색 랜턴이 사라졌어요!"
+                            },
+                            {
+                                "x":  9.5,
+                                "y":  48,
+                                "w":  8.7,
+                                "h":  10.3,
+                                "description":  "날아다니던 투명한 잠자리가 사라졌어요!"
+                            },
+                            {
+                                "x":  66.5,
+                                "y":  40.8,
+                                "w":  12,
+                                "h":  14.8,
+                                "description":  "요정의 꽃 머리띠가 사라지고 머리카락이 갈색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  17.8,
+                                "y":  84.1,
+                                "w":  10.4,
+                                "h":  11.7,
+                                "description":  "가방 안에 있던 바이올린이 사라졌어요!"
+                            },
+                            {
+                                "x":  61.5,
+                                "y":  71.2,
+                                "w":  7,
+                                "h":  7.2,
+                                "description":  "악보대 위에 노란 새가 새로 생겼어요!"
+                            },
+                            {
+                                "x":  70.8,
+                                "y":  70.3,
+                                "w":  8.7,
+                                "h":  8.1,
+                                "description":  "빈 악기 가방 안에 피리가 새로 생겼어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_29_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  29,
+        "title":  "책장 속 도서관",
+        "imageA":  "/assets/pairs/theme1_29_a.jpg",
+        "imageB":  "/assets/pairs/theme1_29_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  0,
+                                "y":  13.6,
+                                "w":  7.2,
+                                "h":  12.1,
+                                "description":  "빨간 책 표지에 붙어 있던 날개 달린 종이가 사라졌어요!"
+                            },
+                            {
+                                "x":  57.2,
+                                "y":  0,
+                                "w":  12.3,
+                                "h":  11.8,
+                                "description":  "날개를 펴고 날아다니던 책이 사라졌어요!"
+                            },
+                            {
+                                "x":  20.8,
+                                "y":  38.2,
+                                "w":  9,
+                                "h":  9.8,
+                                "description":  "노란 랜턴 불빛이 파란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  86.5,
+                                "y":  38.2,
+                                "w":  5,
+                                "h":  7.1,
+                                "description":  "책장 위에 빨간 사과가 새로 생겼어요!"
+                            },
+                            {
+                                "x":  12.8,
+                                "y":  86.8,
+                                "w":  7,
+                                "h":  10.7,
+                                "description":  "손에 들고 있던 책 더미가 사라졌어요!"
+                            },
+                            {
+                                "x":  59.8,
+                                "y":  52,
+                                "w":  11.4,
+                                "h":  12.5,
+                                "description":  "날개 달린 펼친 책이 닫힌 빨간 책으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  70.2,
+                                "y":  76.6,
+                                "w":  7.3,
+                                "h":  8,
+                                "description":  "초록색 스탠드가 빨간색으로 바뀌었어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_30_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  30,
+        "title":  "오르골 무도회",
+        "imageA":  "/assets/pairs/theme1_30_a.jpg",
+        "imageB":  "/assets/pairs/theme1_30_diff_b.jpg",
+        "width":  1376,
+        "height":  768,
+        "differences":  [
+                            {
+                                "x":  19.9,
+                                "y":  0.8,
+                                "w":  4.7,
+                                "h":  7.8,
+                                "description":  "연주자들 위에 떠 있던 음표가 사라졌어요!"
+                            },
+                            {
+                                "x":  58,
+                                "y":  0,
+                                "w":  8.4,
+                                "h":  15.9,
+                                "description":  "천장에 매달린 작은 샹들리에가 사라졌어요!"
+                            },
+                            {
+                                "x":  72,
+                                "y":  2.3,
+                                "w":  6.3,
+                                "h":  13.6,
+                                "description":  "공주님이 들고 있던 금색 가면이 사라졌어요!"
+                            },
+                            {
+                                "x":  1.6,
+                                "y":  36.7,
+                                "w":  6.4,
+                                "h":  9.9,
+                                "description":  "잔에 담긴 분홍 음료가 사라져 빈 잔이 되었어요!"
+                            },
+                            {
+                                "x":  49.6,
+                                "y":  59.6,
+                                "w":  6.4,
+                                "h":  14.6,
+                                "description":  "춤추는 남자아이의 노란 옷이 파란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  46.7,
+                                "y":  73.7,
+                                "w":  6.3,
+                                "h":  24,
+                                "description":  "오르골 앞의 작은 발레리나 인형이 사라졌어요!"
+                            },
+                            {
+                                "x":  82.7,
+                                "y":  40.9,
+                                "w":  11,
+                                "h":  17.7,
+                                "description":  "꽃병의 분홍 장미가 노란 해바라기로 바뀌었어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_31_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  31,
+        "title":  "비눗방울 이동",
+        "imageA":  "/assets/pairs/theme1_31_a.jpg",
+        "imageB":  "/assets/pairs/theme1_31_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  9.2,
+                                "y":  10,
+                                "w":  6.3,
+                                "h":  10.3,
+                                "description":  "비눗방울 방 벽에 걸린 꽃 액자가 사라졌어요!"
+                            },
+                            {
+                                "x":  60.2,
+                                "y":  17.2,
+                                "w":  7,
+                                "h":  8,
+                                "description":  "요정의 초록 드레스가 분홍색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  76.2,
+                                "y":  15,
+                                "w":  13,
+                                "h":  10.7,
+                                "description":  "요정이 보던 금색 망원경이 사라졌어요!"
+                            },
+                            {
+                                "x":  5,
+                                "y":  40.2,
+                                "w":  5.7,
+                                "h":  8,
+                                "description":  "나뭇가지 위에서 고개를 내밀던 작은 벌레가 사라졌어요!"
+                            },
+                            {
+                                "x":  31.8,
+                                "y":  27.5,
+                                "w":  7.4,
+                                "h":  7.5,
+                                "description":  "하얀 꽃 모양 전등이 노란 별로 바뀌었어요!"
+                            },
+                            {
+                                "x":  22.8,
+                                "y":  63.2,
+                                "w":  9,
+                                "h":  17.4,
+                                "description":  "풀밭의 하얀 민들레가 사라졌어요!"
+                            },
+                            {
+                                "x":  95.5,
+                                "y":  61.8,
+                                "w":  4.3,
+                                "h":  5.4,
+                                "description":  "나무에 붙어 있던 노란 별이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_32_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  32,
+        "title":  "과일 빙수 산맥",
+        "imageA":  "/assets/pairs/theme1_32_a.jpg",
+        "imageB":  "/assets/pairs/theme1_32_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  16.5,
+                                "y":  19,
+                                "w":  7.3,
+                                "h":  11.6,
+                                "description":  "커다란 빨간 젤리곰이 초록색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  87.5,
+                                "y":  10.5,
+                                "w":  4.7,
+                                "h":  7.6,
+                                "description":  "크림 언덕 위의 빨간 깃발이 사라졌어요!"
+                            },
+                            {
+                                "x":  29.8,
+                                "y":  34.1,
+                                "w":  10.4,
+                                "h":  13,
+                                "description":  "눈 위에 있던 체리 두 개가 사라졌어요!"
+                            },
+                            {
+                                "x":  38.5,
+                                "y":  51.1,
+                                "w":  6.3,
+                                "h":  9.8,
+                                "description":  "미끄럼틀을 타던 빨간 젤리곰이 사라졌어요!"
+                            },
+                            {
+                                "x":  91.2,
+                                "y":  33.3,
+                                "w":  6.6,
+                                "h":  10.7,
+                                "description":  "커다란 회오리 막대사탕이 사라졌어요!"
+                            },
+                            {
+                                "x":  31.8,
+                                "y":  79.7,
+                                "w":  6.7,
+                                "h":  13.4,
+                                "description":  "눈밭에 서 있던 쿠키 친구가 사라졌어요!"
+                            },
+                            {
+                                "x":  63.5,
+                                "y":  92.6,
+                                "w":  10.7,
+                                "h":  7.4,
+                                "description":  "분홍 도넛이 초코 도넛으로 바뀌었어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_33_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  33,
+        "title":  "물감 팔레트 공장",
+        "imageA":  "/assets/pairs/theme1_33_a.jpg",
+        "imageB":  "/assets/pairs/theme1_33_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  19.5,
+                                "y":  0.7,
+                                "w":  10.7,
+                                "h":  15.1,
+                                "description":  "하늘에 떠 있던 붓이 사라졌어요!"
+                            },
+                            {
+                                "x":  32.2,
+                                "y":  16.3,
+                                "w":  5.6,
+                                "h":  7.6,
+                                "description":  "창틀에 앉아 있던 개구리 장식이 사라졌어요!"
+                            },
+                            {
+                                "x":  87.8,
+                                "y":  2.5,
+                                "w":  8,
+                                "h":  20,
+                                "description":  "책장 옆의 나무 사다리가 사라졌어요!"
+                            },
+                            {
+                                "x":  7.5,
+                                "y":  40,
+                                "w":  5.3,
+                                "h":  8,
+                                "description":  "선반 위에 있던 작은 갈색 장식이 사라졌어요!"
+                            },
+                            {
+                                "x":  42.8,
+                                "y":  38.6,
+                                "w":  4.7,
+                                "h":  7.2,
+                                "description":  "유리병 위의 분홍 수정이 사라졌어요!"
+                            },
+                            {
+                                "x":  49.2,
+                                "y":  69.4,
+                                "w":  7,
+                                "h":  6.7,
+                                "description":  "요정의 노란 모자가 빨간색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  90.2,
+                                "y":  83.4,
+                                "w":  6.8,
+                                "h":  8.3,
+                                "description":  "계단 위에 누워 있던 아기 고양이가 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_34_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  34,
+        "title":  "조약돌 징검다리",
+        "imageA":  "/assets/pairs/theme1_34_a.jpg",
+        "imageB":  "/assets/pairs/theme1_34_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  1.2,
+                                "y":  8.9,
+                                "w":  4,
+                                "h":  9.2,
+                                "description":  "잠자리 날개에 매달린 금색 열쇠가 사라졌어요!"
+                            },
+                            {
+                                "x":  35.5,
+                                "y":  18.1,
+                                "w":  6.7,
+                                "h":  11.6,
+                                "description":  "도토리 배의 하얀 돛이 빨간색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  77.8,
+                                "y":  0,
+                                "w":  8,
+                                "h":  9.6,
+                                "description":  "숲속을 날던 초록 잠자리가 사라졌어요!"
+                            },
+                            {
+                                "x":  35.5,
+                                "y":  32.7,
+                                "w":  10.3,
+                                "h":  11.7,
+                                "description":  "요정이 들고 있던 청록색 우산이 사라졌어요!"
+                            },
+                            {
+                                "x":  57.5,
+                                "y":  31.5,
+                                "w":  9,
+                                "h":  13.8,
+                                "description":  "요정이 들고 있던 분홍 연꽃 등불이 사라졌어요!"
+                            },
+                            {
+                                "x":  8.5,
+                                "y":  65.4,
+                                "w":  9.7,
+                                "h":  10.7,
+                                "description":  "물 위를 날던 알록달록 잠자리가 사라졌어요!"
+                            },
+                            {
+                                "x":  82.1,
+                                "y":  69,
+                                "w":  6.1,
+                                "h":  5.3,
+                                "description":  "돛대 꼭대기의 주황색 깃발이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_35_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  35,
+        "title":  "모래성 궁전",
+        "imageA":  "/assets/pairs/theme1_35_a.jpg",
+        "imageB":  "/assets/pairs/theme1_35_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  10.5,
+                                "y":  12.3,
+                                "w":  6.3,
+                                "h":  10.3,
+                                "description":  "바다 위에 떠 있던 돛단배가 사라졌어요!"
+                            },
+                            {
+                                "x":  25.5,
+                                "y":  9.6,
+                                "w":  8,
+                                "h":  7.6,
+                                "description":  "보라색 별 깃발이 노란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  15.8,
+                                "y":  50.2,
+                                "w":  4.9,
+                                "h":  9.4,
+                                "description":  "물속에 있던 분홍 해마가 사라졌어요!"
+                            },
+                            {
+                                "x":  54.5,
+                                "y":  37.2,
+                                "w":  9.2,
+                                "h":  10.4,
+                                "description":  "요정이 불던 소라 나팔이 사라졌어요!"
+                            },
+                            {
+                                "x":  82.2,
+                                "y":  47.1,
+                                "w":  7,
+                                "h":  7.1,
+                                "description":  "물속을 헤엄치던 초록 거북이가 사라졌어요!"
+                            },
+                            {
+                                "x":  9.2,
+                                "y":  69.9,
+                                "w":  6.3,
+                                "h":  7.7,
+                                "description":  "모래밭에 있던 빨간 게가 사라졌어요!"
+                            },
+                            {
+                                "x":  56.8,
+                                "y":  86.8,
+                                "w":  6.7,
+                                "h":  9,
+                                "description":  "알록달록한 비치볼이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_36_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  36,
+        "title":  "아이스크림 협곡",
+        "imageA":  "/assets/pairs/theme1_36_a.jpg",
+        "imageB":  "/assets/pairs/theme1_36_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  11.8,
+                                "y":  0,
+                                "w":  10.4,
+                                "h":  12.3,
+                                "description":  "철길 위의 사탕 수레가 사라졌어요!"
+                            },
+                            {
+                                "x":  18.5,
+                                "y":  51.1,
+                                "w":  10.7,
+                                "h":  14.3,
+                                "description":  "언덕 위에 있던 하얀 북극곰이 사라졌어요!"
+                            },
+                            {
+                                "x":  48.6,
+                                "y":  85.1,
+                                "w":  9.9,
+                                "h":  14.9,
+                                "description":  "숟가락을 든 꼬마 광부가 사라졌어요!"
+                            },
+                            {
+                                "x":  88.2,
+                                "y":  27,
+                                "w":  10,
+                                "h":  21.4,
+                                "description":  "절벽 위의 커다란 빨간 체리가 사라졌어요!"
+                            },
+                            {
+                                "x":  87.8,
+                                "y":  53.8,
+                                "w":  9,
+                                "h":  17.4,
+                                "description":  "동굴 안의 나무 사다리가 사라졌어요!"
+                            },
+                            {
+                                "x":  65.2,
+                                "y":  78.3,
+                                "w":  11.6,
+                                "h":  13,
+                                "description":  "기차의 초록색 칸이 파란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  21.9,
+                                "y":  79.4,
+                                "w":  5.4,
+                                "h":  11.4,
+                                "description":  "철길 옆의 빨간 젤리들이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_37_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  37,
+        "title":  "별가루 청소부",
+        "imageA":  "/assets/pairs/theme1_37_a.jpg",
+        "imageB":  "/assets/pairs/theme1_37_diff_b.jpg",
+        "width":  1024,
+        "height":  1024,
+        "differences":  [
+                            {
+                                "x":  0.6,
+                                "y":  2.2,
+                                "w":  12.1,
+                                "h":  9.3,
+                                "description":  "밤하늘의 고리 행성이 사라졌어요!"
+                            },
+                            {
+                                "x":  44.3,
+                                "y":  20.9,
+                                "w":  5.6,
+                                "h":  10.8,
+                                "description":  "보라색 별 깃발이 빨간색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  74,
+                                "y":  8.8,
+                                "w":  7.1,
+                                "h":  8.2,
+                                "description":  "가로등에 매달린 랜턴이 사라졌어요!"
+                            },
+                            {
+                                "x":  0,
+                                "y":  64.3,
+                                "w":  8.4,
+                                "h":  19.1,
+                                "description":  "반짝이는 별 고양이가 사라졌어요!"
+                            },
+                            {
+                                "x":  71.3,
+                                "y":  46.3,
+                                "w":  9.8,
+                                "h":  9,
+                                "description":  "GEMS 자루에 담긴 보라색 수정이 사라졌어요!"
+                            },
+                            {
+                                "x":  59.2,
+                                "y":  93.6,
+                                "w":  9,
+                                "h":  6.4,
+                                "description":  "별 고양이 아래의 고리 행성이 사라졌어요!"
+                            },
+                            {
+                                "x":  74.8,
+                                "y":  69.3,
+                                "w":  10.2,
+                                "h":  9.8,
+                                "description":  "금색 깔때기가 빨간색으로 바뀌었어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_38_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  38,
+        "title":  "시계탑 내부",
+        "imageA":  "/assets/pairs/theme1_38_a.jpg",
+        "imageB":  "/assets/pairs/theme1_38_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  6.8,
+                                "y":  6.5,
+                                "w":  9,
+                                "h":  13.7,
+                                "description":  "위쪽 뻐꾸기집의 파란 새가 사라졌어요!"
+                            },
+                            {
+                                "x":  49.8,
+                                "y":  0,
+                                "w":  7.7,
+                                "h":  17.2,
+                                "description":  "천장에 매달린 둥근 회중시계가 사라졌어요!"
+                            },
+                            {
+                                "x":  80.8,
+                                "y":  14.5,
+                                "w":  4.7,
+                                "h":  8.5,
+                                "description":  "유리관 속 초록색 물이 분홍색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  5.2,
+                                "y":  30.1,
+                                "w":  7.8,
+                                "h":  14.1,
+                                "description":  "아래쪽 뻐꾸기집의 파란 새가 사라졌어요!"
+                            },
+                            {
+                                "x":  18.2,
+                                "y":  52.9,
+                                "w":  9.3,
+                                "h":  13,
+                                "description":  "톱니바퀴 옆의 탁상시계가 사라졌어요!"
+                            },
+                            {
+                                "x":  76.2,
+                                "y":  31.5,
+                                "w":  3.6,
+                                "h":  10.7,
+                                "description":  "벽에 걸려 있던 스패너가 사라졌어요!"
+                            },
+                            {
+                                "x":  80.5,
+                                "y":  56.9,
+                                "w":  7.3,
+                                "h":  12.1,
+                                "description":  "할머니 요정 옆의 둥근 시계가 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_39_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  39,
+        "title":  "풍선껌 열기구",
+        "imageA":  "/assets/pairs/theme1_39_a.jpg",
+        "imageB":  "/assets/pairs/theme1_39_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  8.2,
+                                "y":  32.4,
+                                "w":  4.3,
+                                "h":  7.8,
+                                "description":  "구름 성 옆의 빨간 막대사탕이 사라졌어요!"
+                            },
+                            {
+                                "x":  44.8,
+                                "y":  0,
+                                "w":  8,
+                                "h":  9.2,
+                                "description":  "하늘을 날던 날개 달린 사탕이 사라졌어요!"
+                            },
+                            {
+                                "x":  72.8,
+                                "y":  2.9,
+                                "w":  17,
+                                "h":  18.3,
+                                "description":  "무지개 꼬리를 단 분홍 사탕이 사라졌어요!"
+                            },
+                            {
+                                "x":  6.8,
+                                "y":  42.6,
+                                "w":  10,
+                                "h":  9.9,
+                                "description":  "노란 깃발이 파란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  55,
+                                "y":  49.3,
+                                "w":  7.8,
+                                "h":  14.3,
+                                "description":  "떨어지던 모래주머니 두 개가 사라졌어요!"
+                            },
+                            {
+                                "x":  57.8,
+                                "y":  90.4,
+                                "w":  6.7,
+                                "h":  9.6,
+                                "description":  "파란 풍선에 붙은 분홍 막대사탕이 사라졌어요!"
+                            },
+                            {
+                                "x":  84.8,
+                                "y":  51.6,
+                                "w":  13,
+                                "h":  14.3,
+                                "description":  "BUBBLE AIR 깃발이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_40_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  40,
+        "title":  "마법의 거울 방",
+        "imageA":  "/assets/pairs/theme1_40_a.jpg",
+        "imageB":  "/assets/pairs/theme1_40_diff_b.jpg",
+        "width":  1376,
+        "height":  768,
+        "differences":  [
+                            {
+                                "x":  6.8,
+                                "y":  0.3,
+                                "w":  6,
+                                "h":  14,
+                                "description":  "보라색 상자 위의 요정 장식이 사라졌어요!"
+                            },
+                            {
+                                "x":  55.1,
+                                "y":  24.2,
+                                "w":  4.6,
+                                "h":  7.8,
+                                "description":  "거울 속 바다의 노란 물고기가 사라졌어요!"
+                            },
+                            {
+                                "x":  85.3,
+                                "y":  4.9,
+                                "w":  5.3,
+                                "h":  12.5,
+                                "description":  "보라색 물약병이 초록색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  6.8,
+                                "y":  57.6,
+                                "w":  11.2,
+                                "h":  29.2,
+                                "description":  "보석함 옆의 향수병과 보라색 리본이 사라졌어요!"
+                            },
+                            {
+                                "x":  48.9,
+                                "y":  55.4,
+                                "w":  10.3,
+                                "h":  13.5,
+                                "description":  "화장대 위의 금색 머리빗이 사라졌어요!"
+                            },
+                            {
+                                "x":  40.3,
+                                "y":  55.1,
+                                "w":  11.1,
+                                "h":  15.3,
+                                "description":  "화장대 위의 은색 손거울이 사라졌어요!"
+                            },
+                            {
+                                "x":  80.7,
+                                "y":  63.3,
+                                "w":  9,
+                                "h":  16.6,
+                                "description":  "분홍색 화장 거울이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_41_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  41,
+        "title":  "꽃잎 침대",
+        "imageA":  "/assets/pairs/theme1_41_a.jpg",
+        "imageB":  "/assets/pairs/theme1_41_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  3.5,
+                                "y":  5.1,
+                                "w":  11.7,
+                                "h":  16.6,
+                                "description":  "꽃밭을 날던 노란 나비가 사라졌어요!"
+                            },
+                            {
+                                "x":  53.3,
+                                "y":  0,
+                                "w":  10.9,
+                                "h":  17.1,
+                                "description":  "작은 집 위에 매달린 랜턴이 사라졌어요!"
+                            },
+                            {
+                                "x":  35.8,
+                                "y":  27.5,
+                                "w":  8,
+                                "h":  10.2,
+                                "description":  "빨간 무당벌레가 파란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  89.2,
+                                "y":  39.1,
+                                "w":  7.6,
+                                "h":  15.6,
+                                "description":  "시계 옆에 있던 갈색 다람쥐가 사라졌어요!"
+                            },
+                            {
+                                "x":  1.8,
+                                "y":  81.9,
+                                "w":  10.7,
+                                "h":  16.1,
+                                "description":  "풀숲에 있던 파란 자명종 시계가 사라졌어요!"
+                            },
+                            {
+                                "x":  24.8,
+                                "y":  61.4,
+                                "w":  9.4,
+                                "h":  11.2,
+                                "description":  "분홍색 주전자가 사라졌어요!"
+                            },
+                            {
+                                "x":  67.2,
+                                "y":  84.6,
+                                "w":  8.6,
+                                "h":  14.3,
+                                "description":  "지도 위에 있던 따뜻한 찻잔이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_42_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  42,
+        "title":  "종이배 경주",
+        "imageA":  "/assets/pairs/theme1_42_a.jpg",
+        "imageB":  "/assets/pairs/theme1_42_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  22.8,
+                                "y":  5.1,
+                                "w":  7.4,
+                                "h":  18.4,
+                                "description":  "풀숲에 기대어 있던 갈색 열쇠가 사라졌어요!"
+                            },
+                            {
+                                "x":  42.7,
+                                "y":  14.6,
+                                "w":  5.1,
+                                "h":  6.9,
+                                "description":  "큰 버섯 옆의 작은 버섯이 사라졌어요!"
+                            },
+                            {
+                                "x":  78.2,
+                                "y":  15,
+                                "w":  9,
+                                "h":  12.9,
+                                "description":  "종이배의 분홍 돛이 노란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  8.1,
+                                "y":  79,
+                                "w":  8.3,
+                                "h":  10.9,
+                                "description":  "달팽이 등 위의 무지개 우산이 사라졌어요!"
+                            },
+                            {
+                                "x":  37.2,
+                                "y":  47.1,
+                                "w":  6.6,
+                                "h":  10.7,
+                                "description":  "분홍 돛에 그려진 단풍잎이 사라졌어요!"
+                            },
+                            {
+                                "x":  50.5,
+                                "y":  73.4,
+                                "w":  6.7,
+                                "h":  9.9,
+                                "description":  "소금쟁이가 들고 있던 체크무늬 깃발이 사라졌어요!"
+                            },
+                            {
+                                "x":  87.2,
+                                "y":  55.1,
+                                "w":  12.8,
+                                "h":  13,
+                                "description":  "바위 위의 커다란 금색 열쇠가 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_43_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  43,
+        "title":  "젤리빈 광산",
+        "imageA":  "/assets/pairs/theme1_43_a.jpg",
+        "imageB":  "/assets/pairs/theme1_43_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  0,
+                                "y":  0,
+                                "w":  8.2,
+                                "h":  12.7,
+                                "description":  "벽에 박혀 있던 보라색 수정이 사라졌어요!"
+                            },
+                            {
+                                "x":  56.5,
+                                "y":  20.3,
+                                "w":  8.7,
+                                "h":  9.8,
+                                "description":  "수레에 가득하던 젤리빈이 사라졌어요!"
+                            },
+                            {
+                                "x":  78.5,
+                                "y":  6.5,
+                                "w":  6.3,
+                                "h":  14.3,
+                                "description":  "천장에 매달린 갈색 자루가 사라졌어요!"
+                            },
+                            {
+                                "x":  33.5,
+                                "y":  42.2,
+                                "w":  11.7,
+                                "h":  19.6,
+                                "description":  "파란 벽 앞의 지팡이 사탕 몇 개가 사라졌어요!"
+                            },
+                            {
+                                "x":  48.5,
+                                "y":  52.9,
+                                "w":  7,
+                                "h":  8,
+                                "description":  "초록색 손수레가 파란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  84.2,
+                                "y":  47.1,
+                                "w":  9.6,
+                                "h":  10.7,
+                                "description":  "바닥에 놓인 노란 랜턴이 사라졌어요!"
+                            },
+                            {
+                                "x":  45.5,
+                                "y":  80.1,
+                                "w":  7.7,
+                                "h":  10.3,
+                                "description":  "손수레에 탄 두더지가 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_44_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  44,
+        "title":  "호박 마차 대기소",
+        "imageA":  "/assets/pairs/theme1_44_a.jpg",
+        "imageB":  "/assets/pairs/theme1_44_diff_b.jpg",
+        "width":  1376,
+        "height":  768,
+        "differences":  [
+                            {
+                                "x":  1.3,
+                                "y":  0,
+                                "w":  4.7,
+                                "h":  8.1,
+                                "description":  "호박 위를 날던 보라색 나비가 사라졌어요!"
+                            },
+                            {
+                                "x":  70.5,
+                                "y":  18.2,
+                                "w":  5.5,
+                                "h":  10.2,
+                                "description":  "DEPARTURES 문 위의 호박이 사라졌어요!"
+                            },
+                            {
+                                "x":  45.5,
+                                "y":  42.4,
+                                "w":  5.5,
+                                "h":  11.5,
+                                "description":  "하얀 조랑말의 파란 모자가 사라졌어요!"
+                            },
+                            {
+                                "x":  30.4,
+                                "y":  73.2,
+                                "w":  7.2,
+                                "h":  12,
+                                "description":  "초록색 선물 상자가 사라졌어요!"
+                            },
+                            {
+                                "x":  48.5,
+                                "y":  67.2,
+                                "w":  8.3,
+                                "h":  21.9,
+                                "description":  "요정의 보라색 모자와 망토가 빨간색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  63.8,
+                                "y":  34.6,
+                                "w":  7.9,
+                                "h":  17.7,
+                                "description":  "가로등과 그 뒤의 호박 등불이 사라졌어요!"
+                            },
+                            {
+                                "x":  91.7,
+                                "y":  79.9,
+                                "w":  3.5,
+                                "h":  6.8,
+                                "description":  "카운터 위의 작은 찻잔이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_45_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  45,
+        "title":  "솜털 구름 공장",
+        "imageA":  "/assets/pairs/theme1_45_a.jpg",
+        "imageB":  "/assets/pairs/theme1_45_diff_b.jpg",
+        "width":  1376,
+        "height":  768,
+        "differences":  [
+                            {
+                                "x":  2.2,
+                                "y":  20.1,
+                                "w":  6.7,
+                                "h":  9.9,
+                                "description":  "선반 위의 찻잔이 사라졌어요!"
+                            },
+                            {
+                                "x":  31.5,
+                                "y":  2.9,
+                                "w":  9.1,
+                                "h":  15.1,
+                                "description":  "분홍색 하트 구름이 사라졌어요!"
+                            },
+                            {
+                                "x":  59.7,
+                                "y":  1.3,
+                                "w":  6.1,
+                                "h":  9.9,
+                                "description":  "하늘을 날던 하얀 비둘기가 사라졌어요!"
+                            },
+                            {
+                                "x":  93.8,
+                                "y":  0,
+                                "w":  4.6,
+                                "h":  11.7,
+                                "description":  "파란 수정이 빨간색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  8.3,
+                                "y":  33.1,
+                                "w":  6.4,
+                                "h":  12.5,
+                                "description":  "빨랫줄에 걸린 분홍 티셔츠가 사라졌어요!"
+                            },
+                            {
+                                "x":  94.3,
+                                "y":  30.5,
+                                "w":  5.7,
+                                "h":  18.2,
+                                "description":  "탁자에 기대어 있던 큰 가위가 사라졌어요!"
+                            },
+                            {
+                                "x":  56.5,
+                                "y":  85.7,
+                                "w":  5,
+                                "h":  14.3,
+                                "description":  "다리 아래의 노란 깃발이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_46_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  46,
+        "title":  "나비 택시",
+        "imageA":  "/assets/pairs/theme1_46_a.jpg",
+        "imageB":  "/assets/pairs/theme1_46_diff_b.jpg",
+        "width":  1024,
+        "height":  1024,
+        "differences":  [
+                            {
+                                "x":  72.1,
+                                "y":  17.4,
+                                "w":  11.7,
+                                "h":  10.9,
+                                "description":  "전망대 안의 금색 망원경이 사라졌어요!"
+                            },
+                            {
+                                "x":  55.9,
+                                "y":  9.4,
+                                "w":  14,
+                                "h":  16.5,
+                                "description":  "분홍 나비가 노란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  9.2,
+                                "y":  56.1,
+                                "w":  7.8,
+                                "h":  11.7,
+                                "description":  "탁자 위의 분홍 물약병이 사라졌어요!"
+                            },
+                            {
+                                "x":  17.8,
+                                "y":  91.6,
+                                "w":  6.2,
+                                "h":  8.4,
+                                "description":  "계단 아래의 노란 랜턴이 사라졌어요!"
+                            },
+                            {
+                                "x":  36.1,
+                                "y":  78.7,
+                                "w":  14.1,
+                                "h":  14.5,
+                                "description":  "풀밭에 있던 나무 의자가 사라졌어요!"
+                            },
+                            {
+                                "x":  87.7,
+                                "y":  61.9,
+                                "w":  6.6,
+                                "h":  7.8,
+                                "description":  "나무에 걸린 둥근 시계가 사라졌어요!"
+                            },
+                            {
+                                "x":  74.4,
+                                "y":  80.3,
+                                "w":  8.6,
+                                "h":  9.7,
+                                "description":  "요정이 들고 있던 여행 가방이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_47_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  47,
+        "title":  "수정 구슬 속 겨울",
+        "imageA":  "/assets/pairs/theme1_47_a.jpg",
+        "imageB":  "/assets/pairs/theme1_47_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  0,
+                                "y":  56.5,
+                                "w":  7.2,
+                                "h":  13.8,
+                                "description":  "탁자 위의 쿠키 친구가 사라졌어요!"
+                            },
+                            {
+                                "x":  24.5,
+                                "y":  27.9,
+                                "w":  7.3,
+                                "h":  9.8,
+                                "description":  "눈사람의 모자가 빨간색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  30.8,
+                                "y":  0,
+                                "w":  16.9,
+                                "h":  18.1,
+                                "description":  "굴뚝에서 나오던 하얀 연기가 사라졌어요!"
+                            },
+                            {
+                                "x":  57.8,
+                                "y":  42.4,
+                                "w":  5.5,
+                                "h":  6.6,
+                                "description":  "눈 위에 있던 선물 상자들이 사라졌어요!"
+                            },
+                            {
+                                "x":  63.4,
+                                "y":  43,
+                                "w":  5.4,
+                                "h":  7.1,
+                                "description":  "요정의 분홍 털모자가 초록색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  47.8,
+                                "y":  80.1,
+                                "w":  4.7,
+                                "h":  6.3,
+                                "description":  "가운데 초록 보석이 빨간색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  91.2,
+                                "y":  60.9,
+                                "w":  8.8,
+                                "h":  16.6,
+                                "description":  "탁자 위의 분홍 선물 상자가 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_48_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  48,
+        "title":  "딸기잼 폭포",
+        "imageA":  "/assets/pairs/theme1_48_a.jpg",
+        "imageB":  "/assets/pairs/theme1_48_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  24.2,
+                                "y":  1.1,
+                                "w":  5.3,
+                                "h":  14.3,
+                                "description":  "벽에 걸린 큰 숟가락 하나가 사라졌어요!"
+                            },
+                            {
+                                "x":  47.2,
+                                "y":  3.8,
+                                "w":  5.6,
+                                "h":  7.6,
+                                "description":  "나무에 매달린 딸기 새집이 사라졌어요!"
+                            },
+                            {
+                                "x":  82.5,
+                                "y":  13.6,
+                                "w":  6,
+                                "h":  7.6,
+                                "description":  "언덕 위를 날던 꿀벌이 사라졌어요!"
+                            },
+                            {
+                                "x":  3.8,
+                                "y":  55.6,
+                                "w":  9,
+                                "h":  15.6,
+                                "description":  "와플 위에 있던 긴 국자가 사라졌어요!"
+                            },
+                            {
+                                "x":  37.4,
+                                "y":  79.4,
+                                "w":  16.1,
+                                "h":  12.1,
+                                "description":  "요정이 들고 있던 금색 국자가 사라졌어요!"
+                            },
+                            {
+                                "x":  50.5,
+                                "y":  42.6,
+                                "w":  5.7,
+                                "h":  7.2,
+                                "description":  "잼 병에 파란 뚜껑이 생겼어요!"
+                            },
+                            {
+                                "x":  89.5,
+                                "y":  92.2,
+                                "w":  7.7,
+                                "h":  7.8,
+                                "description":  "상자 옆의 딸기잼 병이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_49_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  49,
+        "title":  "동화책 속 탈출",
+        "imageA":  "/assets/pairs/theme1_49_a.jpg",
+        "imageB":  "/assets/pairs/theme1_49_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  19.2,
+                                "y":  18.5,
+                                "w":  6,
+                                "h":  8.5,
+                                "description":  "초록색 물약이 빨간색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  38.2,
+                                "y":  15.8,
+                                "w":  7.5,
+                                "h":  6.6,
+                                "description":  "성의 가장 높은 탑에 달린 빨간 깃발이 사라졌어요!"
+                            },
+                            {
+                                "x":  18.2,
+                                "y":  30.1,
+                                "w":  6.3,
+                                "h":  7.6,
+                                "description":  "편지 봉투의 빨간 도장이 사라졌어요!"
+                            },
+                            {
+                                "x":  70.2,
+                                "y":  2.9,
+                                "w":  5.6,
+                                "h":  11.7,
+                                "description":  "책장 안의 고양이 인형이 사라졌어요!"
+                            },
+                            {
+                                "x":  33.9,
+                                "y":  81.2,
+                                "w":  5.2,
+                                "h":  4.8,
+                                "description":  "춤추는 요정의 보라색 치마가 노란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  59.2,
+                                "y":  79.2,
+                                "w":  22.3,
+                                "h":  19.7,
+                                "description":  "책 앞에 있던 큰 깃털 펜이 사라졌어요!"
+                            },
+                            {
+                                "x":  82.5,
+                                "y":  63.6,
+                                "w":  9.3,
+                                "h":  13,
+                                "description":  "안경 뒤에 있던 잉크병이 사라졌어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme1_50_diff",
+        "theme":  "teenieping",
+        "kind":  "picture",
+        "overallRound":  50,
+        "title":  "야광 버섯 정원",
+        "imageA":  "/assets/pairs/theme1_50_a.jpg",
+        "imageB":  "/assets/pairs/theme1_50_diff_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  31.2,
+                                "y":  0.2,
+                                "w":  7.6,
+                                "h":  11.6,
+                                "description":  "밤하늘의 초승달이 사라졌어요!"
+                            },
+                            {
+                                "x":  31.8,
+                                "y":  42.6,
+                                "w":  9,
+                                "h":  8.1,
+                                "description":  "버섯 위에 있던 초록 달팽이가 사라졌어요!"
+                            },
+                            {
+                                "x":  70.5,
+                                "y":  26.6,
+                                "w":  5.3,
+                                "h":  6.2,
+                                "description":  "보라색 깃발이 노란색으로 바뀌었어요!"
+                            },
+                            {
+                                "x":  49.5,
+                                "y":  40.4,
+                                "w":  4.3,
+                                "h":  5.4,
+                                "description":  "요정 머리 위의 노란 별이 사라졌어요!"
+                            },
+                            {
+                                "x":  6.2,
+                                "y":  81,
+                                "w":  5,
+                                "h":  6.3,
+                                "description":  "달팽이가 물고 있던 노란 랜턴이 사라졌어요!"
+                            },
+                            {
+                                "x":  75.8,
+                                "y":  70.8,
+                                "w":  6,
+                                "h":  8.4,
+                                "description":  "식탁 위의 분홍 젤리 케이크가 사라졌어요!"
+                            },
+                            {
+                                "x":  74.2,
+                                "y":  90.4,
+                                "w":  6,
+                                "h":  8.5,
+                                "description":  "노란 랜턴 불빛이 파란색으로 바뀌었어요!"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme2_01",
+        "theme":  "heroes",
+        "kind":  "picture",
+        "overallRound":  1,
+        "title":  "세종대왕의 별빛 서재",
+        "imageA":  "/assets/pairs/theme2_01_a.jpg",
+        "imageB":  "/assets/pairs/theme2_01_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  11.2,
+                                "y":  9,
+                                "w":  7.6,
+                                "h":  10,
+                                "description":  "노란 초승달로 바꿨어요!"
+                            },
+                            {
+                                "x":  46.3,
+                                "y":  2.5,
+                                "w":  7.4,
+                                "h":  15.5,
+                                "description":  "등불의 불빛을 파란색으로 바꿨어요!"
+                            },
+                            {
+                                "x":  42.5,
+                                "y":  74.5,
+                                "w":  14.5,
+                                "h":  12.3,
+                                "description":  "같은 자세로 자는 회색 고양이로 바꿨어요!"
+                            },
+                            {
+                                "x":  64.3,
+                                "y":  86.6,
+                                "w":  7.8,
+                                "h":  13.2,
+                                "description":  "사라졌어요!"
+                            },
+                            {
+                                "x":  83,
+                                "y":  58.5,
+                                "w":  9.6,
+                                "h":  13,
+                                "description":  "항아리를 노란색으로 바꿨어요!"
+                            }
+                        ]
+    },
+    {
         "id":  "theme2_02",
         "theme":  "heroes",
         "kind":  "picture",
@@ -3994,6 +5592,54 @@
                                 "w":  7.8,
                                 "h":  11.8,
                                 "description":  "황토색 → 빨간색"
+                            }
+                        ]
+    },
+    {
+        "id":  "theme2_03",
+        "theme":  "heroes",
+        "kind":  "picture",
+        "overallRound":  3,
+        "title":  "이순신 장군의 빛나는 바다",
+        "imageA":  "/assets/pairs/theme2_03_a.jpg",
+        "imageB":  "/assets/pairs/theme2_03_b.jpg",
+        "width":  1200,
+        "height":  896,
+        "differences":  [
+                            {
+                                "x":  84,
+                                "y":  3.5,
+                                "w":  11,
+                                "h":  9,
+                                "description":  "사라졌어요!"
+                            },
+                            {
+                                "x":  84.3,
+                                "y":  29.3,
+                                "w":  7,
+                                "h":  11.2,
+                                "description":  "깃발 천을 노란색으로 바꿨어요!"
+                            },
+                            {
+                                "x":  31.5,
+                                "y":  55.5,
+                                "w":  12.5,
+                                "h":  12.8,
+                                "description":  "대포의 쇠 부분을 빨간색으로 바꿨어요!"
+                            },
+                            {
+                                "x":  63.5,
+                                "y":  58,
+                                "w":  8.7,
+                                "h":  16,
+                                "description":  "나무통을 파란색으로 바꿨어요!"
+                            },
+                            {
+                                "x":  1,
+                                "y":  56,
+                                "w":  11,
+                                "h":  14,
+                                "description":  "새로 생겼어요!"
                             }
                         ]
     },

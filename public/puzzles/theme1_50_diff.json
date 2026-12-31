@@ -1,0 +1,83 @@
+{
+  "id": "theme1_50_diff",
+  "theme": "teenieping",
+  "title": "야광 버섯 정원",
+  "stage": 10,
+  "source": "assets/theme1_50_bioluminescent_mushroom_garden.jpg",
+  "edited": "public/assets/theme1_50_bioluminescent_mushroom_garden_diff.jpg",
+  "imageA": "assets/pairs/theme1_50_a.jpg",
+  "imageB": "assets/pairs/theme1_50_diff_b.jpg",
+  "status": "composed",
+  "changes": [
+    {
+      "box": {
+        "x": 31.2,
+        "y": 0.2,
+        "w": 7.6,
+        "h": 11.6
+      },
+      "target": "밤하늘의 초승달이 사라졌어요!",
+      "change": "밤하늘의 초승달이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 31.8,
+        "y": 42.6,
+        "w": 9,
+        "h": 8.1
+      },
+      "target": "버섯 위에 있던 초록 달팽이가 사라졌어요!",
+      "change": "버섯 위에 있던 초록 달팽이가 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 70.5,
+        "y": 26.6,
+        "w": 5.3,
+        "h": 6.2
+      },
+      "target": "보라색 깃발이 노란색으로 바뀌었어요!",
+      "change": "보라색 깃발이 노란색으로 바뀌었어요!"
+    },
+    {
+      "box": {
+        "x": 49.5,
+        "y": 40.4,
+        "w": 4.3,
+        "h": 5.4
+      },
+      "target": "요정 머리 위의 노란 별이 사라졌어요!",
+      "change": "요정 머리 위의 노란 별이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 6.2,
+        "y": 81,
+        "w": 5,
+        "h": 6.3
+      },
+      "target": "달팽이가 물고 있던 노란 랜턴이 사라졌어요!",
+      "change": "달팽이가 물고 있던 노란 랜턴이 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 75.8,
+        "y": 70.8,
+        "w": 6,
+        "h": 8.4
+      },
+      "target": "식탁 위의 분홍 젤리 케이크가 사라졌어요!",
+      "change": "식탁 위의 분홍 젤리 케이크가 사라졌어요!"
+    },
+    {
+      "box": {
+        "x": 74.2,
+        "y": 90.4,
+        "w": 6,
+        "h": 8.5
+      },
+      "target": "노란 랜턴 불빛이 파란색으로 바뀌었어요!",
+      "change": "노란 랜턴 불빛이 파란색으로 바뀌었어요!"
+    }
+  ]
+}
