@@ -113,3 +113,10 @@
 - 49번 요정은 윗옷이 살색으로 바뀌어 있어 치마만 노란색으로 썼습니다.
 - **바꾼 파일:** `public/puzzles/theme1_34~50_diff.json`과 `.check.json`, `public/puzzles/index.json`, `public/assets/pairs/theme1_34~50_diff_b.jpg`, `src/data/pairPuzzles.json`, `README.md`, `CLAUDE.md`, `docs/SPEC.md`
 - **다음:** 부탁드릴 그림이 없습니다.
+
+## 휴대폰에서 그림 크게 보기 + 폴더 정리 (2026-12-31, Claude)
+- 휴대폰 세로 화면의 정보판을 두 줄로 줄이고, 두 그림을 함께 확대·이동하는 기능(두 손가락, "🔍 크게" 버튼)을 넣었습니다. 그림 파일은 바꾸지 않았습니다.
+- **바꾼 파일:** `src/utils/boardView.ts`(새 파일), `src/components/GameBoard.tsx`, `src/components/HeaderHUD.tsx`, `src/App.tsx`, `tailwind.config.js`, `docs/SPEC.md`, `CLAUDE.md`, `README.md`
+- **검증:** 확대·밀기 중 하트가 줄지 않음, 확대한 채 정답 찾기, 힌트 때 전체 보기, 컴퓨터·휴대폰에서 8라운드 클리어, 콘솔 오류 0건
+- 다시 만들 수 있는 중간 결과물(`dist/`, `test-results/`, `work/preview/`, `work/gemini/`, `work/edited/theme1_*.png`)을 지웠습니다. 원본 그림과 diff 그림은 그대로입니다.
+- **기획서 제안:** `design/plan.md` §4 조작에 확대·밀기를 추가하면 좋겠습니다.

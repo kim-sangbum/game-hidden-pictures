@@ -33,7 +33,7 @@ React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이�
 
 ## 파일 구조
 - `src/App.tsx` — 게임 전체 상태(스테이지·라운드·하트·타이머·코인·모달)를 관리하는 중심 파일. 화면 조각은 `src/components/`에 있다
-- `src/components/GameBoard.tsx` — 좌/우 그림판, 클릭 판정
+- `src/components/GameBoard.tsx` — 좌/우 그림판, 클릭 판정, 확대·밀기 손동작. 확대 값은 `App.tsx`의 `view`를 두 그림이 함께 쓴다 (`src/utils/boardView.ts`)
 - `src/components/CursorPointer.tsx` — 커스텀 커서. 상점 아이템 목록 `SHOP_ITEMS`도 여기에 있다
 - `src/utils/puzzleGenerator.ts` — 라운드에 맞는 퍼즐 고르기·만들기 (아래 "퍼즐이 정해지는 순서")
 - `src/utils/stagesData.ts` — 테마별 50개 라운드 목록(제목·설명·대표 이미지). 목차 화면과 게임 화면의 제목·부제에 함께 쓴다
@@ -55,6 +55,7 @@ React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이�
 - `npm run pair -- <ID> measure` — 실제로 바뀐 범위를 잰다. 상자는 이 값에 여유를 더해 잡고, 합성 뒤 확대해서 흔적이 없는지 본다. 테마1 틀린그림찾기 그림 ID는 `theme1_NN_diff`
 - 놀이 종류(틀린색찾기/틀린그림찾기) 기획은 `design/plan.md`에 있다
 - `tools/review.html` — 짝 그림 확인 화면 (개발 서버에서 `/tools/review.html`)
+- `dist/`, `test-results/`, `work/preview/`, `work/gemini/`, `work/edited/theme1_*.png`는 정리해서 없을 수 있다(2026-12-31). 모두 위 명령으로 다시 만들 수 있다. 테마1 색 그림을 다시 합성하려면 먼저 `npm run recolor -- <ID>`를 돌린다
 - `work/edited/` — 합성에 쓰는 고친 그림(색 바꾸기 결과, Gemini 결과). **git에 올라가지 않는다.** 색 바꾸기 결과는 다시 만들 수 있지만 테마2 Gemini 결과는 그럴 수 없으니 지우지 않는다
 - `work/prompts/` — 제미나이 요청문
 - 짝 그림 작업 순서는 `docs/PAIR_WORKFLOW.md`를 따른다

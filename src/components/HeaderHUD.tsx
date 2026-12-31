@@ -1,5 +1,5 @@
-import React from 'react';
-import { Heart, Clock, Coins, Volume2, VolumeX, Music, ShoppingBag, Sparkles, LogOut, User } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import { Heart, Clock, Coins, Volume2, VolumeX, Music, ShoppingBag, Sparkles, LogOut, User, Menu, X } from 'lucide-react';
 import { GameTheme, PlayMode, UserAccount } from '../types';
 
 interface HeaderHUDProps {
@@ -31,6 +31,20 @@ interface HeaderHUDProps {
   onHint: () => void;
 }
 
+// 휴대폰을 세로로 든 화면. 그림을 크게 보여주려고 정보판을 두 줄로 줄인다
+const PHONE_QUERY = '(max-width: 639px) and (min-height: 521px)';
+function useIsPhone(): boolean {
+  const [isPhone, setIsPhone] = useState(() => window.matchMedia(PHONE_QUERY).matches);
+  useEffect(() => {
+    const mq = window.matchMedia(PHONE_QUERY);
+    const update = () => setIsPhone(mq.matches);
+    update();
+    mq.addEventListener('change', update);
+    return () => mq.removeEventListener('change', update);
+  }, []);
+  return isPhone;
+}
+
 export const HeaderHUD: React.FC<HeaderHUDProps> = ({
   stage,
   round,
@@ -58,6 +72,8 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
   hintDisabled,
   onHint,
 }) => {
+  const isPhone = useIsPhone();
+  const [menuOpen, setMenuOpen] = useState(false);
   const minutes = Math.floor(timeLeft / 60);
   const seconds = timeLeft % 60;
   const timeFormatted = `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
@@ -97,9 +113,8 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
     </div>
   );
 
-  return (
-    <header className="w-full max-w-5xl mx-auto flex flex-col gap-1.5 md:gap-2 mb-1.5 md:mb-2 short:mb-1 short:gap-1 px-1 md:px-2 shrink-0">
-      {/* Top Main Navigation / User Profile Row */}
+  // 계정·테마·코인·마트·소리 줄. 휴대폰 세로에서는 메뉴 버튼(☰)을 눌러야 보인다
+  const topRow = (
       <div className="flex flex-wrap items-center justify-between gap-1.5 md:gap-2 bg-white/90 backdrop-blur-md p-1.5 md:p-2.5 short:p-1 rounded-2xl shadow-md border-2 border-amber-200">
         {/* User Info & Switch User */}
         <div className="flex items-center gap-2">
@@ -211,6 +226,81 @@ export const HeaderHUD: React.FC<HeaderHUDProps> = ({
           </button>
         </div>
       </div>
+
+  );
+
+  if (isPhone) {
+    return (
+      <header className="relative w-full shrink-0 mb-1">
+        <div className="relative overflow-hidden bg-white/90 p-1.5 pb-2.5 rounded-2xl shadow-sm border border-amber-200 flex flex-col gap-1.5">
+          <div className="flex items-center justify-between gap-1">
+            <button
+              onClick={onOpenStageSelect}
+              className="bg-gradient-to-r from-amber-400 to-orange-400 text-white px-2 h-9 rounded-xl font-bold text-sm shadow-sm whitespace-nowrap active:scale-95 transition"
+              title="동화책 목차 열기 (스테이지 선택)"
+            >
+              ⭐{stage}단계 <span className="text-xs font-normal">{round}/5 📖</span>
+            </button>
+            <div className="flex items-center gap-0.5" role="img" aria-label={`기회 ${hearts}개 남음`}>
+              {[...Array(maxHearts)].map((_, i) => (
+                <Heart
+                  key={i}
+                  className={`w-4 h-4 ${i < hearts ? 'fill-rose-500 text-rose-600' : 'fill-gray-200 text-gray-300'} ${
+                    hearts === 1 && i === 0 ? 'animate-bounce' : ''
+                  }`}
+                />
+              ))}
+            </div>
+            <span className={`flex items-center gap-1 text-sm font-bold tabular-nums ${isTimeUrgent ? 'text-rose-600' : 'text-gray-700'}`}>
+              <Clock className="w-4 h-4" />
+              {timeFormatted}
+            </span>
+            <button
+              onClick={() => setMenuOpen(!menuOpen)}
+              className="w-9 h-9 flex items-center justify-center rounded-xl bg-gray-100 text-gray-700 active:scale-95 transition"
+              aria-label={menuOpen ? '메뉴 닫기' : '메뉴 열기'}
+              aria-expanded={menuOpen}
+            >
+              {menuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            </button>
+          </div>
+          <div className="flex items-center justify-between gap-1">
+            <span className="bg-rose-500 text-white px-2.5 py-1 rounded-full text-xs font-black whitespace-nowrap">
+              {differencesLeft}개 남음
+            </span>
+            <button
+              onClick={onHint}
+              disabled={hintDisabled}
+              className="px-2.5 py-1 rounded-full font-black text-xs shadow-sm border-2 transition active:scale-95 bg-sky-400 border-sky-500 text-white disabled:bg-gray-200 disabled:border-gray-300 disabled:text-gray-400 disabled:shadow-none whitespace-nowrap"
+            >
+              💡 힌트 {hintsLeft}/{hintsMax}
+            </button>
+            {modeToggle}
+          </div>
+          {/* 남은 시간 막대 */}
+          <div className="absolute left-0 right-0 bottom-0 h-1 bg-gray-200">
+            <div
+              className={`h-full transition-all duration-1000 ${isTimeUrgent ? 'bg-rose-500' : 'bg-emerald-500'}`}
+              style={{ width: `${timeRatio * 100}%` }}
+            />
+          </div>
+        </div>
+
+        {menuOpen && (
+          <>
+            {/* 메뉴 바깥을 누르면 닫는다 */}
+            <div className="fixed inset-0 z-30 bg-black/30" onClick={() => setMenuOpen(false)} />
+            <div className="absolute top-full left-0 right-0 z-40 mt-1">{topRow}</div>
+          </>
+        )}
+      </header>
+    );
+  }
+
+  return (
+    <header className="w-full max-w-5xl mx-auto flex flex-col gap-1.5 md:gap-2 mb-1.5 md:mb-2 short:mb-1 short:gap-1 px-1 md:px-2 shrink-0">
+      {/* Top Main Navigation / User Profile Row */}
+      {topRow}
 
       {/* Second Row: Stage, Stamps, Hearts, Timer */}
       <div className="flex flex-wrap items-center justify-between gap-1.5 md:gap-2 bg-white/90 backdrop-blur-md p-1.5 md:p-2.5 short:p-1 rounded-2xl shadow-sm border border-amber-200">

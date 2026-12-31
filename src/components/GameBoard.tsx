@@ -2,11 +2,15 @@ import React, { useLayoutEffect, useRef, useState } from 'react';
 import { Difference, HintArea, PuzzleData } from '../types';
 import { CharacterRenderer } from './CharacterRenderer';
 import { assetUrl } from '../utils/assetUrl';
+import { BoardView, clampView, zoomAt } from '../utils/boardView';
 
 interface GameBoardProps {
   puzzle: PuzzleData;
   hint?: HintArea | null;
   isAnswerMode?: boolean;
+  // 두 그림에 똑같이 적용하는 확대·이동
+  view: BoardView;
+  onViewChange: (view: BoardView) => void;
   onDifferenceFound: (diff: Difference) => void;
   onMissClick: (x: number, y: number) => void;
 }
@@ -21,6 +25,18 @@ interface ClickFeedback {
 // 그림 두 장 사이 간격과 그림 위 이름표 높이(px)
 const BOARD_GAP = 12;
 const LABEL_H = 26;
+
+// 손가락이 이만큼(px)보다 적게 움직이면 누른 것으로 본다. 확대했을 때는 더 움직이면 그림을 민다
+const TAP_SLOP = 10;
+// 전체 보기에서는 밀 수 없으니, 어린이가 누르다 조금 미끄러져도 누른 것으로 봐 준다
+const TAP_SLOP_FULL = 24;
+
+interface Finger {
+  startX: number;
+  startY: number;
+  x: number;
+  y: number;
+}
 
 // 정답 상자 둘레로 조금 벗어나 눌러도 정답으로 본다 (퍼센트). 어린이 손가락을 생각한 여유
 const BOX_PAD = 2;
@@ -69,11 +85,19 @@ export const GameBoard: React.FC<GameBoardProps> = ({
   puzzle,
   hint = null,
   isAnswerMode = false,
+  view,
+  onViewChange,
   onDifferenceFound,
   onMissClick,
 }) => {
-  const leftBoardRef = useRef<HTMLDivElement>(null);
-  const rightBoardRef = useRef<HTMLDivElement>(null);
+  // 확대·이동이 적용된 그림 층. 누른 자리를 이 층의 위치로 계산하면 확대해도 좌표가 맞는다
+  const leftContentRef = useRef<HTMLDivElement>(null);
+  const rightContentRef = useRef<HTMLDivElement>(null);
+  const fingersRef = useRef(new Map<number, Finger>());
+  const gestureRef = useRef<'none' | 'press' | 'pan' | 'pinch'>('none');
+  // 손가락이 빠르게 움직일 때도 늘 마지막 값에서 이어서 계산한다
+  const viewRef = useRef(view);
+  viewRef.current = view;
   const [feedbacks, setFeedbacks] = useState<ClickFeedback[]>([]);
   const [shake, setShake] = useState(false);
 
@@ -92,7 +116,9 @@ export const GameBoard: React.FC<GameBoardProps> = ({
   const aspect = puzzle.aspectRatio ?? 4 / 3;
   // 나란히 놓을 때와 위아래로 놓을 때 중 그림이 더 크게 보이는 쪽을 고른다
   // 공간이 아주 낮으면(휴대폰 가로) 그림 위 이름표를 빼서 그림을 키운다
-  const labelH = area.h >= 320 ? LABEL_H : 0;
+  // 휴대폰 세로처럼 위아래로 놓는데 높이가 모자랄 때도 이름표를 뺀다
+  const tight = area.w < 640 && ((area.h - BOARD_GAP) / 2 - LABEL_H) * aspect < area.w;
+  const labelH = area.h >= 320 && !tight ? LABEL_H : 0;
   const sideW = Math.min((area.w - BOARD_GAP) / 2, (area.h - labelH) * aspect);
   const stackW = Math.min(area.w, ((area.h - BOARD_GAP) / 2 - labelH) * aspect);
   const stacked = stackW > sideW;
@@ -103,20 +129,83 @@ export const GameBoard: React.FC<GameBoardProps> = ({
   const boardAspectClass = puzzle.aspectRatio ? '' : 'aspect-[4/3]';
   const imageFitClass = puzzle.aspectRatio ? 'object-fill' : 'object-cover';
 
-  // 마우스와 터치를 포인터 이벤트 하나로 받는다. 터치와 클릭을 따로 받으면 한 번 틀려도 하트가 2개 줄어든다
-  const handleBoardInteraction = (
-    e: React.PointerEvent<HTMLDivElement>,
-    isRightBoard: boolean
-  ) => {
-    if (isAnswerMode) return; // In answer mode, board is view-only
-    if (!e.isPrimary || e.button !== 0) return; // 두 번째 손가락, 오른쪽 버튼은 무시
+  const changeView = (next: BoardView) => {
+    viewRef.current = next;
+    onViewChange(next);
+  };
 
-    const targetRef = isRightBoard ? rightBoardRef : leftBoardRef;
+  // 마우스와 터치를 포인터 이벤트 하나로 받는다. 터치와 클릭을 따로 받으면 한 번 틀려도 하트가 2개 줄어든다
+  // 누르기는 손을 뗄 때 판정한다. 그래야 확대하거나 미는 동안 하트가 줄지 않는다
+  const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.button !== 0) return;
+    if (e.isPrimary) {
+      fingersRef.current.clear();
+      gestureRef.current = 'press';
+    }
+    e.currentTarget.setPointerCapture(e.pointerId);
+    fingersRef.current.set(e.pointerId, { startX: e.clientX, startY: e.clientY, x: e.clientX, y: e.clientY });
+    if (fingersRef.current.size >= 2) gestureRef.current = 'pinch';
+  };
+
+  const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    const fingers = fingersRef.current;
+    const finger = fingers.get(e.pointerId);
+    if (!finger) return;
+    const rect = e.currentTarget.getBoundingClientRect();
+    const v = viewRef.current;
+
+    if (fingers.size >= 2) {
+      const [a, b] = [...fingers.values()];
+      const before = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, d: Math.hypot(a.x - b.x, a.y - b.y) };
+      finger.x = e.clientX;
+      finger.y = e.clientY;
+      const after = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, d: Math.hypot(a.x - b.x, a.y - b.y) };
+      if (before.d < 1) return;
+      const px = (n: number) => ((n - rect.left) / rect.width) * 100;
+      const py = (n: number) => ((n - rect.top) / rect.height) * 100;
+      changeView(zoomAt(v, (v.scale * after.d) / before.d, px(before.x), py(before.y), px(after.x), py(after.y)));
+      return;
+    }
+
+    if (gestureRef.current === 'press' && v.scale > 1 &&
+        Math.hypot(e.clientX - finger.startX, e.clientY - finger.startY) > TAP_SLOP) {
+      gestureRef.current = 'pan';
+    }
+    if (gestureRef.current === 'pan' || gestureRef.current === 'pinch') {
+      changeView(clampView({
+        ...v,
+        x: v.x + ((e.clientX - finger.x) / rect.width) * 100,
+        y: v.y + ((e.clientY - finger.y) / rect.height) * 100,
+      }));
+    }
+    finger.x = e.clientX;
+    finger.y = e.clientY;
+  };
+
+  const handlePointerUp = (e: React.PointerEvent<HTMLDivElement>, isRightBoard: boolean) => {
+    const finger = fingersRef.current.get(e.pointerId);
+    if (!finger) return;
+    fingersRef.current.delete(e.pointerId);
+    const moved = Math.hypot(e.clientX - finger.startX, e.clientY - finger.startY);
+    const isTap = gestureRef.current === 'press' && moved <= (viewRef.current.scale > 1 ? TAP_SLOP : TAP_SLOP_FULL);
+    if (fingersRef.current.size === 0) gestureRef.current = 'none';
+    if (isTap) pressBoard(finger.startX, finger.startY, isRightBoard);
+  };
+
+  const handlePointerCancel = (e: React.PointerEvent<HTMLDivElement>) => {
+    fingersRef.current.delete(e.pointerId);
+    if (fingersRef.current.size === 0) gestureRef.current = 'none';
+  };
+
+  const pressBoard = (clientX: number, clientY: number, isRightBoard: boolean) => {
+    if (isAnswerMode) return; // In answer mode, board is view-only
+
+    const targetRef = isRightBoard ? rightContentRef : leftContentRef;
     if (!targetRef.current) return;
     const rect = targetRef.current.getBoundingClientRect();
 
-    const clickX = ((e.clientX - rect.left) / rect.width) * 100;
-    const clickY = ((e.clientY - rect.top) / rect.height) * 100;
+    const clickX = ((clientX - rect.left) / rect.width) * 100;
+    const clickY = ((clientY - rect.top) / rect.height) * 100;
 
     // Check hit test against unfound differences
     // Requirement 3: Allow clicking on Left or Right picture interchangeably
@@ -160,6 +249,11 @@ export const GameBoard: React.FC<GameBoardProps> = ({
     }
   };
 
+  const contentStyle: React.CSSProperties = {
+    transform: `translate(${view.x}%, ${view.y}%) scale(${view.scale})`,
+    transformOrigin: '0 0',
+  };
+
   return (
     <div
       ref={areaRef}
@@ -176,13 +270,16 @@ export const GameBoard: React.FC<GameBoardProps> = ({
         </div>
 
         <div
-          ref={leftBoardRef}
           style={boardStyle}
-          onPointerDown={(e) => handleBoardInteraction(e, false)}
+          onPointerDown={handlePointerDown}
+          onPointerMove={handlePointerMove}
+          onPointerUp={(e) => handlePointerUp(e, false)}
+          onPointerCancel={handlePointerCancel}
           className={`relative w-full ${boardAspectClass} rounded-3xl bg-gradient-to-br ${puzzle.bgGradient} shadow-xl border-4 ${
             isAnswerMode ? 'border-amber-400' : 'border-amber-200'
           } overflow-hidden cursor-pointer touch-none`}
         >
+          <div ref={leftContentRef} className="absolute inset-0" style={contentStyle}>
           {/* Subtle grid pattern */}
           {!puzzle.illustrationMode && (
             <div className="absolute inset-0 opacity-10 pointer-events-none" style={{
@@ -261,6 +358,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
               {f.isCorrect ? '✨' : '❌'}
             </div>
           ))}
+          </div>
         </div>
       </div>
 
@@ -274,13 +372,16 @@ export const GameBoard: React.FC<GameBoardProps> = ({
         </div>
 
         <div
-          ref={rightBoardRef}
           style={boardStyle}
-          onPointerDown={(e) => handleBoardInteraction(e, true)}
+          onPointerDown={handlePointerDown}
+          onPointerMove={handlePointerMove}
+          onPointerUp={(e) => handlePointerUp(e, true)}
+          onPointerCancel={handlePointerCancel}
           className={`relative w-full ${boardAspectClass} rounded-3xl bg-gradient-to-br ${puzzle.bgGradient} shadow-xl border-4 ${
             isAnswerMode ? 'border-amber-400' : 'border-rose-200'
           } overflow-hidden cursor-pointer touch-none`}
         >
+          <div ref={rightContentRef} className="absolute inset-0" style={contentStyle}>
           {/* Subtle grid pattern */}
           {!puzzle.illustrationMode && (
             <div className="absolute inset-0 opacity-10 pointer-events-none" style={{
@@ -362,6 +463,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
               {f.isCorrect ? '🎉' : '❌'}
             </div>
           ))}
+          </div>
         </div>
       </div>
     </div>

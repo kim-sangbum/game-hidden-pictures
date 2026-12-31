@@ -22,6 +22,7 @@ import {
   StageClearModal,
   MartModal,
 } from './components/Modals';
+import { BoardView, FULL_VIEW, nextZoom } from './utils/boardView';
 import { StageSelectModal } from './components/StageSelectModal';
 
 const MAX_HEARTS = 5;
@@ -105,6 +106,8 @@ export const App: React.FC = () => {
   // 힌트
   const [hintsLeft, setHintsLeft] = useState(HINTS_PER_ROUND);
   const [hint, setHint] = useState<HintArea | null>(null);
+  // 두 그림에 함께 적용하는 확대·이동. 새 그림, 힌트, 정답 보기에서는 전체 보기로 돌아간다
+  const [view, setView] = useState<BoardView>(FULL_VIEW);
   const hintTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const clearHint = useCallback(() => {
@@ -140,6 +143,7 @@ export const App: React.FC = () => {
     setIsTimerRunning(true);
     setIsAnswerMode(false);
     setHintsLeft(HINTS_PER_ROUND);
+    setView(FULL_VIEW);
     clearHint();
   }, [clearHint, playMode]);
 
@@ -150,6 +154,7 @@ export const App: React.FC = () => {
     if (!area) return;
     sound.playPop();
     setHintsLeft(prev => prev - 1);
+    setView(FULL_VIEW);
     setHint(area);
     hintTimerRef.current = setTimeout(() => {
       hintTimerRef.current = null;
@@ -207,6 +212,7 @@ export const App: React.FC = () => {
   const triggerAnswerKeyMode = () => {
     setIsTimerRunning(false);
     setIsAnswerMode(true);
+    setView(FULL_VIEW);
     clearHint();
     sound.playGameOver();
   };
@@ -417,13 +423,23 @@ export const App: React.FC = () => {
       {/* Main Game Boards (Left / Right with Dual Coordinates & Independent Circles) */}
       <main className="flex-1 min-h-0 flex flex-col">
         {/* 이번 라운드 그림의 제목·부제 (가운데) */}
-        <div className="shrink-0 flex justify-center px-2 mb-1.5">
+        <div className="relative shrink-0 flex justify-center items-center px-20 lg:px-2 min-h-8 lg:min-h-0 short:min-h-0 mb-1.5">
+          {/* 휴대폰·태블릿: 두 그림을 함께 확대하는 버튼 */}
+          <button
+            onClick={() => setView(nextZoom(view))}
+            className={`lg:hidden absolute right-0 top-1/2 -translate-y-1/2 h-8 short:h-6 px-2.5 rounded-full border-2 text-xs font-black whitespace-nowrap shadow-sm active:scale-95 transition ${
+              view.scale > 1 ? 'bg-violet-500 border-violet-600 text-white' : 'bg-white border-violet-300 text-violet-700'
+            }`}
+            aria-label="그림 확대 바꾸기"
+          >
+            🔍 {view.scale > 1 ? `${Math.round(view.scale * 10) / 10}배` : '크게'}
+          </button>
           <div className="min-w-0 text-center">
             <h2 className="text-lg md:text-2xl short:text-base font-black text-amber-950 leading-tight truncate">
               {puzzle.themeName}
             </h2>
             {puzzle.subtitle && (
-              <p className="text-xs md:text-sm font-bold text-amber-800/80 leading-snug truncate short:hidden">
+              <p className="text-xs md:text-sm font-bold text-amber-800/80 leading-snug truncate short:hidden low:hidden">
                 {puzzle.subtitle}
               </p>
             )}
@@ -434,6 +450,8 @@ export const App: React.FC = () => {
             puzzle={puzzle}
             hint={hint}
             isAnswerMode={isAnswerMode}
+            view={view}
+            onViewChange={setView}
             onDifferenceFound={handleDifferenceFound}
             onMissClick={handleMissClick}
           />
