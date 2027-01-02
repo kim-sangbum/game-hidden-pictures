@@ -104,3 +104,6 @@ React 19 + TypeScript(strict) + Vite 6 + Tailwind CSS 3. 서버 없음, 데이�
 - 데이터의 그림 경로는 `/assets/...`로 쓰고, 화면에 넣을 때 `assetUrl()`(`src/utils/assetUrl.ts`)로 배포 경로를 붙인다. 새로 그림을 보여 주는 곳도 꼭 `assetUrl()`을 거친다.
 - Git Bash에서 `--base=/...`처럼 `/`로 시작하는 인자를 주면 윈도우 경로로 바뀐다. `MSYS_NO_PATHCONV=1`을 붙인다.
 - 프로젝트가 OneDrive 폴더 안에 있다. `node_modules` 동기화로 느려지거나 파일이 잠길 수 있다.
+
+## 소개 페이지
+소개 페이지: `docs/doc.json`(글)과 `docs/screenshots/`(실제 화면)로 `docs/index.html`을 만든다. 사용자 스킬 `dev-webgame-documentation`의 `build` → `check --browser`를 쓰고, 이때 생기는 `docs/README.generated.md`는 지운다. 배포하면 `/docs/`에서 열리고 게임 모음(`../game-hub`)의 「소개 보기」가 이 주소로 간다. 이 페이지에서는 이름을 「틀린그림찾기」로 쓴다.

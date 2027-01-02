@@ -6,7 +6,7 @@
 
 ### [▶️ 지금 바로 게임하기](https://kim-sangbum.github.io/game-hidden-pictures/)
 
-설치 없이 바로 시작 · 컴퓨터, 태블릿, 휴대폰 모두 가능
+설치 없이 바로 시작 · 컴퓨터, 태블릿, 휴대폰 모두 가능 · [소개 페이지](https://kim-sangbum.github.io/game-hidden-pictures/docs/)
 
 <br>
 

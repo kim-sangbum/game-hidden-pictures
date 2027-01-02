@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="두 그림을 나란히 보고, 서로 다른 곳을 찾아 콕! 눌러요">
+  <meta name="color-scheme" content="light dark">
+  <title>틀린그림찾기</title>
+  <!-- 문서화 스킬(dev-webgame-documentation)이 docs/doc.json과 실제 스크린샷으로 만든 파일. 직접 고치지 말고 doc.json을 고친 뒤 다시 만든다. -->
+  <style>
+    :root {
+      --bg: #f6f5f1; --panel: #ffffff; --panel-2: #f0eee8; --text: #1b1a17; --muted: #5f5c55;
+      --accent: #2f62d8; --accent-text: #ffffff; --line: #e2dfd6; --shadow: 0 18px 50px rgba(30, 25, 10, .10);
+      --radius: 18px; --max: 1120px; color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1018; --panel: #151a26; --panel-2: #1b2232; --text: #eef1f7; --muted: #a5adbd;
+        --accent: #7aa5ff; --accent-text: #0c1222; --line: rgba(255, 255, 255, .12); --shadow: 0 24px 70px rgba(0, 0, 0, .35);
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; }
+    a { color: var(--accent); }
+    .wrap { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    header { padding: 56px 0 24px; }
+    .eyebrow { color: var(--accent); font-size: .8rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { margin: 8px 0 10px; font-size: clamp(2.2rem, 7vw, 4.4rem); line-height: 1.05; letter-spacing: -.035em; }
+    .lead { max-width: 760px; margin: 0; color: var(--muted); font-size: 1.12rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 18px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-weight: 700; text-decoration: none; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; padding: 0; list-style: none; }
+    .chip { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; background: var(--panel); color: var(--muted); font-size: .85rem; }
+    .hero { margin: 10px 0 40px; overflow: hidden; border: 1px solid var(--line); border-radius: 22px; background: var(--panel); box-shadow: var(--shadow); }
+    .hero img { display: block; width: 100%; height: auto; }
+    figcaption { padding: 12px 16px; color: var(--muted); font-size: .9rem; }
+    section { padding: 22px 0 30px; }
+    h2 { margin: 0 0 16px; font-size: clamp(1.45rem, 3.2vw, 2rem); letter-spacing: -.02em; }
+    h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+    .card { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; background: var(--panel); }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 16px; align-items: start; }
+    .gallery.phones { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+    .shot { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+    .shot a { display: block; background: #000; }
+    .shot img { display: block; width: 100%; height: auto; }
+    table { width: 100%; border-collapse: collapse; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+    th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--panel-2); font-size: .9rem; }
+    td { color: var(--muted); }
+    kbd { display: inline-block; padding: 1px 7px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; background: var(--panel-2); color: var(--text); font: 600 .85rem/1.5 ui-monospace, monospace; }
+    ol.rules, ul.plain { margin: 0; padding-left: 1.3em; color: var(--muted); }
+    ol.rules li, ul.plain li { margin: 4px 0; }
+    pre { margin: 0; padding: 14px 16px; overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); font: .9rem/1.6 ui-monospace, Consolas, monospace; }
+    code { font-family: ui-monospace, Consolas, monospace; }
+    .tree td:first-child { white-space: nowrap; color: var(--text); font-family: ui-monospace, Consolas, monospace; font-size: .88rem; }
+    footer { margin-top: 30px; padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+    @media (max-width: 640px) {
+      header { padding-top: 36px; }
+      th, td { padding: 9px 10px; }
+      .tree td:first-child { white-space: normal; word-break: break-all; }
+    }
+  </style>
+</head>
+<body>
+<header class="wrap">
+  <div class="eyebrow">관찰력 게임</div>
+  <h1>틀린그림찾기</h1>
+  <p class="lead">두 그림을 나란히 보고, 서로 다른 곳을 찾아 콕! 눌러요</p>
+  <div class="actions"><a class="btn primary" href="https://kim-sangbum.github.io/game-hidden-pictures/">▶ 게임하기</a><a class="btn" href="https://kim-sangbum.github.io/game-enjoy-together/">🎮 게임 모음으로</a><a class="btn" href="https://github.com/kim-sangbum/game-hidden-pictures">GitHub</a></div>
+  <ul class="chips"><li class="chip">5세 이상</li><li class="chip">컴퓨터·태블릿·휴대폰</li><li class="chip">설치 없이 바로</li></ul>
+</header>
+<main class="wrap">
+  <figure class="hero"><img src="screenshots/play-picture.jpg" alt="틀린그림찾기. 찾은 곳에 동그라미가 생겨요."><figcaption>틀린그림찾기. 찾은 곳에 동그라미가 생겨요.</figcaption></figure>
+  <section id="about"><p class="lead">티니핑 세계, 우리나라 위인, 동물과 디저트 그림에서 달라진 곳을 찾아요. 색이 달라진 물건을 찾는 놀이와, 사라지거나 바뀐 것을 찾는 놀이가 있어요.</p></section>
+  <section id="features">
+    <h2>주요 기능</h2>
+    <div class="grid">
+      <article class="card"><h3>두 가지 놀이</h3><p>「틀린색찾기」는 색이 달라진 물건을, 「틀린그림찾기」는 사라지거나 바뀐 것을 찾아요.</p></article>
+      <article class="card"><h3>세 가지 테마</h3><p>티니핑 50라운드, 우리나라 위인 50라운드, 할 때마다 달라지는 동물·디저트 그림이 있어요.</p></article>
+      <article class="card"><h3>힌트 세 번</h3><p>라운드마다 세 번, 정답 근처를 3초 동안 보여 줘요.</p></article>
+      <article class="card"><h3>도장과 코인</h3><p>라운드를 끝낼 때마다 도장을 받고, 다섯 개를 모으면 한 단계 성공! 남은 하트가 많을수록 코인도 많아요.</p></article>
+      <article class="card"><h3>올망졸망 마트</h3><p>모은 코인으로 아이템을 사면 마우스 커서와 터치 표시가 그 모양으로 바뀌어요.</p></article>
+      <article class="card"><h3>그림 크게 보기</h3><p>휴대폰에서는 두 손가락이나 「크게」 단추로 두 그림을 함께 확대해요.</p></article>
+    </div>
+  </section>
+  <section id="how-to-play">
+    <h2>게임 방법</h2>
+    <ol class="rules"><li>아바타를 고르고 별명과 숫자 네 자리를 정해요.</li><li>두 그림에서 다른 곳을 눌러요. 어느 쪽 그림을 눌러도 정답이에요.</li><li>1~5단계는 다섯 곳, 6~10단계는 일곱 곳을 찾아요. (일부 위인 그림은 다섯 곳)</li><li>엉뚱한 곳을 누르면 하트가 하나 줄어요. 하트가 없거나 시간이 끝나면 정답을 보여 주고 1단계부터 다시 해요.</li></ol>
+  </section>
+  <section id="controls">
+    <h2>조작</h2>
+    <table><thead><tr><th>입력</th><th>동작</th></tr></thead><tbody><tr><td>누르기</td><td>다른 곳 찾기</td></tr><tr><td>두 손가락 벌리기</td><td>그림 크게 보기 (휴대폰·태블릿)</td></tr></tbody></table>
+  </section>
+  <section id="screenshots">
+    <h2>스크린샷</h2>
+    <div class="gallery">
+      <figure class="shot"><a href="screenshots/play-color.jpg"><img src="screenshots/play-color.jpg" alt="틀린색찾기. 색이 달라진 물건을 찾아요." loading="lazy"></a><figcaption>틀린색찾기. 색이 달라진 물건을 찾아요.</figcaption></figure>
+      <figure class="shot"><a href="screenshots/play-heroes.jpg"><img src="screenshots/play-heroes.jpg" alt="위인 그림. 박혁거세의 탄생." loading="lazy"></a><figcaption>위인 그림. 박혁거세의 탄생.</figcaption></figure>
+    </div>
+    <h3 style="margin-top:22px">휴대폰</h3>
+    <div class="gallery phones">
+      <figure class="shot"><a href="screenshots/phone.jpg"><img src="screenshots/phone.jpg" alt="휴대폰에서는 그림이 위아래로 나와요." loading="lazy"></a><figcaption>휴대폰에서는 그림이 위아래로 나와요.</figcaption></figure>
+      <figure class="shot"><a href="screenshots/contents.jpg"><img src="screenshots/contents.jpg" alt="동화책 목차에서 그림을 골라요." loading="lazy"></a><figcaption>동화책 목차에서 그림을 골라요.</figcaption></figure>
+      <figure class="shot"><a href="screenshots/mart.jpg"><img src="screenshots/mart.jpg" alt="코인으로 아이템을 사요." loading="lazy"></a><figcaption>코인으로 아이템을 사요.</figcaption></figure>
+      <figure class="shot"><a href="screenshots/stage-clear.jpg"><img src="screenshots/stage-clear.jpg" alt="다섯 라운드를 깨면 단계 성공!" loading="lazy"></a><figcaption>다섯 라운드를 깨면 단계 성공!</figcaption></figure>
+      <figure class="shot"><a href="screenshots/start.jpg"><img src="screenshots/start.jpg" alt="친구 등록." loading="lazy"></a><figcaption>친구 등록.</figcaption></figure>
+    </div>
+  </section>
+  <section id="limitations">
+    <h2>알려진 한계</h2>
+    <ul class="plain"><li>별명과 코인은 지금 쓰는 브라우저에만 저장돼요.</li><li>숫자 네 자리는 아이들끼리 구분하는 용도예요. 실제로 쓰는 비밀번호는 넣지 마세요.</li></ul>
+  </section>
+</main>
+<footer class="wrap">틀린그림찾기 · Enjoy Together</footer>
+</body>
+</html>

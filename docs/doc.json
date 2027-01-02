@@ -1,0 +1,125 @@
+{
+  "lang": "ko",
+  "title": "틀린그림찾기",
+  "eyebrow": "관찰력 게임",
+  "tagline": "두 그림을 나란히 보고, 서로 다른 곳을 찾아 콕! 눌러요",
+  "description": "티니핑 세계, 우리나라 위인, 동물과 디저트 그림에서 달라진 곳을 찾아요. 색이 달라진 물건을 찾는 놀이와, 사라지거나 바뀐 것을 찾는 놀이가 있어요.",
+  "links": [
+    {
+      "label": "▶ 게임하기",
+      "href": "https://kim-sangbum.github.io/game-hidden-pictures/",
+      "primary": true
+    },
+    {
+      "label": "🎮 게임 모음으로",
+      "href": "https://kim-sangbum.github.io/game-enjoy-together/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/kim-sangbum/game-hidden-pictures"
+    }
+  ],
+  "chips": [
+    "5세 이상",
+    "컴퓨터·태블릿·휴대폰",
+    "설치 없이 바로"
+  ],
+  "hero": "play-picture.jpg",
+  "features": [
+    {
+      "title": "두 가지 놀이",
+      "text": "「틀린색찾기」는 색이 달라진 물건을, 「틀린그림찾기」는 사라지거나 바뀐 것을 찾아요."
+    },
+    {
+      "title": "세 가지 테마",
+      "text": "티니핑 50라운드, 우리나라 위인 50라운드, 할 때마다 달라지는 동물·디저트 그림이 있어요."
+    },
+    {
+      "title": "힌트 세 번",
+      "text": "라운드마다 세 번, 정답 근처를 3초 동안 보여 줘요."
+    },
+    {
+      "title": "도장과 코인",
+      "text": "라운드를 끝낼 때마다 도장을 받고, 다섯 개를 모으면 한 단계 성공! 남은 하트가 많을수록 코인도 많아요."
+    },
+    {
+      "title": "올망졸망 마트",
+      "text": "모은 코인으로 아이템을 사면 마우스 커서와 터치 표시가 그 모양으로 바뀌어요."
+    },
+    {
+      "title": "그림 크게 보기",
+      "text": "휴대폰에서는 두 손가락이나 「크게」 단추로 두 그림을 함께 확대해요."
+    }
+  ],
+  "rules": [
+    "아바타를 고르고 별명과 숫자 네 자리를 정해요.",
+    "두 그림에서 다른 곳을 눌러요. 어느 쪽 그림을 눌러도 정답이에요.",
+    "1~5단계는 다섯 곳, 6~10단계는 일곱 곳을 찾아요. (일부 위인 그림은 다섯 곳)",
+    "엉뚱한 곳을 누르면 하트가 하나 줄어요. 하트가 없거나 시간이 끝나면 정답을 보여 주고 1단계부터 다시 해요."
+  ],
+  "controls": [
+    {
+      "input": "누르기",
+      "action": "다른 곳 찾기"
+    },
+    {
+      "input": "두 손가락 벌리기",
+      "action": "그림 크게 보기 (휴대폰·태블릿)"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "play-picture.jpg",
+      "caption": "틀린그림찾기. 찾은 곳에 동그라미가 생겨요.",
+      "alt": "틀린그림찾기. 찾은 곳에 동그라미가 생겨요.",
+      "device": "desktop"
+    },
+    {
+      "file": "play-color.jpg",
+      "caption": "틀린색찾기. 색이 달라진 물건을 찾아요.",
+      "alt": "틀린색찾기. 색이 달라진 물건을 찾아요.",
+      "device": "desktop"
+    },
+    {
+      "file": "play-heroes.jpg",
+      "caption": "위인 그림. 박혁거세의 탄생.",
+      "alt": "위인 그림. 박혁거세의 탄생.",
+      "device": "desktop"
+    },
+    {
+      "file": "phone.jpg",
+      "caption": "휴대폰에서는 그림이 위아래로 나와요.",
+      "alt": "휴대폰에서는 그림이 위아래로 나와요.",
+      "device": "phone"
+    },
+    {
+      "file": "contents.jpg",
+      "caption": "동화책 목차에서 그림을 골라요.",
+      "alt": "동화책 목차에서 그림을 골라요.",
+      "device": "phone"
+    },
+    {
+      "file": "mart.jpg",
+      "caption": "코인으로 아이템을 사요.",
+      "alt": "코인으로 아이템을 사요.",
+      "device": "phone"
+    },
+    {
+      "file": "stage-clear.jpg",
+      "caption": "다섯 라운드를 깨면 단계 성공!",
+      "alt": "다섯 라운드를 깨면 단계 성공!",
+      "device": "phone"
+    },
+    {
+      "file": "start.jpg",
+      "caption": "친구 등록.",
+      "alt": "친구 등록.",
+      "device": "phone"
+    }
+  ],
+  "limitations": [
+    "별명과 코인은 지금 쓰는 브라우저에만 저장돼요.",
+    "숫자 네 자리는 아이들끼리 구분하는 용도예요. 실제로 쓰는 비밀번호는 넣지 마세요."
+  ],
+  "footer": "틀린그림찾기 · Enjoy Together"
+}
